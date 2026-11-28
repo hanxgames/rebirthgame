@@ -175,8 +175,6 @@
      "stil": "ikincil"
     }
    ],
-   "sabitle": true,
-   "vurgu": "parilti",
    "gorsel": "assets/img/haber/2026-11-25-cok-oyunculu-geldi-c57291.jpg",
    "eklendi": "2026-11-25T12:46:59.453836Z",
    "tur": "haberler"
@@ -399,79 +397,6 @@
    "gorsel": "assets/img/haber/2026-11-12-surum-2-2-7-5e0956.jpg",
    "eklendi": "2026-11-12T18:30:10.200141Z",
    "tur": "guncellemeler"
-  },
-  "2026-11-12-sandbox-yayinda": {
-   "id": "2026-11-12-sandbox-yayinda",
-   "tarih": "2026-11-12",
-   "etiket": {
-    "tr": "Yeni mod",
-    "en": "New mode",
-    "es": "Nuevo modo",
-    "pt_BR": "Novo modo",
-    "de": "Neuer Modus",
-    "fr": "Nouveau mode",
-    "id": "Mode baru",
-    "ja": "新モード",
-    "ko": "새 모드",
-    "zh_CN": "新模式",
-    "zh_TW": "新模式",
-    "ru": "Новый режим"
-   },
-   "surum": "2.2.7",
-   "baslik": {
-    "tr": "Sandbox (Beta) geldi: senaryonu kur, paylaş!",
-    "en": "Sandbox (Beta) is here: build and share scenarios!",
-    "es": "Llega Sandbox (Beta): ¡cree y comparta escenarios!",
-    "pt_BR": "Chegou o Sandbox (Beta): crie e compartilhe!",
-    "de": "Sandbox (Beta) ist da: Szenarien bauen und teilen!",
-    "fr": "Le Bac à sable (bêta) est là : créez, partagez !",
-    "id": "Sandbox (Beta) hadir: buat dan bagikan skenario!",
-    "ja": "サンドボックス（ベータ）登場：シナリオを作って共有！",
-    "ko": "샌드박스(베타) 출시! 시나리오를 공유",
-    "zh_CN": "沙盒（测试版）上线：打造并分享你的剧本！",
-    "zh_TW": "沙盒（測試版）上線：打造並分享你的劇本！",
-    "ru": "«Песочница» (бета) вышла: создайте свой сценарий!"
-   },
-   "ozet": {
-    "tr": "Sandbox'ta haritayı, birlikleri, isyancıları ve kazanma koşulunu sen belirle; oyna ve kodla arkadaşlarınla paylaş. En iyileri etkinlik olacak!",
-    "en": "In Sandbox, set the map, units, insurgents and victory condition yourself, then play it and share it with friends via a code. The best become events!",
-    "es": "Cree su escenario en Sandbox, juéguelo y compártalo con sus amigos mediante un código. ¡Los mejores serán eventos!",
-    "pt_BR": "Crie seu cenário no Sandbox, jogue e compartilhe com seus amigos por um código. Os melhores virarão eventos!",
-    "de": "Bauen Sie Ihr eigenes Szenario, spielen und teilen Sie es per Code mit Freunden. Die besten werden zu Events!",
-    "fr": "Créez votre scénario, jouez-le et partagez-le par code avec vos amis. Les meilleurs deviendront des événements !",
-    "id": "Buat skenario Anda sendiri, mainkan, lalu bagikan ke teman lewat kode. Skenario terbaik akan jadi event!",
-    "ja": "メインメニューのサンドボックスで、マップ、部隊、反乱軍、勝利条件を自由に設定。プレイしてコードで友達と共有しよう。優れたシナリオはイベントに！",
-    "ko": "메인 메뉴의 샌드박스에서 지도, 부대, 반군, 승리 조건을 직접 정하고 플레이한 뒤 코드로 친구와 공유하십시오. 우수작은 이벤트가 됩니다!",
-    "zh_CN": "在主菜单的沙盒中自行设定地图、部队、叛军和胜利条件，游玩后通过代码与好友分享。最佳剧本将成为游戏活动！",
-    "zh_TW": "在主選單的沙盒中自行設定地圖、部隊、叛軍和勝利條件，遊玩後透過代碼與好友分享。優秀劇本將成為遊戲活動！",
-    "ru": "В «Песочнице» сами задайте карту, войска, повстанцев и условие победы, играйте и делитесь с друзьями по коду. Лучшие станут событиями!"
-   },
-   "metin": {
-    "tr": [
-     "Sandbox (Beta) yayında! Ana menüdeki yeni düğmeyle Senaryo Atölyesi'ne gir; bu kez kuralları sen koyuyorsun.",
-     "• Kendi senaryonu kur: hangi ili kimin tuttuğunu, birliklerin ve isyancı hücrelerinin yerini, kuralları ve kazanma koşulunu sen belirle. Hazır şablonlarla hızlıca da başlayabilirsin.",
-     "• Dört adımlı düzenleyici: Harita, Kurallar, Hedefler, Ad ve paylaş. İstediğin an Dene'ye dokun, senaryonu hemen oyna.",
-     "• Arkadaşlarınla paylaş: Kodu kopyala, arkadaşına gönder; o da kodu yapıştırıp senaryonu kendi oyununda oynasın. Onların senaryolarını da aynı yolla açabilirsin.",
-     "• HanX'e gönder: gurur duyduğun senaryoyu bize yolla. Ekibimizin seçtiği senaryolar, istersen adınla, bütün oyunculara etkinlik olarak sunulacak.",
-     "Sandbox şimdilik Beta; görüşlerin ve hata bildirimlerin bizim için çok değerli. Haydi, ilk senaryonu kur!"
-    ],
-    "en": [
-     "Sandbox (Beta) is live! Tap the new button on the main menu to enter the Scenario Workshop; this time, you make the rules.",
-     "• Build your own scenario: decide who holds each district, where units and insurgent cells stand, the rules and the victory condition. Ready-made templates get you started fast.",
-     "• A four-step editor: Map, Rules, Objectives, Name & share. Tap Test at any moment to play your scenario right away.",
-     "• Share it with friends: copy the code and send it; your friend pastes it and plays your scenario in their own game. You can open their scenarios the same way.",
-     "• Send to HanX: send us the scenario you're proud of. Scenarios picked by our team will be offered to every player as events, with your name on them if you wish.",
-     "Sandbox is in Beta for now, so your feedback and bug reports mean a lot to us. Go build your first scenario!"
-    ]
-   },
-   "platform": [
-    "android",
-    "ios"
-   ],
-   "gorsel": "assets/img/haber/2026-11-12-sandbox-yayinda-d7ef92.jpg",
-   "eklendi": "2026-11-12T18:30:09.178893Z",
-   "tepki": "kalp",
-   "tur": "haberler"
   },
   "2026-11-11-surum-2-2-6": {
    "id": "2026-11-11-surum-2-2-6",

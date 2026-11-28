@@ -429,11 +429,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-11-12-surum-2-2-7/"/>
   </url>
   <url>
-    <loc>https://rebirthgame.tr/tr/haber/2026-11-12-sandbox-yayinda/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-11-12-sandbox-yayinda/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-11-12-sandbox-yayinda/"/>
-  </url>
-  <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-11-11-surum-2-2-6/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-11-11-surum-2-2-6/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-11-11-surum-2-2-6/"/>
@@ -572,11 +567,6 @@
     <loc>https://rebirthgame.tr/en/news/2026-11-12-surum-2-2-7/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-11-12-surum-2-2-7/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-11-12-surum-2-2-7/"/>
-  </url>
-  <url>
-    <loc>https://rebirthgame.tr/en/news/2026-11-12-sandbox-yayinda/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-11-12-sandbox-yayinda/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-11-12-sandbox-yayinda/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/news/2026-11-11-surum-2-2-6/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
