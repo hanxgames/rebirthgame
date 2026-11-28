@@ -1,8 +1,71 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-11-28T19:29:17Z",
+ "guncelleme": "2026-11-28T19:29:40Z",
  "haberler": [
+  {
+   "id": "2026-11-28-rekor-12483",
+   "tarih": "2026-11-28",
+   "etiket": {
+    "tr": "Rekor",
+    "en": "Record",
+    "es": "Récord",
+    "pt_BR": "Recorde",
+    "de": "Rekord",
+    "fr": "Record",
+    "id": "Rekor",
+    "ja": "記録更新",
+    "ko": "신기록",
+    "zh_CN": "新纪录",
+    "zh_TW": "新紀錄",
+    "ru": "Рекорд"
+   },
+   "baslik": {
+    "tr": "Rekor kırdık: 24 saatte 12.483 oyuncu!",
+    "en": "New record: 12,483 players in 24 hours!",
+    "es": "¡Nuevo récord: 12.483 jugadores en 24 horas!",
+    "pt_BR": "Novo recorde: 12.483 jogadores em 24 horas!",
+    "de": "Neuer Rekord: 12.483 Spieler in 24 Stunden!",
+    "fr": "Nouveau record : 12 483 joueurs en 24 heures !",
+    "id": "Rekor baru: 12.483 pemain dalam 24 jam!",
+    "ja": "記録更新：24時間で12,483人がプレイ！",
+    "ko": "신기록: 24시간 만에 12,483명!",
+    "zh_CN": "新纪录：24小时内12,483名玩家！",
+    "zh_TW": "新紀錄：24小時內12,483名玩家！",
+    "ru": "Новый рекорд: 12 483 игрока за 24 часа!"
+   },
+   "ozet": {
+    "tr": "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı. Teşekkürler komutanlar!",
+    "en": "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms. Thank you, commanders!",
+    "es": "Con el lanzamiento del multijugador, ReBirth batió un récord con 12.483 jugadores en 24 horas y ya superamos los 20.000 jugadores en todas las plataformas. ¡Gracias, comandantes!",
+    "pt_BR": "Com o lançamento do multijogador, ReBirth bateu recorde com 12.483 jogadores em 24 horas, e passamos de 20.000 jogadores em todas as plataformas. Obrigado, comandantes!",
+    "de": "Mit dem Start des Mehrspielermodus hat ReBirth mit 12.483 Spielern in 24 Stunden einen Rekord aufgestellt, und auf allen Plattformen haben wir die Marke von 20.000 Spielern überschritten. Danke, Kommandanten!",
+    "fr": "Avec le lancement du multijoueur, ReBirth a battu un record avec 12 483 joueurs en 24 heures, et nous avons dépassé les 20 000 joueurs sur toutes les plateformes. Merci, commandants !",
+    "id": "Dengan peluncuran Multiplayer, ReBirth mencetak rekor 12.483 pemain dalam 24 jam, dan jumlah pemain kami melewati 20.000 di semua platform. Terima kasih, para komandan!",
+    "ja": "マルチプレイの開始とともに、ReBirthは24時間で12,483人のプレイヤーという記録を達成し、全プラットフォームのプレイヤー数は20,000人を突破しました。司令官のみなさん、ありがとう！",
+    "ko": "멀티플레이 오픈과 함께 ReBirth가 24시간 만에 12,483명의 플레이어로 신기록을 세웠고, 전체 플랫폼 플레이어 수가 20,000명을 넘었습니다. 감사합니다, 지휘관 여러분!",
+    "zh_CN": "随着多人模式上线，ReBirth 在24小时内迎来12,483名玩家，创下新纪录，全平台玩家数已突破20,000。感谢各位指挥官！",
+    "zh_TW": "隨著多人模式上線，ReBirth 在24小時內迎來12,483名玩家，創下新紀錄，全平台玩家數已突破20,000。感謝各位指揮官！",
+    "ru": "С запуском мультиплеера ReBirth установила рекорд: 12 483 игрока за 24 часа, а число игроков на всех платформах превысило 20 000. Спасибо, командиры!"
+   },
+   "metin": {
+    "tr": [
+     "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı!",
+     "Bu ilgi için hepinize çok teşekkür ederiz. Daha iyi bir oyun deneyimi için tüm gücümüzle çalışmaya devam ediyoruz.",
+     "• Çok Oyunculu Pazar 21:00'e (TSİ) kadar herkese ücretsiz ve sınırsız.",
+     "• Arkadaşını davet et, 1v1 maçta kim kazanacak görün!"
+    ],
+    "en": [
+     "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms!",
+     "Thank you all so much for your support. We keep working with everything we've got to give you an even better game.",
+     "• Multiplayer is free and unlimited for everyone until Sunday at 18:00 UTC.",
+     "• Invite a friend and find out who wins the 1v1!"
+    ]
+   },
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-11-28-rekor-12483-3f67ef.jpg",
+   "eklendi": "2026-11-28T19:27:14.307277Z"
+  },
   {
    "id": "2026-11-25-cok-oyunculu-geldi",
    "tarih": "2026-11-25",
@@ -115,69 +178,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-25-cok-oyunculu-geldi-c57291.jpg",
    "eklendi": "2026-11-25T12:46:59.453836Z"
-  },
-  {
-   "id": "2026-11-28-rekor-12483",
-   "tarih": "2026-11-28",
-   "etiket": {
-    "tr": "Rekor",
-    "en": "Record",
-    "es": "Récord",
-    "pt_BR": "Recorde",
-    "de": "Rekord",
-    "fr": "Record",
-    "id": "Rekor",
-    "ja": "記録更新",
-    "ko": "신기록",
-    "zh_CN": "新纪录",
-    "zh_TW": "新紀錄",
-    "ru": "Рекорд"
-   },
-   "baslik": {
-    "tr": "Rekor kırdık: 24 saatte 12.483 oyuncu!",
-    "en": "New record: 12,483 players in 24 hours!",
-    "es": "¡Nuevo récord: 12.483 jugadores en 24 horas!",
-    "pt_BR": "Novo recorde: 12.483 jogadores em 24 horas!",
-    "de": "Neuer Rekord: 12.483 Spieler in 24 Stunden!",
-    "fr": "Nouveau record : 12 483 joueurs en 24 heures !",
-    "id": "Rekor baru: 12.483 pemain dalam 24 jam!",
-    "ja": "記録更新：24時間で12,483人がプレイ！",
-    "ko": "신기록: 24시간 만에 12,483명!",
-    "zh_CN": "新纪录：24小时内12,483名玩家！",
-    "zh_TW": "新紀錄：24小時內12,483名玩家！",
-    "ru": "Новый рекорд: 12 483 игрока за 24 часа!"
-   },
-   "ozet": {
-    "tr": "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı. Teşekkürler komutanlar!",
-    "en": "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms. Thank you, commanders!",
-    "es": "Con el lanzamiento del multijugador, ReBirth batió un récord con 12.483 jugadores en 24 horas y ya superamos los 20.000 jugadores en todas las plataformas. ¡Gracias, comandantes!",
-    "pt_BR": "Com o lançamento do multijogador, ReBirth bateu recorde com 12.483 jogadores em 24 horas, e passamos de 20.000 jogadores em todas as plataformas. Obrigado, comandantes!",
-    "de": "Mit dem Start des Mehrspielermodus hat ReBirth mit 12.483 Spielern in 24 Stunden einen Rekord aufgestellt, und auf allen Plattformen haben wir die Marke von 20.000 Spielern überschritten. Danke, Kommandanten!",
-    "fr": "Avec le lancement du multijoueur, ReBirth a battu un record avec 12 483 joueurs en 24 heures, et nous avons dépassé les 20 000 joueurs sur toutes les plateformes. Merci, commandants !",
-    "id": "Dengan peluncuran Multiplayer, ReBirth mencetak rekor 12.483 pemain dalam 24 jam, dan jumlah pemain kami melewati 20.000 di semua platform. Terima kasih, para komandan!",
-    "ja": "マルチプレイの開始とともに、ReBirthは24時間で12,483人のプレイヤーという記録を達成し、全プラットフォームのプレイヤー数は20,000人を突破しました。司令官のみなさん、ありがとう！",
-    "ko": "멀티플레이 오픈과 함께 ReBirth가 24시간 만에 12,483명의 플레이어로 신기록을 세웠고, 전체 플랫폼 플레이어 수가 20,000명을 넘었습니다. 감사합니다, 지휘관 여러분!",
-    "zh_CN": "随着多人模式上线，ReBirth 在24小时内迎来12,483名玩家，创下新纪录，全平台玩家数已突破20,000。感谢各位指挥官！",
-    "zh_TW": "隨著多人模式上線，ReBirth 在24小時內迎來12,483名玩家，創下新紀錄，全平台玩家數已突破20,000。感謝各位指揮官！",
-    "ru": "С запуском мультиплеера ReBirth установила рекорд: 12 483 игрока за 24 часа, а число игроков на всех платформах превысило 20 000. Спасибо, командиры!"
-   },
-   "metin": {
-    "tr": [
-     "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı!",
-     "Bu ilgi için hepinize çok teşekkür ederiz. Daha iyi bir oyun deneyimi için tüm gücümüzle çalışmaya devam ediyoruz.",
-     "• Çok Oyunculu Pazar 21:00'e (TSİ) kadar herkese ücretsiz ve sınırsız.",
-     "• Arkadaşını davet et, 1v1 maçta kim kazanacak görün!"
-    ],
-    "en": [
-     "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms!",
-     "Thank you all so much for your support. We keep working with everything we've got to give you an even better game.",
-     "• Multiplayer is free and unlimited for everyone until Sunday at 18:00 UTC.",
-     "• Invite a friend and find out who wins the 1v1!"
-    ]
-   },
-   "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-11-28-rekor-12483-3f67ef.jpg",
-   "eklendi": "2026-11-28T19:27:14.307277Z"
   },
   {
    "id": "2026-11-22-topluluk-acildi",
