@@ -461,17 +461,17 @@
   },
   {
    "kimlik": "cok-oyunculu",
-   "tarih": "2026-11-29",
+   "tarih": "2026-11-30",
    "gorsel": "assets/img/rehber/cok-oyunculu.jpg",
    "tr": {
     "adres": "cok-oyunculu",
     "baslik": "Çok Oyunculu rehberi: arkadaşınla 1v1 canlı maç",
-    "ozet": "ReBirth Çok Oyunculu: oda kur, kodu arkadaşına ver, biriniz Misyon, diğeriniz İsyancı olsun. Kurulum, maç akışı, kazanma koşulları ve erişim.",
+    "ozet": "ReBirth Çok Oyunculu: açık odalardan ya da Hızlı maçla rakip bul ya da oda kurup kodu arkadaşına ver; biriniz Misyon, diğeriniz İsyancı. Kurulum, maç akışı, kazanma koşulları ve erişim.",
     "bolumler": [
      {
       "h": "Çok Oyunculu nedir?",
       "metin": [
-       "Android 2.3.0 ile gelen Çok Oyunculu, bir arkadaşınla canlı 1v1 maçtır. Biriniz Misyon'u, diğeriniz Gölge Cephesi'ni (İsyancı) yönetir; aynı haritada, aynı anda. Ana menüdeki mavi küre simgeli Çok Oyunculu düğmesinden girilir.",
+       "Android 2.3.0 ile gelen Çok Oyunculu, bir rakiple canlı 1v1 maçtır. Biriniz Misyon'u, diğeriniz Gölge Cephesi'ni (İsyancı) yönetir; aynı haritada, aynı anda. Ana menüdeki mavi küre simgeli Çok Oyunculu düğmesinden girilir; rakibini açık odalardan, Hızlı maçla ya da oda koduyla bulursun.",
        "Çok Oyunculu şimdilik yalnız Android'de; iOS ve bilgisayar sürümlerinde henüz yok."
       ]
      },
@@ -489,13 +489,24 @@
        "• Taraf: Misyon, İsyancı ya da Rastgele. Arkadaşın öteki tarafı alır.",
        "• Hız (1× ya da 2×) ve maçın süresi.",
        "• Karargâh seçimi: açıksa maç başında iki taraf karargâhını aynı anda ve gizlice seçer; süresi içinde seçmeyen için oyun rastgele seçer.",
+       "• Oda görünürlüğü: Herkese açık (varsayılan) oda lobideki açık odalar listesinde görünür; Yalnız kodla seçersen yalnız kodu verdiğin kişi katılabilir.",
        "Bekleme ekranında büyük harflerle oda kodu görünür: Kodu kopyala ya da Paylaş ile arkadaşına gönder."
       ]
      },
      {
-      "h": "Odaya katılmak",
+      "h": "Açık odalar ve Hızlı maç",
       "metin": [
-       "Odaya katıl'a dokun, arkadaşının verdiği 6 haneli kodu gir ve Hazır de. Oda sahibi Başlat'a dokununca maç başlar."
+       "2.3.1'den beri rakip bulmak için oda kodu gerekmez:",
+       "• Lobide açık odalar listelenir: harita, oynayacağın taraf, hız ve süre bir bakışta görünür. Bir odaya dokunarak katılırsın.",
+       "• Hızlı maç seni tek dokunuşla uygun bir odaya sokar.",
+       "• Herkese açık bir oda kurduysan beklerken oyunda kal: uygulamadan çıkarsan odan listeden düşer. Oda 20 dakika açık kalır.",
+       "Açık odaları görmek için oyunun 2.3.1 ya da daha yeni bir sürümü gerekir."
+      ]
+     },
+     {
+      "h": "Kodla katılmak",
+      "metin": [
+       "Arkadaşınla oynamak için Odaya katıl'a dokun, onun verdiği 6 haneli kodu gir ve Hazır de. Oda sahibi Başlat'a dokununca maç başlar."
       ]
      },
      {
@@ -515,7 +526,7 @@
      {
       "h": "Erişim: abonelik ve davet",
       "metin": [
-       "Odaya katılmak her zaman ücretsizdir. Oda kurmak için Çok Oyunculu aboneliği (haftalık, aylık ya da 3 aylık; ilk 3 gün ücretsiz deneme, Google Play'den istediğin an iptal) ya da geçerli bir erişim hakkı gerekir.",
+       "Odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsizdir. Oda kurmak için Çok Oyunculu aboneliği (haftalık, aylık ya da 3 aylık; ilk 3 gün ücretsiz deneme, Google Play'den istediğin an iptal) ya da geçerli bir erişim hakkı gerekir.",
        "Arkadaşını davet et ile davet bağlantını paylaşabilirsin: bağlantıyla gelen yeni oyuncu 24 saat erişim kazanır. Tek oyunculu oyunun tamamı abonelik gerektirmez."
       ]
      },
@@ -532,12 +543,12 @@
    "en": {
     "adres": "multiplayer",
     "baslik": "Multiplayer guide: live 1v1 matches with a friend",
-    "ozet": "ReBirth Multiplayer: create a room, give the code to a friend, one plays the Mission and the other the Insurgents. Setup, match flow, win conditions and access.",
+    "ozet": "ReBirth Multiplayer: find an opponent in open rooms or with Quick match, or create a room and give the code to a friend; one plays the Mission, the other the Insurgents. Setup, match flow, win conditions and access.",
     "bolumler": [
      {
       "h": "What is Multiplayer?",
       "metin": [
-       "Multiplayer, added in Android 2.3.0, is a live 1v1 match with a friend. One of you leads the Mission and the other the Shadow Front (Insurgent), on the same map at the same time. Enter it with the blue globe Multiplayer button on the main menu.",
+       "Multiplayer, added in Android 2.3.0, is a live 1v1 match against another player. One of you leads the Mission and the other the Shadow Front (Insurgent), on the same map at the same time. Enter it with the blue globe Multiplayer button on the main menu; find your opponent in open rooms, with Quick match or with a room code.",
        "For now Multiplayer is Android-only; it is not yet available on iOS or PC."
       ]
      },
@@ -555,13 +566,24 @@
        "• Side: Mission, Insurgent or Random. Your friend takes the other side.",
        "• Speed (1× or 2×) and the match duration.",
        "• HQ selection: when it's on, both sides secretly pick their headquarters at the same time at the start; if someone doesn't pick in time, the game picks for them.",
+       "• Visibility: a Public room (the default) appears in the lobby's open rooms list; choose Code only and only someone you give the code to can join.",
        "The waiting screen shows the room code in large letters: send it to your friend with Copy code or Share."
       ]
      },
      {
-      "h": "Joining a room",
+      "h": "Open rooms and Quick match",
       "metin": [
-       "Tap Join room, enter the 6-digit code your friend gave you and tap Ready. The match starts when the host taps Start."
+       "Since 2.3.1 you don't need a room code to find an opponent:",
+       "• The lobby lists open rooms: the map, the side you'll play, speed and duration at a glance. Tap a room to join.",
+       "• Quick match puts you in a suitable room with one tap.",
+       "• If you created a Public room, stay in the game while you wait: if you leave the app, your room drops off the list. A room stays open for 20 minutes.",
+       "You need version 2.3.1 or later to see open rooms."
+      ]
+     },
+     {
+      "h": "Joining with a code",
+      "metin": [
+       "To play with a friend, tap Join room, enter the 6-digit code they gave you and tap Ready. The match starts when the host taps Start."
       ]
      },
      {
@@ -581,7 +603,7 @@
      {
       "h": "Access: subscription and invites",
       "metin": [
-       "Joining a room is always free. Creating a room needs a Multiplayer subscription (weekly, monthly or 3 months; 3-day free trial, cancel any time on Google Play) or a valid access pass.",
+       "Joining a room (from the list, with Quick match or with a code) is always free. Creating a room needs a Multiplayer subscription (weekly, monthly or 3 months; 3-day free trial, cancel any time on Google Play) or a valid access pass.",
        "Use Invite a friend to share your invite link: a new player who arrives through it gets 24 hours of access. The whole single-player game needs no subscription."
       ]
      },
