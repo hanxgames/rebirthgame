@@ -3,114 +3,983 @@
  "rehberler": [
   {
    "kimlik": "baslangic",
-   "tarih": "2026-11-21",
+   "tarih": "2026-11-29",
    "gorsel": "assets/img/rehber/baslangic.jpg",
    "tr": {
     "adres": "baslangic",
-    "baslik": "ReBirth başlangıç rehberi: ilk harekâtını kazanmak için ipuçları",
-    "ozet": "ReBirth: Savaş ve Şehir Kurma'ya yeni mi başladın? Dönemler, iller, ekonomi, ordu ve Gölge Cephesi hakkında bilmen gerekenler ve işe yarayan ipuçları.",
+    "baslik": "ReBirth başlangıç rehberi: ilk 30 dakika ve ilk harekâtın",
+    "ozet": "ReBirth'e yeni mi başladın? İlk açılıştaki eğitim harekâtı, rehberli tur, ilk kararlar ve ilk harekâtını kazanmak için bilmen gereken her şey.",
     "bolumler": [
-     {"h": "Görevin ne?", "metin": [
-      "Büyük bir felaketten sonra merkezî otorite çökmüş, Gölge Cephesi adlı silahlı örgüt boşluğu dolduruyor. Sen Uluslararası İstikrar Misyonu'nun koordinatörüsün: hayat kurtar, düzeni sağla, halkın güvenini kazan ve sonunda yönetimi halka devret.",
-      "ReBirth bölümlere ayrılmaz. Aynı haritada yıllar geçer ve her karar kalıcıdır: iller ne yaptığını hatırlar, yaptığın her yapı haritada kalır."]},
-     {"h": "İlk adım: karargâhını seç", "metin": [
-      "Yeni harekâtta misyon karargâhını kendin seçersin; Gölge Cephesi ise haritada gizli bir ilde doğar. Birlikler yol ağı üzerinde hareket ettiği için yolların kesiştiği, merkeze yakın bir il birliklerinin her yere çabuk yetişmesini sağlar."]},
-     {"h": "Dört dönem", "metin": [
-      "Harekât dört dönemden geçer; her dönemin kendi hedefleri vardır:",
-      "• Acil Müdahale: enkazı kaldır, illeri ayakta tut, ilk istikrarı sağla.",
-      "• Yeniden İnşa: illeri kontrol altına al, hizmetleri ve meşruiyeti büyüt, yerel meclisleri kur.",
-      "• Kalkınma ve Yerel Güç: yerel orduyu yetiştir, vergi gelirini bağışların önüne geçir, seçimi başar.",
-      "• Devir Teslim: yabancı birlikleri azalt, isyancı il bırakma, istikrarı ve meşruiyeti yüksek tut.",
-      "Dönemler ilerledikçe sahada tutabileceğin yabancı birlik sayısı azalır. Yerel güçleri erkenden yetiştirmeye başla."]},
-     {"h": "İlleri okumayı öğren", "metin": [
-      "Her ilin istikrarı, desteği, güvenliği, hizmetleri, ekonomisi, istihbaratı, isyancı nüfuzu, kini, yolsuzluğu ve sana duyduğu güven vardır. Bir ile dokun: panel, desteği neyin artırıp neyin düşürdüğünü tek tek gösterir.",
-      "Harita katmanlarıyla (istikrar, kontrol, güvenlik) nereye asker, nereye hastane, nereye iş gerektiğini bir bakışta görürsün."]},
-     {"h": "Güven yavaş kazanılır, kin yavaş söner", "metin": [
-      "Tamamlanan girişimler güveni artırır. Sivil kayıplar, sert önlemler ve tutulmayan sözler ise kin biriktirir; bu kin yıllar içinde söner ve o sürede Gölge Cephesi'nin adam devşirmesini kolaylaştırır.",
-      "Bir ilde sert davranmadan önce iki kez düşün: kısa vadede kazandığın güvenlik, uzun vadede sana pahalıya patlayabilir."]},
-     {"h": "Parayı akıllıca harca", "metin": [
-      "Başta gelirinin büyük kısmı uluslararası bağışlardan gelir ama zamanla bağışçı yorgunluğu başlar. Pazar, tarım kooperatifi, mikrokredi ve sanayi gibi girişimlerle vergi tabanını erkenden kur.",
-      "Güvenli eşiğin üstünde harcamak enflasyonu tetikler ve her şeyi pahalılaştırır. Yolsuzluk da bütçeden pay alır; yönetim girişimleri bunu azaltır."]},
-     {"h": "Girişimler ve politikalar", "metin": [
-      "Girişimler altyapı, sağlık, eğitim, yönetim, ekonomi ve güvenlik dallarındadır; her biri haritada kalıcı bir yapı olarak belirir. Bazıları önkoşul ister, bazıları belli bir dönemde açılır.",
-      "Politikalar güvenlik, yönetişim, toplum ve ekonomi dallarındadır; siyasi sermaye ve bütçeyle alınır. Bazı politikalar birbiriyle çelişir, seçmeden önce etkilerini oku."]},
-     {"h": "Ordu ve hava gücü", "metin": [
-      "Birlikler yol ağı üzerinde hareket eder ve devriye, taarruz ya da koruma görevi alır. Piyade, mekanize birlik, jandarma, özel kuvvetler, istihkâm ve yerel güçlerin yanında hava gücün de var:",
-      "• Keşif İHA'sı gökteki gözündür, gizli hücreleri ortaya çıkarır.",
-      "• SİHA komşu illere hassas vuruş yapar.",
-      "• Taarruz helikopteri hızlı müdahale ve yakın destek sağlar.",
-      "• Savaş uçağı vilayetin her yerine ağır vuruş yapar.",
-      "Pusular ve el yapımı patlayıcılar birliklerine kayıp verdirebilir; güvenliği zayıf yollarda dikkatli ol."]},
-     {"h": "Gölge Cephesi'ni tanı", "metin": [
-      "Örgüt gerilla, sabotaj, propaganda ve terör hücreleriyle çalışır ve senin baskına göre strateji değiştirir: gizlenir, yayılır, gerilla savaşına ya da toprak ele geçirmeye geçer, bazen de müzakere arar.",
-      "Hücreler ancak o ildeki istihbarat yeterince yükselince görünür. Sürekli birlik varlığı, muhbir ağları ve keşif İHA'ları gizliliği aşındırır.",
-      "Örgütün karargâhını bulup yok etmek onu sarsar. Ama tek yol silah değil: af ve uzlaşmayla barış masası da bir zafer yoludur."]},
-     {"h": "Olaylar: her seçeneğin bir bedeli var", "metin": [
-      "Artçı depremler, protestolar, bağışçı konferansları, rehine krizleri gibi olaylarda karar sende. Her seçeneğin etkisi renkli ipuçlarıyla gösterilir; bazıları risklidir ve sonuçları aylar sonra ortaya çıkabilir."]},
-     {"h": "Kaybetmemek için", "metin": [
-      "Meşruiyetin uzun süre dibe vurursa, uluslararası destek tükenirse, bütçe derin açığa düşerse ya da karargâhın düşerse harekât biter. Bu göstergelere her ay bir göz at."]},
-     {"h": "Beş harita, beş felaket", "metin": [
-      "• Tarsel: deprem ve dağlar. Artçılara karşı evleri güçlendir, çadır kentler kur.",
-      "• Kesra Deltası: her bahar taşan nehir. Set, pompa istasyonu ve kazıklı evler kur.",
-      "• Varzan Platosu: kuraklık. Kuyu aç, sarnıç kur, tankerle su taşı.",
-      "• Halvarya Fiyortları: uzun kış ve çığlar. Çığ bariyerleri kur, yolları açık tut.",
-      "• Saranis Adaları: yanardağ ve dev dalga tehlikesi. Dalgakıran ve gözlemevi kur, adalara feribot işlet."]},
-     {"h": "Harekâttan sonra", "metin": [
-      "Zaferden sonra aynı haritada barış döneminde devam edebilirsin. Ana menüde seni daha fazlası bekliyor: Kriz Masası'nın yedi görevi, isyanı yönettiğin Gölge Cephesi modu, ülke yönetimi modu Sefer ve kendi senaryolarını kurduğun Sandbox."]}
+     {
+      "h": "Görevin ne?",
+      "metin": [
+       "Büyük bir felaketten sonra merkezî otorite çökmüş, Gölge Cephesi adlı silahlı örgüt boşluğu dolduruyor. Sen Uluslararası İstikrar Misyonu'nun koordinatörüsün: hayat kurtar, düzeni sağla, halkın güvenini kazan ve sonunda yönetimi halka devret.",
+       "ReBirth bölümlere ayrılmaz. Aynı haritada yıllar geçer ve her karar kalıcıdır: iller ne yaptığını hatırlar, yaptığın her yapı haritada kalır."
+      ]
+     },
+     {
+      "h": "İlk açılış: eğitim harekâtı",
+      "metin": [
+       "Oyunu ilk kez açtığında ana menü yerine doğrudan Eğitim harekâtı başlar: Tarsel Vilayeti, standart senaryo, Kalkınmacı Yaklaşım doktrini ve normal zorluk. Kısa bir giriş filmi depremi ve görevi anlatır, ardından masa sana kalır."
+      ]
+     },
+     {
+      "h": "Rehberli tur: danışmanın Nora Valen",
+      "metin": [
+       "Danışmanın Nora Valen seni adım adım gezdirir; tur boyunca zaman durur, istersen Turu atla ile geçebilirsin. Sırayla şunları öğrenirsin:",
+       "• Haritayı kaydırmak ve yakınlaştırmak.",
+       "• Üst şerit: Bütçe, Meşruiyet, Uluslararası destek, Siyasi sermaye ve Enflasyon. Bir göstergeye dokununca neyin onu etkilediğini görürsün.",
+       "• Dönem hedefleri: Acil Müdahale, Yeniden İnşa, Kalkınma, Devir Teslim.",
+       "• Bir ile dokunup bölge dosyasını açmak, istikrarı okumak ve Girişimler sekmesinden Enkaz Kaldırma'yı başlatmak.",
+       "• Ordu: birlik seçmek, emir çarkından Devriye, Taarruz ya da Koruma vermek ve birliği başka bir ile taşımak.",
+       "• Harita katmanları (ör. Güvenlik katmanı) ve Politikalar.",
+       "• Zamanı başlatmak. Tur \"Masa artık sizin\" ile biter. Oyundan çıkarsan tur kaldığı yerden sürer."
+      ]
+     },
+     {
+      "h": "İlk 30 dakikada ne yapmalı?",
+      "metin": [
+       "• Başkentte enkazı kaldır ve sağlık hizmetini kur (danışmanın da ilk önerisi budur).",
+       "• Güvenliği zayıf illere birlik konuşlandır; devriye hem güvenlik hem istihbarat getirir.",
+       "• Bütçeyi tek seferde harcama: harcamayı aylara yay, yoksa enflasyon yükselir.",
+       "• Her ay sonundaki brifingi ve gazeteyi oku: hangi kararın neyi değiştirdiğini en hızlı oradan öğrenirsin.",
+       "Eğitim harekâtı bittikten sonraki yeni harekâtlarda karargâhını sen seçersin ve Gölge Cephesi gizli bir ilde doğar (aşağıda)."
+      ]
+     },
+     {
+      "h": "İlk adım: karargâhını seç",
+      "metin": [
+       "Yeni harekâtta misyon karargâhını kendin seçersin; Gölge Cephesi ise haritada gizli bir ilde doğar. Birlikler yol ağı üzerinde hareket ettiği için yolların kesiştiği, merkeze yakın bir il birliklerinin her yere çabuk yetişmesini sağlar."
+      ]
+     },
+     {
+      "h": "Dört dönem",
+      "metin": [
+       "Harekât dört dönemden geçer; her dönemin kendi hedefleri vardır:",
+       "• Acil Müdahale: enkazı kaldır, illeri ayakta tut, ilk istikrarı sağla.",
+       "• Yeniden İnşa: illeri kontrol altına al, hizmetleri ve meşruiyeti büyüt, yerel meclisleri kur.",
+       "• Kalkınma ve Yerel Güç: yerel orduyu yetiştir, vergi gelirini bağışların önüne geçir, seçimi başar.",
+       "• Devir Teslim: yabancı birlikleri azalt, isyancı il bırakma, istikrarı ve meşruiyeti yüksek tut.",
+       "Dönemler ilerledikçe sahada tutabileceğin yabancı birlik sayısı azalır. Yerel güçleri erkenden yetiştirmeye başla."
+      ]
+     },
+     {
+      "h": "İlleri okumayı öğren",
+      "metin": [
+       "Her ilin istikrarı, desteği, güvenliği, hizmetleri, ekonomisi, istihbaratı, isyancı nüfuzu, kini, yolsuzluğu ve sana duyduğu güven vardır. Bir ile dokun: panel, desteği neyin artırıp neyin düşürdüğünü tek tek gösterir.",
+       "Harita katmanlarıyla (istikrar, kontrol, güvenlik) nereye asker, nereye hastane, nereye iş gerektiğini bir bakışta görürsün."
+      ]
+     },
+     {
+      "h": "Güven yavaş kazanılır, kin yavaş söner",
+      "metin": [
+       "Tamamlanan girişimler güveni artırır. Sivil kayıplar, sert önlemler ve tutulmayan sözler ise kin biriktirir; bu kin yıllar içinde söner ve o sürede Gölge Cephesi'nin adam devşirmesini kolaylaştırır.",
+       "Bir ilde sert davranmadan önce iki kez düşün: kısa vadede kazandığın güvenlik, uzun vadede sana pahalıya patlayabilir."
+      ]
+     },
+     {
+      "h": "Parayı akıllıca harca",
+      "metin": [
+       "Başta gelirinin büyük kısmı uluslararası bağışlardan gelir ama zamanla bağışçı yorgunluğu başlar. Pazar, tarım kooperatifi, mikrokredi ve sanayi gibi girişimlerle vergi tabanını erkenden kur.",
+       "Güvenli eşiğin üstünde harcamak enflasyonu tetikler ve her şeyi pahalılaştırır. Yolsuzluk da bütçeden pay alır; yönetim girişimleri bunu azaltır."
+      ]
+     },
+     {
+      "h": "Girişimler ve politikalar",
+      "metin": [
+       "Girişimler altyapı, sağlık, eğitim, yönetim, ekonomi ve güvenlik dallarındadır; her biri haritada kalıcı bir yapı olarak belirir. Bazıları önkoşul ister, bazıları belli bir dönemde açılır.",
+       "Politikalar güvenlik, yönetişim, toplum ve ekonomi dallarındadır; siyasi sermaye ve bütçeyle alınır. Bazı politikalar birbiriyle çelişir, seçmeden önce etkilerini oku."
+      ]
+     },
+     {
+      "h": "Ordu ve hava gücü",
+      "metin": [
+       "Birlikler yol ağı üzerinde hareket eder ve devriye, taarruz ya da koruma görevi alır. Piyade, mekanize birlik, jandarma, özel kuvvetler, istihkâm ve yerel güçlerin yanında hava gücün de var:",
+       "• Keşif İHA'sı gökteki gözündür, gizli hücreleri ortaya çıkarır.",
+       "• SİHA komşu illere hassas vuruş yapar.",
+       "• Taarruz helikopteri hızlı müdahale ve yakın destek sağlar.",
+       "• Savaş uçağı vilayetin her yerine ağır vuruş yapar.",
+       "Pusular ve el yapımı patlayıcılar birliklerine kayıp verdirebilir; güvenliği zayıf yollarda dikkatli ol."
+      ]
+     },
+     {
+      "h": "Gölge Cephesi'ni tanı",
+      "metin": [
+       "Örgüt gerilla, sabotaj, propaganda ve terör hücreleriyle çalışır ve senin baskına göre strateji değiştirir: gizlenir, yayılır, gerilla savaşına ya da toprak ele geçirmeye geçer, bazen de müzakere arar.",
+       "Hücreler ancak o ildeki istihbarat yeterince yükselince görünür. Sürekli birlik varlığı, muhbir ağları ve keşif İHA'ları gizliliği aşındırır.",
+       "Örgütün karargâhını bulup yok etmek onu sarsar. Ama tek yol silah değil: af ve uzlaşmayla barış masası da bir zafer yoludur."
+      ]
+     },
+     {
+      "h": "Olaylar: her seçeneğin bir bedeli var",
+      "metin": [
+       "Artçı depremler, protestolar, bağışçı konferansları, rehine krizleri gibi olaylarda karar sende. Her seçeneğin etkisi renkli ipuçlarıyla gösterilir; bazıları risklidir ve sonuçları aylar sonra ortaya çıkabilir."
+      ]
+     },
+     {
+      "h": "Kaybetmemek için",
+      "metin": [
+       "Meşruiyetin uzun süre dibe vurursa, uluslararası destek tükenirse, bütçe derin açığa düşerse ya da karargâhın düşerse harekât biter. Bu göstergelere her ay bir göz at."
+      ]
+     },
+     {
+      "h": "Beş harita, beş felaket",
+      "metin": [
+       "• Tarsel: deprem ve dağlar. Artçılara karşı evleri güçlendir, çadır kentler kur.",
+       "• Kesra Deltası: her bahar taşan nehir. Set, pompa istasyonu ve kazıklı evler kur.",
+       "• Varzan Platosu: kuraklık. Kuyu aç, sarnıç kur, tankerle su taşı.",
+       "• Halvarya Fiyortları: uzun kış ve çığlar. Çığ bariyerleri kur, yolları açık tut.",
+       "• Saranis Adaları: yanardağ ve dev dalga tehlikesi. Dalgakıran ve gözlemevi kur, adalara feribot işlet."
+      ]
+     },
+     {
+      "h": "Harekâttan sonra",
+      "metin": [
+       "Zaferden sonra aynı haritada barış döneminde devam edebilirsin. Ana menüde seni daha fazlası bekliyor: Kriz Masası'nın yedi görevi, isyanı yönettiğin Gölge Cephesi modu, ülke yönetimi modu Sefer ve kendi senaryolarını kurduğun Sandbox."
+      ]
+     }
     ]
    },
    "en": {
     "adres": "beginners-guide",
-    "baslik": "ReBirth beginner's guide: tips to win your first campaign",
-    "ozet": "New to ReBirth: Offline War Strategy? What you need to know about phases, districts, the economy, your forces and the Shadow Front, plus tips that work.",
+    "baslik": "ReBirth beginner's guide: your first 30 minutes and first campaign",
+    "ozet": "New to ReBirth? The training campaign on first launch, the guided tour, your first decisions and everything you need to win your first campaign.",
     "bolumler": [
-     {"h": "What is your job?", "metin": [
-      "After a great disaster, central authority has collapsed and an armed group called the Shadow Front is filling the vacuum. You coordinate the International Stabilization Mission: save lives, restore order, win the people's trust and, in the end, hand the province back to its people.",
-      "ReBirth has no levels. Years pass on the same map and every decision sticks: districts remember what you did, and everything you build stays on the map."]},
-     {"h": "First step: choose your headquarters", "metin": [
-      "In a new campaign you choose where the Mission's headquarters stands, while the Shadow Front is born in a hidden district. Your units move along the road network, so a central district where roads meet lets them reach every corner quickly."]},
-     {"h": "Four phases", "metin": [
-      "The campaign moves through four phases, each with its own goals:",
-      "• Emergency Response: clear the rubble, keep districts standing, reach your first stability.",
-      "• Reconstruction: bring districts under control, grow services and legitimacy, set up local councils.",
-      "• Development and Local Power: train the local army, make tax income overtake donations, hold a successful election.",
-      "• Handover: draw down foreign troops, leave no district to the insurgents, keep stability and legitimacy high.",
-      "The number of foreign units you can keep in the field shrinks as the phases go by. Start training local forces early."]},
-     {"h": "Learn to read the districts", "metin": [
-      "Every district has stability, support, security, services, economy, intelligence, insurgent influence, grievance, corruption and trust in you. Tap a district and the panel shows, factor by factor, what is raising or lowering its support.",
-      "Map layers (stability, control, security) show at a glance where you need troops, where a hospital and where jobs."]},
-     {"h": "Trust builds slowly, grievance fades slowly", "metin": [
-      "Finished initiatives build trust. Civilian casualties, harsh measures and broken promises build grievance instead; it fades over years, and until then it makes recruiting easier for the Shadow Front.",
-      "Think twice before cracking down on a district: the security you gain today can cost you dearly later."]},
-     {"h": "Spend wisely", "metin": [
-      "At first most of your income comes from international donations, but donor fatigue sets in over time. Build a tax base early with initiatives such as markets, farm cooperatives, microcredit and industry.",
-      "Spending above the safe threshold triggers inflation and makes everything more expensive. Corruption also takes its cut of the budget; governance initiatives reduce it."]},
-     {"h": "Initiatives and policies", "metin": [
-      "Initiatives cover infrastructure, health, education, governance, economy and security, and each one appears on the map as a lasting building. Some need prerequisites, some unlock in a later phase.",
-      "Policies come in four branches: security, governance, society and economy, and cost political capital and budget. Some policies conflict with each other, so read their effects before you choose."]},
-     {"h": "Forces and air power", "metin": [
-      "Units move along the road network on patrol, assault or guard orders. Besides infantry, mechanized units, gendarmerie, special forces, engineers and local forces, you also have air power:",
-      "• The recon drone is your eye in the sky and exposes hidden cells.",
-      "• The armed drone makes precision strikes on neighboring districts.",
-      "• The attack helicopter brings rapid response and close support.",
-      "• The fighter jet delivers heavy strikes anywhere in the province.",
-      "Ambushes and roadside bombs can cost you troops, so be careful on roads with weak security."]},
-     {"h": "Know the Shadow Front", "metin": [
-      "The group works through guerrilla, sabotage, propaganda and terror cells, and changes strategy based on your pressure: it hides, spreads, switches to guerrilla war or land grabs, and sometimes seeks talks.",
-      "Cells only show up once intelligence in their district is high enough. A steady troop presence, informant networks and recon drones wear down their cover.",
-      "Finding and destroying their headquarters shakes the group. But guns are not the only way: amnesty and compromise at the negotiating table are a path to victory too."]},
-     {"h": "Events: every choice has a price", "metin": [
-      "Aftershocks, protests, donor conferences, hostage crises: the call is yours. Colored hints show the effects of each option; some are risky, and their consequences can surface months later."]},
-     {"h": "How not to lose", "metin": [
-      "The campaign ends if your legitimacy stays at rock bottom for too long, international support runs out, the budget sinks deep into the red or your headquarters falls. Check these every month."]},
-     {"h": "Five maps, five disasters", "metin": [
-      "• Tarsel: earthquakes and mountains. Retrofit homes against aftershocks and set up tent cities.",
-      "• Kesra Delta: a river that floods every spring. Build levees, pumping stations and stilt houses.",
-      "• Varzan Plateau: drought. Drill wells, build cisterns and run water tankers.",
-      "• Halvarya Fjords: long winters and avalanches. Build avalanche barriers and keep the roads open.",
-      "• Saranis Islands: a volcano and the threat of a giant wave. Build breakwaters and an observatory, and run ferries to the islands."]},
-     {"h": "After the campaign", "metin": [
-      "After victory you can keep playing the same map in peacetime. More waits on the main menu: the seven missions of the Crisis Desk, the Shadow Front mode where you lead the insurgency, the country-ruling mode Statecraft, and Sandbox, where you build your own scenarios."]}
+     {
+      "h": "What is your job?",
+      "metin": [
+       "After a great disaster, central authority has collapsed and an armed group called the Shadow Front is filling the vacuum. You coordinate the International Stabilization Mission: save lives, restore order, win the people's trust and, in the end, hand the province back to its people.",
+       "ReBirth has no levels. Years pass on the same map and every decision sticks: districts remember what you did, and everything you build stays on the map."
+      ]
+     },
+     {
+      "h": "First launch: the training campaign",
+      "metin": [
+       "The first time you open the game, the Training campaign starts instead of the main menu: Tarsel Province, the standard scenario, the Development First doctrine and normal difficulty. A short intro film shows the earthquake and your mission, then the desk is yours."
+      ]
+     },
+     {
+      "h": "The guided tour with your advisor Nora Valen",
+      "metin": [
+       "Your advisor Nora Valen walks you through the game step by step; time is paused during the tour and you can leave it with Skip tour. In order, you learn:",
+       "• How to pan and zoom the map.",
+       "• The top bar: Budget, Legitimacy, International support, Political capital and Inflation. Tap a stat to see what drives it.",
+       "• Phase objectives: Emergency Response, Reconstruction, Development, Handover.",
+       "• Tapping a district to open its district file, reading stability and starting Rubble Clearance from the Initiatives tab.",
+       "• The Army: selecting a unit, giving Patrol, Assault or Guard from the order wheel and moving it to another district.",
+       "• Map layers (such as the Security layer) and Policies.",
+       "• Starting the clock. The tour ends with \"The desk is yours now\". If you quit, the tour resumes where you left off."
+      ]
+     },
+     {
+      "h": "What to do in your first 30 minutes",
+      "metin": [
+       "• Clear the rubble in the capital and set up health care (your advisor's first advice, too).",
+       "• Deploy units to districts with weak security; patrols bring both security and intelligence.",
+       "• Don't spend the budget all at once: spread spending over the months, or inflation climbs.",
+       "• Read the briefing and the newspaper at the end of each month: it is the fastest way to learn what each decision changed.",
+       "After the training campaign, in every new campaign you choose your headquarters and the Shadow Front is born in a hidden district (see below)."
+      ]
+     },
+     {
+      "h": "First step: choose your headquarters",
+      "metin": [
+       "In a new campaign you choose where the Mission's headquarters stands, while the Shadow Front is born in a hidden district. Your units move along the road network, so a central district where roads meet lets them reach every corner quickly."
+      ]
+     },
+     {
+      "h": "Four phases",
+      "metin": [
+       "The campaign moves through four phases, each with its own goals:",
+       "• Emergency Response: clear the rubble, keep districts standing, reach your first stability.",
+       "• Reconstruction: bring districts under control, grow services and legitimacy, set up local councils.",
+       "• Development and Local Power: train the local army, make tax income overtake donations, hold a successful election.",
+       "• Handover: draw down foreign troops, leave no district to the insurgents, keep stability and legitimacy high.",
+       "The number of foreign units you can keep in the field shrinks as the phases go by. Start training local forces early."
+      ]
+     },
+     {
+      "h": "Learn to read the districts",
+      "metin": [
+       "Every district has stability, support, security, services, economy, intelligence, insurgent influence, grievance, corruption and trust in you. Tap a district and the panel shows, factor by factor, what is raising or lowering its support.",
+       "Map layers (stability, control, security) show at a glance where you need troops, where a hospital and where jobs."
+      ]
+     },
+     {
+      "h": "Trust builds slowly, grievance fades slowly",
+      "metin": [
+       "Finished initiatives build trust. Civilian casualties, harsh measures and broken promises build grievance instead; it fades over years, and until then it makes recruiting easier for the Shadow Front.",
+       "Think twice before cracking down on a district: the security you gain today can cost you dearly later."
+      ]
+     },
+     {
+      "h": "Spend wisely",
+      "metin": [
+       "At first most of your income comes from international donations, but donor fatigue sets in over time. Build a tax base early with initiatives such as markets, farm cooperatives, microcredit and industry.",
+       "Spending above the safe threshold triggers inflation and makes everything more expensive. Corruption also takes its cut of the budget; governance initiatives reduce it."
+      ]
+     },
+     {
+      "h": "Initiatives and policies",
+      "metin": [
+       "Initiatives cover infrastructure, health, education, governance, economy and security, and each one appears on the map as a lasting building. Some need prerequisites, some unlock in a later phase.",
+       "Policies come in four branches: security, governance, society and economy, and cost political capital and budget. Some policies conflict with each other, so read their effects before you choose."
+      ]
+     },
+     {
+      "h": "Forces and air power",
+      "metin": [
+       "Units move along the road network on patrol, assault or guard orders. Besides infantry, mechanized units, gendarmerie, special forces, engineers and local forces, you also have air power:",
+       "• The recon drone is your eye in the sky and exposes hidden cells.",
+       "• The armed drone makes precision strikes on neighboring districts.",
+       "• The attack helicopter brings rapid response and close support.",
+       "• The fighter jet delivers heavy strikes anywhere in the province.",
+       "Ambushes and roadside bombs can cost you troops, so be careful on roads with weak security."
+      ]
+     },
+     {
+      "h": "Know the Shadow Front",
+      "metin": [
+       "The group works through guerrilla, sabotage, propaganda and terror cells, and changes strategy based on your pressure: it hides, spreads, switches to guerrilla war or land grabs, and sometimes seeks talks.",
+       "Cells only show up once intelligence in their district is high enough. A steady troop presence, informant networks and recon drones wear down their cover.",
+       "Finding and destroying their headquarters shakes the group. But guns are not the only way: amnesty and compromise at the negotiating table are a path to victory too."
+      ]
+     },
+     {
+      "h": "Events: every choice has a price",
+      "metin": [
+       "Aftershocks, protests, donor conferences, hostage crises: the call is yours. Colored hints show the effects of each option; some are risky, and their consequences can surface months later."
+      ]
+     },
+     {
+      "h": "How not to lose",
+      "metin": [
+       "The campaign ends if your legitimacy stays at rock bottom for too long, international support runs out, the budget sinks deep into the red or your headquarters falls. Check these every month."
+      ]
+     },
+     {
+      "h": "Five maps, five disasters",
+      "metin": [
+       "• Tarsel: earthquakes and mountains. Retrofit homes against aftershocks and set up tent cities.",
+       "• Kesra Delta: a river that floods every spring. Build levees, pumping stations and stilt houses.",
+       "• Varzan Plateau: drought. Drill wells, build cisterns and run water tankers.",
+       "• Halvarya Fjords: long winters and avalanches. Build avalanche barriers and keep the roads open.",
+       "• Saranis Islands: a volcano and the threat of a giant wave. Build breakwaters and an observatory, and run ferries to the islands."
+      ]
+     },
+     {
+      "h": "After the campaign",
+      "metin": [
+       "After victory you can keep playing the same map in peacetime. More waits on the main menu: the seven missions of the Crisis Desk, the Shadow Front mode where you lead the insurgency, the country-ruling mode Statecraft, and Sandbox, where you build your own scenarios."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kimlik": "harekat",
+   "tarih": "2026-11-29",
+   "gorsel": "assets/img/rehber/harekat.jpg",
+   "tr": {
+    "adres": "harekat",
+    "baslik": "Harekât rehberi: misyonu baştan sona yönet",
+    "ozet": "ReBirth'ün ana kipi Harekât: dört dönem, göstergeler, karargâh seçimi, birlikler, girişimler, politikalar, hava gücü ve beş haritanın kuralları tek rehberde.",
+    "bolumler": [
+     {
+      "h": "Harekât nedir?",
+      "metin": [
+       "Harekât ReBirth'ün ana kipidir. Büyük bir felaketten sonra Uluslararası İstikrar Misyonu'nun koordinatörü olarak bir vilayeti yeniden kurar, Gölge Cephesi'yle mücadele eder ve sonunda yönetimi halka devredersin. Oyun bölümlere ayrılmaz: aynı haritada yıllar geçer, her karar kalıcıdır.",
+       "Zamanı duraklatabilir ya da 1×, 2×, 4× hızda akıtabilirsin; bir pencere açıkken zaman durur. Her ay sonunda brifing ve gazete gelir."
+      ]
+     },
+     {
+      "h": "Yeni harekât kurmak",
+      "metin": [
+       "Yeni harekât ile harita, senaryo ve doktrin seçersin; Özel harekât ile ayrıca zorluğu (Kolay, Normal, Zor) ayarlarsın.",
+       "• Doktrinler: Kalkınmacı Yaklaşım, Güvenlik Öncelikli, Diplomatik Uzlaşı.",
+       "• Senaryolar: Standart Harekât, Kuraklık Yılı, Kuşatılmış Başkent, Ateşkesin Ardından, Yalnız Görev. Senaryolar birleştirilebilir; Kuşatma ile Ateşkes aynı oyunda seçilemez.",
+       "Ücretsiz sürümde Tarsel haritası, Standart Harekât ve Kalkınmacı doktrinle tam bir harekât oynanır; diğer haritalar, senaryolar, doktrinler ve Özel harekât Premium ile açılır."
+      ]
+     },
+     {
+      "h": "Karargâhını seç",
+      "metin": [
+       "Yeni harekâtta sen misyon karargâhını seçene kadar zaman akmaz. Karargâhı kur, Önerilen (başkent) ya da Rastgele seçeneklerinden birini kullan. Karargâh ili ve komşuları daha istikrarlı başlar, başlangıç birliklerin orada konuşlanır.",
+       "Gölge Cephesi her oyunda başka ve gizli bir ilde doğar: genellikle karargâhından uzakta, dağ, orman ya da sınır gibi saklayıcı arazide. İlk gün belirsiz ama doğru bir muhbir ipucu gelir. Karargâhını bulmak için istihbarat toplaman gerekir."
+      ]
+     },
+     {
+      "h": "Dört dönem",
+      "metin": [
+       "• I. Acil Müdahale: başkentte istikrar, enkaz kaldırma, birkaç ilde düzen.",
+       "• II. Yeniden İnşa: illerin çoğunu hükümet kontrolüne almak, hizmetleri ve meşruiyeti yükseltmek, yerel meclisler.",
+       "• III. Kalkınma ve Yerel Güç: Askerî Akademi ve Yerel Ordu taburları, vergi gelirinin bağışları geçmesi, başarılı seçim.",
+       "• IV. Devir Teslim: az yabancı birlik, isyancı kontrolünde il kalmaması, yüksek istikrar ve meşruiyet. Hedefler bir süre korunursa zafer.",
+       "Her dönemin bir yabancı birlik sınırı vardır ve son dönemlere doğru azalır: işi zamanla yerel güçlere bırakman gerekir."
+      ]
+     },
+     {
+      "h": "Göstergeleri okumak",
+      "metin": [
+       "Ulusal göstergeler: Bütçe, Meşruiyet, Uluslararası destek, Siyasi sermaye, Enflasyon ve Yabancı Birlik. İl göstergeleri: İstikrar, Destek, Güven, Kin, isyancı Nüfuzu ve İstihbarat. Her ilin kontrolü hükümet, Çekişmeli ya da Gölge Cephesi'dir.",
+       "Güven bölgenin hafızasıdır ve çok yavaş söner; kin de öyle. Bir göstergeye dokunduğunda onu neyin etkilediğini görürsün.",
+       "Bütçe açığı oyunu hemen bitirmez ama faiz, destek kaybı ve maliyet artışı getirir; uzun ya da derin açık iflasa götürür."
+      ]
+     },
+     {
+      "h": "Ordu ve görev modları",
+      "metin": [
+       "Kara birlikleri yol ağında, hava birlikleri iller arasında dümdüz hareket eder. Başlıca birlikler: Piyade Bölüğü, Mekanize Birlik (güçlü ama sivil riski yüksek), Jandarma Bölüğü (asayişte çok etkili, yabancı birlik sınırına sayılmaz; Polis Reformu gerekir), Özel Kuvvetler, İstihkâm Bölüğü (inşaatı hızlandırır, tuzak temizler), Yerel Milis (ucuz ama destek düşükse saf değiştirebilir) ve Askerî Akademi'de yetişen Yerel Ordu Taburu.",
+       "• Devriye: güvenlik ve istihbarat getirir.",
+       "• Taarruz: açığa çıkmış hücrelere saldırır, sivil riski taşır.",
+       "• Koruma: bölgeyi ve inşaatı sabotaja karşı korur; çatışmaya girmez ve hücre aramaz."
+      ]
+     },
+     {
+      "h": "Girişimler ve politikalar",
+      "metin": [
+       "Girişimler ile hizmet kurarsın: Altyapı, Sağlık, Eğitim, Yönetim, Ekonomi ve Güvenlik dallarında Enkaz Kaldırma, Sahra Hastanesi, Okul, Yerel Meclis, Muhbir Ağı, Kontrol Noktası, Askerî Akademi gibi yapılar. Bazıları belli bir dönemde açılır ya da ön koşul ister; inşaat kapasitesi sınırlıdır, yapılar sabote edilip onarılabilir.",
+       "Politikalar Güvenlik, Yönetişim, Toplum ve Ekonomi dallarındadır; siyasi sermaye ve bütçeyle alınır. Bazıları birbiriyle çelişir (Sıkı Angajman Kuralları ile Sert Müdahale Doktrini, Ademi Merkeziyet ile Güçlü Merkez, Sosyal Yardım Ağı ile Kemer Sıkma). Bağış Konferansı gibi bazıları tekrar tekrar kullanılabilir."
+      ]
+     },
+     {
+      "h": "Hava gücü",
+      "metin": [
+       "Hava gücü II. dönemde İHA Programı ve Hava Kuvvetleri Komutanlığı politikalarıyla, ardından düz arazide kurulan tek bir Hava Üssü ile açılır. İHA ve SİHA filoları keşif ve vuruş yapar, taarruz helikopterleri yakın destek verir, savaş uçakları vilayetin her yerine ağır vuruş yapar ve karargâhlara karşı en etkili silahtır.",
+       "Hava harekâtını birlik kartından ya da bölge panelindeki Hava desteği bölümünden yaparsın; vurulabilecek iller kırmızı yanar. Sivil kayıp riskini Sıkı Angajman ve hassas mühimmat azaltır. Gölge Cephesi güçlendikçe alçak uçan araçlar omuzdan atılan füzeyle vurulabilir. Ar-Ge'de (aynı anda tek proje) termal görüntülemeden sığınak delici bombaya kadar geliştirmeler vardır. Hava gücü Premium içeriğidir."
+      ]
+     },
+     {
+      "h": "Beş harita, beş felaket",
+      "metin": [
+       "• Tarsel Vilayeti (deprem): fay hattında enerji birikir ve artçı olarak boşalır. Deprem Güçlendirmesi ve Sismik İzleme Ağı korur ve önceden uyarır.",
+       "• Kesra Deltası (sel): nehir ilkbahar ve sonbaharda yükselir, setsiz alçak illeri su basar; çekilen su bereketli alüvyon bırakır. Taşkın Seti ve Pompa İstasyonu kur.",
+       "• Varzan Yaylası (kuraklık): yazın su stresi artar, kini ve isyancı devşirmeyi besler. Derin Su Kuyusu ve Damla Sulama Kooperatifi çözümdür.",
+       "• Halvarya Fiyortları (çığ): kar kışın birikir, çığ yolları kapatır; ısıtılmayan illerde halk üşür. Çığ Bariyeri ve Isınma Merkezi kur.",
+       "• Saranis Adaları (volkan ve dev dalga): kül bulutları ekonomiyi ve hizmetleri düşürür, feribotsuz adalar yalnız kalır. Volkan Gözlemevi, Dalgakıran ve Feribot Hattı önemlidir.",
+       "Her haritanın tehdidi üst çubukta bir gösterge olarak durur ve kendi harita katmanı vardır."
+      ]
+     },
+     {
+      "h": "Kazanmak ve kaybetmek",
+      "metin": [
+       "Zafere iki yol var: IV. dönem hedeflerini tutup yönetimi devretmek ya da meşruiyeti doruğa çıkarıp Gölge Cephesi'ni barış masasına getirmek. Zaferden sonra istersen Barış Dönemi ile oynamaya devam edebilirsin.",
+       "Meşruiyetin uzun süre çok düşük kalması, uluslararası desteğin tükenmesi, iflas ya da başkentin Gölge Cephesi'ne düşmesi harekâtı kaybettirir. Zorluk arttıkça olaylar sertleşir, gelir azalır ve isyancı daha sık, daha gizli hareket eder."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "campaign",
+    "baslik": "Campaign guide: run the mission from start to finish",
+    "ozet": "ReBirth's main mode, the Campaign: the four phases, key stats, choosing your HQ, units, initiatives, policies, air power and the rules of all five maps in one guide.",
+    "bolumler": [
+     {
+      "h": "What is the Campaign?",
+      "metin": [
+       "The Campaign is ReBirth's main mode. After a great disaster you coordinate the International Stabilization Mission: you rebuild a province, fight the Shadow Front and finally hand governance back to its people. The game has no levels: years pass on the same map and every decision sticks.",
+       "You can pause or run time at 1×, 2× or 4×; time stops while a window is open. Every month ends with a briefing and a newspaper."
+      ]
+     },
+     {
+      "h": "Setting up a new campaign",
+      "metin": [
+       "New campaign lets you pick a map, a scenario and a doctrine; Custom campaign also lets you set the difficulty (Easy, Normal, Hard).",
+       "• Doctrines: Development First, Security First, Diplomatic Accord.",
+       "• Scenarios: Standard Campaign, Year of Drought, Capital Under Siege, After the Ceasefire, Lone Mission. Scenarios can be combined, but Siege and Ceasefire can't be picked together.",
+       "The free version plays a full campaign on Tarsel with the Standard Campaign and Development First; the other maps, scenarios, doctrines and Custom campaign unlock with Premium."
+      ]
+     },
+     {
+      "h": "Choose your headquarters",
+      "metin": [
+       "In a new campaign, time does not start until you choose the Mission HQ. Use Set up HQ, Recommended (the capital) or Random. The HQ district and its neighbours start more stable, and your starting units are stationed there.",
+       "The Shadow Front is born in a different, hidden district every game: usually far from your HQ, in terrain that hides it such as mountains, forests or borders. On day one an informant gives a vague but true hint. You need intelligence to find its headquarters."
+      ]
+     },
+     {
+      "h": "The four phases",
+      "metin": [
+       "• I. Emergency Response: stability in the capital, rubble clearance, order in a few districts.",
+       "• II. Reconstruction: most districts under government control, better services and legitimacy, local councils.",
+       "• III. Development and Local Power: the Military Academy and Local Army battalions, tax revenue overtaking donations, a successful election.",
+       "• IV. Handover: few foreign troops, no district held by insurgents, high stability and legitimacy. Hold the objectives for a while to win.",
+       "Each phase has a foreign troop cap that shrinks towards the end: over time you must hand the work to local forces."
+      ]
+     },
+     {
+      "h": "Reading the stats",
+      "metin": [
+       "National stats: Budget, Legitimacy, International support, Political capital, Inflation and Foreign Troops. District stats: Stability, Support, Trust, Grievance, insurgent Influence and Intelligence. Each district is under government control, Contested or held by the Shadow Front.",
+       "Trust is a district's memory and fades very slowly; so does grievance. Tap any stat to see what drives it.",
+       "A budget deficit doesn't end the game at once, but it brings interest, lost support and higher costs; a long or deep deficit leads to bankruptcy."
+      ]
+     },
+     {
+      "h": "The army and its orders",
+      "metin": [
+       "Ground units move along the road network; air units fly straight between districts. The main units: Infantry Company, Mechanized Unit (strong but with high civilian risk), Gendarmerie Company (excellent for public order and outside the foreign troop cap; needs Police Reform), Special Forces, Engineer Company (speeds up construction, clears traps), Local Militia (cheap, but may switch sides when support is low) and the Local Army Battalion trained at the Military Academy.",
+       "• Patrol: brings security and intelligence.",
+       "• Assault: attacks exposed cells and carries civilian risk.",
+       "• Guard: protects the district and construction from sabotage; it doesn't fight or search for cells."
+      ]
+     },
+     {
+      "h": "Initiatives and policies",
+      "metin": [
+       "Initiatives build services across Infrastructure, Health, Education, Governance, Economy and Security: Rubble Clearance, field hospitals, schools, Local Council, Informant Network, checkpoints, the Military Academy and more. Some unlock in a later phase or need a prerequisite; construction capacity is limited, and buildings can be sabotaged and repaired.",
+       "Policies come in Security, Governance, Society and Economy branches and cost political capital and budget. Some exclude each other (Strict Rules of Engagement vs Hard-Line Doctrine, Decentralization vs Strong Center, Social Safety Net vs Austerity). A few, such as the Donor Conference, can be used again and again."
+      ]
+     },
+     {
+      "h": "Air power",
+      "metin": [
+       "Air power opens in Phase II with the Drone Program and Air Force Command policies, then a single Air Base built on flat ground. Recon and armed drone squadrons scout and strike, attack helicopters give close support, and fighter jets hit anywhere in the province and are the most effective weapon against headquarters.",
+       "Order air operations from a unit card or the Air support section of the district panel; districts you can strike glow red. Strict Rules of Engagement and precision munitions lower the civilian risk. As the Shadow Front grows, low-flying aircraft can be hit by shoulder-fired missiles. R&D (one project at a time) offers upgrades from thermal imaging to bunker busters. Air power is Premium content."
+      ]
+     },
+     {
+      "h": "Five maps, five disasters",
+      "metin": [
+       "• Tarsel Province (earthquake): energy builds up on the fault line and is released as aftershocks. Seismic Retrofit and the Seismic Monitoring Network protect you and warn in advance.",
+       "• Kesra Delta (flood): the river rises in spring and autumn and floods low districts without levees; receding water leaves fertile silt. Build Flood Levees and Pumping Stations.",
+       "• Varzan Plateau (drought): water stress rises in summer and feeds grievance and insurgent recruitment. Deep Water Wells and the Drip Irrigation Cooperative are the answer.",
+       "• Halvarya Fjords (avalanche): snow piles up in winter and avalanches close roads; people in unheated districts freeze. Build Avalanche Barriers and Warming Centers.",
+       "• Saranis Islands (volcano and giant wave): ash clouds hurt the economy and services, and islands without ferries are cut off. The Volcano Observatory, the Breakwater and Sea Wall and the Ferry Line matter most.",
+       "Each map's threat has its own gauge on the top bar and its own map layer."
+      ]
+     },
+     {
+      "h": "Winning and losing",
+      "metin": [
+       "There are two roads to victory: hold the Phase IV objectives and hand over governance, or raise legitimacy to its peak and bring the Shadow Front to the peace table. After winning you can keep playing with Continue into the Peace Era.",
+       "Legitimacy staying very low for long, international support running out, bankruptcy or the capital falling to the Shadow Front lose the campaign. Higher difficulty makes events harsher, cuts income and makes the insurgents act more often and more covertly."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kimlik": "cok-oyunculu",
+   "tarih": "2026-11-29",
+   "gorsel": "assets/img/rehber/cok-oyunculu.jpg",
+   "tr": {
+    "adres": "cok-oyunculu",
+    "baslik": "Çok Oyunculu rehberi: arkadaşınla 1v1 canlı maç",
+    "ozet": "ReBirth Çok Oyunculu: oda kur, kodu arkadaşına ver, biriniz Misyon, diğeriniz İsyancı olsun. Kurulum, maç akışı, kazanma koşulları ve erişim.",
+    "bolumler": [
+     {
+      "h": "Çok Oyunculu nedir?",
+      "metin": [
+       "Android 2.3.0 ile gelen Çok Oyunculu, bir arkadaşınla canlı 1v1 maçtır. Biriniz Misyon'u, diğeriniz Gölge Cephesi'ni (İsyancı) yönetir; aynı haritada, aynı anda. Ana menüdeki mavi küre simgeli Çok Oyunculu düğmesinden girilir.",
+       "Çok Oyunculu şimdilik yalnız Android'de; iOS ve bilgisayar sürümlerinde henüz yok."
+      ]
+     },
+     {
+      "h": "Başlamadan önce",
+      "metin": [
+       "Oynamak için hesabının Play Games'e bağlı olması gerekir. Misafir hesapla girersen Play Games ile bağlan çıkar; bağlanana kadar Oda kur ve Odaya katıl kullanılamaz."
+      ]
+     },
+     {
+      "h": "Oda kurmak",
+      "metin": [
+       "Lobide Oda kur'a dokun ve maçı ayarla:",
+       "• Harita.",
+       "• Taraf: Misyon, İsyancı ya da Rastgele. Arkadaşın öteki tarafı alır.",
+       "• Hız (1× ya da 2×) ve maçın süresi.",
+       "• Karargâh seçimi: açıksa maç başında iki taraf karargâhını aynı anda ve gizlice seçer; süresi içinde seçmeyen için oyun rastgele seçer.",
+       "Bekleme ekranında büyük harflerle oda kodu görünür: Kodu kopyala ya da Paylaş ile arkadaşına gönder."
+      ]
+     },
+     {
+      "h": "Odaya katılmak",
+      "metin": [
+       "Odaya katıl'a dokun, arkadaşının verdiği 6 haneli kodu gir ve Hazır de. Oda sahibi Başlat'a dokununca maç başlar."
+      ]
+     },
+     {
+      "h": "Maç sırasında",
+      "metin": [
+       "Maçta hız değiştirilemez ve kayıt yoktur. Duraklatma menüsünde Oyuna dön, Mola iste, Ayarlar ve Teslim ol bulunur; menü açıkken maç durmaz. Mola hakkı sınırlıdır. Hedef kartındaki hâkimiyet çubuğu kimin önde olduğunu gösterir.",
+       "Bağlantın koparsa yeniden bağlanmak için bir süre tanınır; dönemezsen kalan taraf kazanır."
+      ]
+     },
+     {
+      "h": "Maç nasıl biter?",
+      "metin": [
+       "Erken zafer koşulları iki tarafa da açıktır: hareketin dağılması, nüfus hâkimiyeti ya da karargâhın düşmesi gibi koşulların bir süre korunması gerekir. Maç erken bitmezse süre sonunda hâkimiyet puanı kazananı belirler; sonuç berabere de olabilir. Teslim olmak ya da maçtan çıkmak yenilgi sayılır.",
+       "Sonuç ekranından Yeniden oda kur ile rövanş açabilirsin."
+      ]
+     },
+     {
+      "h": "Erişim: abonelik ve davet",
+      "metin": [
+       "Odaya katılmak her zaman ücretsizdir. Oda kurmak için Çok Oyunculu aboneliği (haftalık, aylık ya da 3 aylık; ilk 3 gün ücretsiz deneme, Google Play'den istediğin an iptal) ya da geçerli bir erişim hakkı gerekir.",
+       "Arkadaşını davet et ile davet bağlantını paylaşabilirsin: bağlantıyla gelen yeni oyuncu 24 saat erişim kazanır. Tek oyunculu oyunun tamamı abonelik gerektirmez."
+      ]
+     },
+     {
+      "h": "İpuçları",
+      "metin": [
+       "• Misyon olarak oynuyorsan karargâhını korunabilir bir yere kur ve istihbarata yatırım yap: rakip gizlenmeye çalışacak.",
+       "• İsyancı olarak oynuyorsan halkın desteğini kazanmak silahtan daha uzun soluklu bir zafer getirir.",
+       "• Hâkimiyet çubuğunu sık kontrol et: süre bittiğinde önde olan kazanır."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "multiplayer",
+    "baslik": "Multiplayer guide: live 1v1 matches with a friend",
+    "ozet": "ReBirth Multiplayer: create a room, give the code to a friend, one plays the Mission and the other the Insurgents. Setup, match flow, win conditions and access.",
+    "bolumler": [
+     {
+      "h": "What is Multiplayer?",
+      "metin": [
+       "Multiplayer, added in Android 2.3.0, is a live 1v1 match with a friend. One of you leads the Mission and the other the Shadow Front (Insurgent), on the same map at the same time. Enter it with the blue globe Multiplayer button on the main menu.",
+       "For now Multiplayer is Android-only; it is not yet available on iOS or PC."
+      ]
+     },
+     {
+      "h": "Before you start",
+      "metin": [
+       "Your account must be linked to Play Games. If you play as a guest you'll see Connect Play Games; Create room and Join room stay unavailable until you connect."
+      ]
+     },
+     {
+      "h": "Creating a room",
+      "metin": [
+       "Tap Create room in the lobby and set up the match:",
+       "• The map.",
+       "• Side: Mission, Insurgent or Random. Your friend takes the other side.",
+       "• Speed (1× or 2×) and the match duration.",
+       "• HQ selection: when it's on, both sides secretly pick their headquarters at the same time at the start; if someone doesn't pick in time, the game picks for them.",
+       "The waiting screen shows the room code in large letters: send it to your friend with Copy code or Share."
+      ]
+     },
+     {
+      "h": "Joining a room",
+      "metin": [
+       "Tap Join room, enter the 6-digit code your friend gave you and tap Ready. The match starts when the host taps Start."
+      ]
+     },
+     {
+      "h": "During the match",
+      "metin": [
+       "Speed can't be changed and there are no saves. The pause menu has Return to game, Request pause, Settings and Surrender; the match keeps running while the menu is open. Pauses are limited. The dominance bar on the objectives card shows who is ahead.",
+       "If you lose your connection you get some time to reconnect; if you don't come back, the remaining side wins."
+      ]
+     },
+     {
+      "h": "How a match ends",
+      "metin": [
+       "Early victory conditions are open to both sides: conditions such as the movement scattering, dominance over the population or a headquarters falling must be held for a while. If nobody wins early, the dominance score decides the winner when time runs out; the match can also end in a draw. Surrendering or leaving counts as a defeat.",
+       "From the results screen, Create new room sets up a rematch."
+      ]
+     },
+     {
+      "h": "Access: subscription and invites",
+      "metin": [
+       "Joining a room is always free. Creating a room needs a Multiplayer subscription (weekly, monthly or 3 months; 3-day free trial, cancel any time on Google Play) or a valid access pass.",
+       "Use Invite a friend to share your invite link: a new player who arrives through it gets 24 hours of access. The whole single-player game needs no subscription."
+      ]
+     },
+     {
+      "h": "Tips",
+      "metin": [
+       "• As the Mission, put your HQ somewhere defensible and invest in intelligence: your rival will try to hide.",
+       "• As the Insurgents, winning the people over brings a longer-lasting victory than weapons alone.",
+       "• Keep an eye on the dominance bar: whoever is ahead when time runs out wins."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kimlik": "golge-cephesi",
+   "tarih": "2026-11-29",
+   "gorsel": "assets/img/rehber/golge-cephesi.jpg",
+   "tr": {
+    "adres": "golge-cephesi",
+    "baslik": "Gölge Cephesi rehberi: öteki tarafı yönet",
+    "ozet": "Gölge Cephesi kipinde isyancı Konsey'in başındasın: hücreler, eylemler, gizli yapılar, kontrol noktası, Konsey kararları ve barış masasına giden yol.",
+    "bolumler": [
+     {
+      "h": "Gölge Cephesi nedir?",
+      "metin": [
+       "Ana menüdeki \"Yeni mod · Öteki taraf\" satırından açılan Gölge Cephesi'nde tarafları değiştirirsin: Gölge Cephesi'nin Konsey Başkanısın, misyonu oyun yönetir. Konsey'i topla ile başlarsın; danışmanın Lira Maven'dir.",
+       "Oyunun ödüllendirdiği yol siyasidir. Silah yalnız askerî ve güvenlik hedeflerine karşı kullanılır; sivil hedef ya da yardım konvoyu saldırısı yoktur. Gölge Cephesi Premium kipidir; beş haritada da oynanır."
+      ]
+     },
+     {
+      "h": "Karargâh",
+      "metin": [
+       "Önce misyon karargâhını seçer ve sana gösterir. Sonra sen kendi karargâhını seçersin; başkente ve misyon karargâhına bitişik olamaz. Misyon senin karargâhının yerini başta bilmez: gizli kalman en büyük kalkanındır."
+      ]
+     },
+     {
+      "h": "Kaynaklar",
+      "metin": [
+       "• Militan ve Fon: eylemlerinin ve hücrelerinin yakıtı.",
+       "• Halk güveni: hareketin asıl gücü.",
+       "• Dikkat: yükseldikçe misyon sertleşir (muhbirler, sıkıyönetim, büyük operasyonlar).",
+       "• Masa: barış masasına giden baskı."
+      ]
+     },
+     {
+      "h": "Hücreler ve tutumlar",
+      "metin": [
+       "Gerilla Timi, Siyasi Ağ ve Sabotaj Ekibi hücrelerin ve tek bir karargâhın vardır. Hücreler yalnız komşu ile hareket eder (Taşı ya da Zorla yürüyüş). Her hücreye bir tutum verirsin: Gizlen, Örgütle, Mücadele ya da Savun."
+      ]
+     },
+     {
+      "h": "Eylemler ve gizli yapılar",
+      "metin": [
+       "Eylemler siyaset, silahlı, sabotaj, lojistik ve örgüt kollarına ayrılır: Bildiri dağıt, Gösteri / grev, Pusu kur, Karakola baskın, Yolu kes, Kaçakçılık hattı, Dış destek gibi. Her eylem misyonda gecikmeli bir tepki zinciri başlatır; bir bölgede baskıyı yeterince artırırsan misyon oradan çekilir.",
+       "Dağ kampı, Gizli klinik, Korsan radyo, Halk komitesi gibi gizli yapılar kurabilirsin. Misyonun istihbaratı bir yapının gizliliğini aşarsa yapı bulunur."
+      ]
+     },
+     {
+      "h": "Konsey ve doktrinler",
+      "metin": [
+       "Konsey kararları Strateji, Siyaset, Silahlı Mücadele ve Örgüt dallarındadır; süreli emirler de verebilirsin. Beş doktrinden birini seçersin: Halk hareketi, Dağ gerillası, Gölge devlet, Sınır ağı ya da Yeraltı ağı.",
+       "Hareket dört aşamadan geçer: Kıvılcım, Örgütlenme, Yükseliş ve Barış Masası."
+      ]
+     },
+     {
+      "h": "Kontrol noktası",
+      "metin": [
+       "Yolculuktaki bir hücre misyonun kontrol noktasında durdurulabilir. Jandarmanın sorularını sen cevaplarsın; tutarsız cevaplar şüpheyi artırır. Sonuç geçiş, arama, gözaltı ya da çatışma olabilir. Sorular ve seçenekler her seferinde karışık gelir."
+      ]
+     },
+     {
+      "h": "Kazanmak ve kaybetmek",
+      "metin": [
+       "• Zafer: Barış masası (en iyi son), Özerklik, Misyon çekildi ya da Başkent düştü (askerî zafer).",
+       "• Yenilgi: Devir teslim (misyon işini bitirdi), Hareket dağıldı, Halk yüz çevirdi ya da Silahlar sustu (af teklifini kabul).",
+       "Misyonun zorluğunu sen seçersin: Kolay misyon geç tepki verir ve hava gücü kullanmaz, Zor misyon anında tepki verir ve tam hava gücüyle büyük operasyonlar yapar."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "shadow-front",
+    "baslik": "Shadow Front guide: lead the other side",
+    "ozet": "In Shadow Front you lead the insurgent Council: cells, actions, hidden structures, checkpoints, Council decisions and the road to the peace table.",
+    "bolumler": [
+     {
+      "h": "What is Shadow Front?",
+      "metin": [
+       "Opened from the \"New mode · The other side\" row on the main menu, Shadow Front swaps sides: you are the Council Chair of the Shadow Front, and the game runs the Mission. You start with Convene the Council; your advisor is Lira Maven.",
+       "The game rewards the political road. Weapons are only used against military and security targets; there are no attacks on civilians or aid convoys. Shadow Front is a Premium mode and is played on all five maps."
+      ]
+     },
+     {
+      "h": "Headquarters",
+      "metin": [
+       "First the Mission chooses its headquarters and shows it to you. Then you choose yours; it can't be next to the capital or the Mission HQ. The Mission doesn't know where your headquarters is at first: staying hidden is your best shield."
+      ]
+     },
+     {
+      "h": "Resources",
+      "metin": [
+       "• Militants and Funds: the fuel for your actions and cells.",
+       "• Public trust: the movement's real strength.",
+       "• Heat: the higher it gets, the harder the Mission hits back (informants, martial law, large operations).",
+       "• Desk: the pressure that leads to the peace table."
+      ]
+     },
+     {
+      "h": "Cells and stances",
+      "metin": [
+       "You have Guerrilla Teams, Political Networks and Sabotage Crews, plus a single headquarters. Cells only move to neighbouring districts (Move or Forced march). Give each cell a stance: Hide, Organize, Fight or Defend."
+      ]
+     },
+     {
+      "h": "Actions and hidden structures",
+      "metin": [
+       "Actions fall into political, armed, sabotage, logistics and organization branches: Hand out leaflets, Protest / strike, Set an ambush, Raid the outpost, Cut the road, Smuggling route, Foreign backing and more. Each action sets off a delayed chain of reactions from the Mission; push the pressure high enough in a region and the Mission withdraws from it.",
+       "You can build hidden structures such as a Mountain camp, Secret clinic, Pirate radio or People's committee. If the Mission's intelligence beats a structure's secrecy, it is found."
+      ]
+     },
+     {
+      "h": "The Council and doctrines",
+      "metin": [
+       "Council decisions come in Strategy, Politics, Armed Struggle and Organization branches, and you can also issue timed orders. Pick one of five doctrines: People's movement, Mountain guerrilla, Shadow state, Border network or Underground network.",
+       "The movement goes through four stages: Spark, Organization, Rise and The Peace Table."
+      ]
+     },
+     {
+      "h": "Checkpoints",
+      "metin": [
+       "A travelling cell can be stopped at a Mission checkpoint. You answer the gendarmes' questions; inconsistent answers raise suspicion. The result can be passage, a search, detention or a firefight. Questions and options are shuffled every time."
+      ]
+     },
+     {
+      "h": "Winning and losing",
+      "metin": [
+       "• Victory: Peace talks (the best ending), Autonomy, The Mission withdrew or The capital has fallen (a military victory).",
+       "• Defeat: Handover (the Mission finished its job), The movement scattered, The people turned away or The guns fell silent (accepting the amnesty).",
+       "You choose the Mission's difficulty: an Easy Mission reacts late and uses no air power, a Hard Mission reacts instantly and runs large operations with full air power."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kimlik": "kriz-masasi",
+   "tarih": "2026-11-29",
+   "gorsel": "assets/img/rehber/kriz-masasi.jpg",
+   "tr": {
+    "adres": "kriz-masasi",
+    "baslik": "Kriz Masası rehberi: yedi kısa ve zorlu görev",
+    "ozet": "Kriz Masası'nda her biri kendi kuralları ve mini oyunuyla gelen yedi kısa görev var. Görevler, yıldızlar ve her görev için ipuçları.",
+    "bolumler": [
+     {
+      "h": "Kriz Masası nedir?",
+      "metin": [
+       "Kriz Masası, ana menüden açılan kısa ve zorlu görevlerdir; her biri yaklaşık 20–30 dakika sürer ve üç yıldız üzerinden değerlendirilir. Her görevin kendi kuralları, kendi masası (mini oyunu), kendi kararları (Görev Kararları), yapıları ve olayları vardır; görevle ilgisi olmayan sistemler kapalıdır.",
+       "Kriz Masası harekât kaydına dokunmaz, kendi otomatik kaydı vardır. Kriz Masası Premium içeriğidir."
+      ]
+     },
+     {
+      "h": "Yıldızlar ve kilitler",
+      "metin": [
+       "İlk üç görev baştan açıktır; sonrakiler toplam yıldız sayın arttıkça açılır. Bir görevi yeniden oynayıp daha çok yıldız toplayabilirsin."
+      ]
+     },
+     {
+      "h": "1. Kolera Salgını (Tarsel)",
+      "metin": [
+       "Vaka Haritası masasında sokak planı üzerinde vakaları izleyip kirli pompayı bul: numune al ya da pompayı kapat. Karantina ve aşıyla yayılmayı kes."
+      ]
+     },
+     {
+      "h": "2. Kuşatılmış Başkent (Varzan)",
+      "metin": [
+       "Savunma Planı masasında takviye gelene kadar dört kapıyı tut. Barikat ve mayın kur, keşifle dalganın geleceği kapıyı önceden bul, ikmali ve morali koru."
+      ]
+     },
+     {
+      "h": "3. Barajın Gölgesinde (Kesra)",
+      "metin": [
+       "Baraj masasında çatlağa harç enjekte et ve savak kapaklarıyla hazneyi yönet: fazla açarsan aşağıdaki vadiyi su basar. Güçlendirmeyi sabotaja karşı tamamla."
+      ]
+     },
+     {
+      "h": "4. Seçime 60 Gün (Tarsel)",
+      "metin": [
+       "Kampanya masasında her hafta kampanya kartları oyna, yalan haberleri söndür, anketi yukarı taşı ve sandık güvenliğini planla. Sonucu seçim gecesi belirler."
+      ]
+     },
+     {
+      "h": "5. Yardım Koridoru (Varzan)",
+      "metin": [
+       "Rota Masası'nda yolları İHA ve muhbirlerle keşfet, rota ve eskort seç, aç köylere konvoyu ulaştır."
+      ]
+     },
+     {
+      "h": "6. Yılanın Başı (Tarsel)",
+      "metin": [
+       "İstihbarat Panosu'nda muhbir bilgisi, telsiz kerterizi, İHA ve esir ipuçlarıyla olası yerleri birer birer ele; sonra karargâhı vur."
+      ]
+     },
+     {
+      "h": "7. Kış Kapıda (Tarsel)",
+      "metin": [
+       "Kış Lojistiği masasında kasaları çadırkentlere taşı, prefabrik partilerini sırala, yakıtı yetiştir ve karla kapanan yolları küre."
+      ]
+     },
+     {
+      "h": "İpuçları",
+      "metin": [
+       "• Görev başında brifingi ve yıldız hedeflerini oku: üç yıldız çoğu zaman yalnız kazanmaktan fazlasını ister.",
+       "• Masa ekranındaki bilgi asıl kaynağındır; kararlarını masaya bakarak ver.",
+       "• Bir görevde takılırsan önce diğer açık görevlerden yıldız topla."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "crisis-desk",
+    "baslik": "Crisis Desk guide: seven short, tough missions",
+    "ozet": "The Crisis Desk holds seven short missions, each with its own rules and mini-game. The missions, the stars and tips for each one.",
+    "bolumler": [
+     {
+      "h": "What is the Crisis Desk?",
+      "metin": [
+       "The Crisis Desk, opened from the main menu, offers short and tough missions; each takes about 20–30 minutes and is rated out of three stars. Every mission has its own rules, its own desk (mini-game), its own decisions (Mission Orders), buildings and events; systems that don't matter to the mission are switched off.",
+       "The Crisis Desk doesn't touch your campaign save and has its own autosave. It is Premium content."
+      ]
+     },
+     {
+      "h": "Stars and unlocks",
+      "metin": [
+       "The first three missions are open from the start; the rest unlock as your total stars grow. You can replay a mission to earn more stars."
+      ]
+     },
+     {
+      "h": "1. Cholera Outbreak (Tarsel)",
+      "metin": [
+       "On the Case Map desk, track cases on the street plan and find the contaminated pump: take a sample or shut it down. Stop the spread with quarantine and vaccines."
+      ]
+     },
+     {
+      "h": "2. Capital Under Siege (Varzan)",
+      "metin": [
+       "On the Defense Plan desk, hold the four gates until reinforcements arrive. Build barricades and mines, scout ahead to learn which gate the next wave will hit, and keep supplies and morale up."
+      ]
+     },
+     {
+      "h": "3. In the Shadow of the Dam (Kesra)",
+      "metin": [
+       "On the Dam desk, inject grout into the crack and manage the reservoir with the spillway gates: open them too far and the valley below floods. Finish the reinforcement before saboteurs strike."
+      ]
+     },
+     {
+      "h": "4. 60 Days to the Election (Tarsel)",
+      "metin": [
+       "On the Campaign desk, play campaign cards each week, put out fake news, push the polls up and plan ballot security. Election night decides the result."
+      ]
+     },
+     {
+      "h": "5. Aid Corridor (Varzan)",
+      "metin": [
+       "On the Route Desk, scout the roads with drones and informants, choose a route and an escort, and get the convoy to the hungry villages."
+      ]
+     },
+     {
+      "h": "6. Head of the Snake (Tarsel)",
+      "metin": [
+       "On the Intelligence Board, rule out the possible locations one by one with informant tips, radio direction finding, drones and prisoner leads; then strike the headquarters."
+      ]
+     },
+     {
+      "h": "7. Winter Draws Near (Tarsel)",
+      "metin": [
+       "On the Winter Logistics desk, move crates to the tent cities, schedule the prefab batches, keep the fuel coming and plough the roads closed by snow."
+      ]
+     },
+     {
+      "h": "Tips",
+      "metin": [
+       "• Read the briefing and the star goals at the start: three stars usually take more than just winning.",
+       "• The desk screen is your main source of information; decide by reading the desk.",
+       "• If you get stuck on one mission, earn stars in the other open missions first."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kimlik": "haftalik-etkinlik",
+   "tarih": "2026-11-29",
+   "gorsel": "assets/img/rehber/haftalik-etkinlik.jpg",
+   "tr": {
+    "adres": "haftalik-etkinlik",
+    "baslik": "Haftalık Etkinlik rehberi: herkes aynı koşullarda",
+    "ozet": "Her hafta yeni bir harita ve özel kurallar: Haftalık Etkinlik nasıl çalışır, skor nasıl hesaplanır ve Haftanın En'leri listesine nasıl girilir.",
+    "bolumler": [
+     {
+      "h": "Haftalık Etkinlik nedir?",
+      "metin": [
+       "Her hafta bir harita ve özel kurallarla gelen yarışmadır. Hafta Pazartesi 00:00'da başlar, Pazar 23:59'da biter (Türkiye saati). Yeni etkinlik için oyunu güncellemen gerekmez.",
+       "Ana menüde Yeni oyun'un üstündeki ayrı renkli düğmeden girilir; düğmede kalan süre ve sıran yazar. Etkin bir hafta yokken düğme görünmez. Haftalık Etkinlik Premium üyelere açıktır; diğer oyuncular kuralları ve ilk 3'ü görebilir."
+      ]
+     },
+     {
+      "h": "Herkes aynı koşullarda",
+      "metin": [
+       "O hafta herkes aynı tohumla oynar: olaylar ve isyanın doğuşu herkes için aynıdır. Fark yalnız senin kararlarından çıkar."
+      ]
+     },
+     {
+      "h": "Haftanın kuralları",
+      "metin": [
+       "Kurallar ekranda çip olarak görünür. Örnekler: Durmayan zaman (duraklatma yok), isyanın birden çok ilde başlaması, bütçe ya da yardım çarpanları, kapalı hava gücü, birlik sınırı, felaket şiddeti, isyan hızı, yasaklı girişim ve politikalar. Karargâh kuralı da haftaya göre değişebilir."
+      ]
+     },
+     {
+      "h": "Deneme ve kayıt",
+      "metin": [
+       "Oyun sabit bir sürede ya da daha önce zafer veya yenilgiyle biter. Deneme hakkın sınırsızdır, en iyi sonucun sayılır. Elle kayıt yoktur; otomatik kayıt vardır ve Devam et kaldığın yerden sürdürür. Baştan başla ile yeni bir deneme açarsın."
+      ]
+     },
+     {
+      "h": "Skor",
+      "metin": [
+       "Her haftanın 2–3 ölçütü vardır: puan, barışa en kısa sürede ulaşma (yalnız zaferde), ortalama istikrar, meşruiyet, en az sivil olay ya da en uzun yönetim gibi. Sonuç ekranı seni kendi en iyinle kıyaslar; skor tablosundaki değerin yalnız iyileşebilir. İnternet yokken sonucun sırada bekler ve bağlanınca gönderilir.",
+       "Skor tablosunda Play Games'e bağlıysan Play Games adın, değilsen \"Koordinatör 4821\" gibi otomatik bir ad görünür."
+      ]
+     },
+     {
+      "h": "Haftanın En'leri",
+      "metin": [
+       "Ana menüdeki Haberler panelinin üçüncü sekmesi Haftanın En'leri'dir: o haftanın ölçütlerinde ilk 3 oyuncu, senin sıran ve geçen haftanın kazananları. Bu liste herkese açıktır."
+      ]
+     },
+     {
+      "h": "İpuçları",
+      "metin": [
+       "• Başla'ya basmadan önce kural çiplerini oku: o haftanın kuralı stratejini baştan değiştirebilir.",
+       "• Aynı tohum demek, olayların sırasının da aynı olması demek: bir denemede öğrendiğin şeyi sonrakinde kullan.",
+       "• Ölçütlere göre oyna: barış ölçütü varsa hız, istikrar ölçütü varsa sağlam ilerleme kazandırır."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "weekly-event",
+    "baslik": "Weekly Event guide: same conditions for everyone",
+    "ozet": "A new map and special rules every week: how the Weekly Event works, how the score is calculated and how to get into the Best of the Week list.",
+    "bolumler": [
+     {
+      "h": "What is the Weekly Event?",
+      "metin": [
+       "A competition with a map and special rules every week. The week starts on Monday at 00:00 and ends on Sunday at 23:59 (Turkey time, UTC+3). You don't need to update the game for a new event.",
+       "Enter from the separately coloured button above New game on the main menu; it shows the time left and your rank. The button is hidden when no week is active. The Weekly Event is open to Premium members; other players can see the rules and the top 3."
+      ]
+     },
+     {
+      "h": "Same conditions for everyone",
+      "metin": [
+       "That week everyone plays with the same seed: events and the insurgency's birth are the same for all. The only difference is your decisions."
+      ]
+     },
+     {
+      "h": "This week's rules",
+      "metin": [
+       "Rules show up as chips on screen. Examples: Relentless time (no pausing), the insurgency starting in several districts, budget or aid multipliers, no air power, a unit cap, disaster strength, insurgency speed, banned initiatives and policies. The HQ rule can also change from week to week."
+      ]
+     },
+     {
+      "h": "Attempts and saves",
+      "metin": [
+       "A run ends after a fixed time, or earlier with a victory or defeat. Attempts are unlimited and your best result counts. There are no manual saves; the game autosaves and Continue picks up where you left off. Start over opens a fresh attempt."
+      ]
+     },
+     {
+      "h": "Score",
+      "metin": [
+       "Each week has 2–3 criteria, such as score, fastest peace (victories only), average stability, legitimacy, fewest civilian incidents or longest rule. The results screen compares you with your personal best; your value on the leaderboard can only improve. Without internet, your result waits in a queue and is sent when you're back online.",
+       "On the leaderboard you appear with your Play Games name if you're linked, otherwise with an automatic name such as \"Coordinator 4821\"."
+      ]
+     },
+     {
+      "h": "Best of the Week",
+      "metin": [
+       "The third tab of the News panel on the main menu is Best of the Week: the top 3 players for that week's criteria, your own rank and last week's winners. This list is open to everyone."
+      ]
+     },
+     {
+      "h": "Tips",
+      "metin": [
+       "• Read the rule chips before you tap Start: a week's rule can change your whole strategy.",
+       "• The same seed means events come in the same order too: use what you learned in one attempt in the next.",
+       "• Play to the criteria: a peace criterion rewards speed, a stability criterion rewards steady progress."
+      ]
+     }
     ]
    }
   },
@@ -123,34 +992,70 @@
     "baslik": "Sefer rehberi: ülkeni altmış yıl boyunca yönet",
     "ozet": "ReBirth'ün ülke yönetimi modu Sefer'de ekonomi, Meclis, diplomasi, Kıtalar Konseyi ve savaş: başlamadan önce bilmen gerekenler ve ipuçları.",
     "bolumler": [
-     {"h": "Sefer nedir?", "metin": [
-      "Sefer (Beta), ReBirth'ün büyük strateji modu. Bu kez bir vilayeti değil, bütün bir ülkeyi yönetiyorsun: 2031'den başlayarak altmış yıl boyunca, Aldorya kıtasında.",
-      "Başlamak için ana menüde Yeni oyun → Sefer'i seç ve beş ülkeden birini al: Tarsel, Kesra, Varzan, Halvarya ya da Saranis. Her ülkenin kendi yönetim biçimi, gelenekleri ve sorunları var."]},
-     {"h": "Ülkeni tanı", "metin": [
-      "Hazine, büyüme, borç, enflasyon, işsizlik, istikrar, halk desteği, Meclis desteği, siyasi sermaye, uluslararası itibar ve teknoloji ülkenin nabzıdır. Her ay sonundaki kısa rapor neyin iyiye, neyin kötüye gittiğini özetler."]},
-     {"h": "Meclis, kanunlar ve anayasa", "metin": [
-      "Bütçeyi dengele, kanunlarını Meclis'ten geçir ve seçimlere hazırlan. Koalisyon ortağınla yollarını ayırabilirsin; bedelini ve ortağın küskünlüğünü önceden görürsün.",
-      "Anayasayı değiştirmek için komisyon kurar, Meclis'ten geçirir ya da halkoylamasına gidersin. Ülkelerin gelenekleri reformla değişebilir ya da kaldırılabilir."]},
-     {"h": "Araştırma ve Yükseliş Yolu", "metin": [
-      "Araştırma ağacı ve Yükseliş Yolu, ülkenin geleceğini çağlar boyunca şekillendirir. Hangi alana yatırım yaptığın, ekonomini, ordunu ve itibarını yıllar sonra bile etkiler."]},
-     {"h": "Ekonomi, dış ticaret ve savunma", "metin": [
-      "• Dış ticaret: her mal için yerli üretimi, kimden alıp kime satacağını sen seçersin. Uzak güçler ucuz mal sunar ama teslimat riski taşır.",
-      "• Yatırım: uzman heyetleri, yurt dışı yatırım ve yabancı yatırım teşviki ekonomini büyütür.",
-      "• Savunma: güvenlik bütçesini silahlı kuvvetler, jandarma ve istihbarat arasında paylaşırsın; savunma sanayii yatırımla büyür ve silah ihracatına açılır."]},
-     {"h": "Diplomasi ve Kıtalar Konseyi", "metin": [
-      "Anlaşmalar yap, Konsey'e önerge ver, oylamalarda tarafını seç. Kıta gerginliği herkesin gözü önündedir; tırmanan krizlerde dostlarına silah yardımı ve gönüllü gönderebilirsin.",
-      "Konsey yaptırımları ambargoya dönüşebilir. Ortaklarınla ticareti kısıtlamak ya da askıya almak da senin elinde."]},
-     {"h": "Savaş ve fetih", "metin": [
-      "Ordularını haritada yönet, Taarruz Harekâtı ekranında saldırını planla ve gerçek zamanlı izle.",
-      "Fethettiğin toprakları askerî, sivil ya da özerk yönetimle idare et; her biri direnişi, uyumu, geliri ve itibarı farklı etkiler. Barış masasında kukla devlet kurabilirsin. Büyük krizlerde Dünya Uzlaşı Asamblesi toplanır: küresel ateşkes, yaptırımlar ve barış gücü kararları alınır."]},
-     {"h": "Ülkene in", "metin": [
-      "Ülkeni 3B haritada gör; yatırımları, afetleri ve seçim mitinglerini yerinde izle."]},
-     {"h": "İpuçları", "metin": [
-      "• Bütçe açığını büyütme: borç ve enflasyon istikrarı yavaş yavaş aşındırır.",
-      "• Siyasi sermayeni büyük reformlara sakla.",
-      "• Komşularınla ilişkini izle: gerginlik ve kötü şöhret seni kıtada yalnız bırakabilir.",
-      "• Savaş açmadan önce fethin bedelini düşün: fethedilen topraklar yönetilmek ister.",
-      "Sefer şu an Beta'da. Gördüğün hataları ve önerilerini hanxdestek@gmail.com adresine yaz; her mesajı okuyoruz."]}
+     {
+      "h": "Sefer nedir?",
+      "metin": [
+       "Sefer (Beta), ReBirth'ün büyük strateji modu. Bu kez bir vilayeti değil, bütün bir ülkeyi yönetiyorsun: 2031'den başlayarak altmış yıl boyunca, Aldorya kıtasında.",
+       "Başlamak için ana menüde Yeni oyun → Sefer'i seç ve beş ülkeden birini al: Tarsel, Kesra, Varzan, Halvarya ya da Saranis. Her ülkenin kendi yönetim biçimi, gelenekleri ve sorunları var."
+      ]
+     },
+     {
+      "h": "Ülkeni tanı",
+      "metin": [
+       "Hazine, büyüme, borç, enflasyon, işsizlik, istikrar, halk desteği, Meclis desteği, siyasi sermaye, uluslararası itibar ve teknoloji ülkenin nabzıdır. Her ay sonundaki kısa rapor neyin iyiye, neyin kötüye gittiğini özetler."
+      ]
+     },
+     {
+      "h": "Meclis, kanunlar ve anayasa",
+      "metin": [
+       "Bütçeyi dengele, kanunlarını Meclis'ten geçir ve seçimlere hazırlan. Koalisyon ortağınla yollarını ayırabilirsin; bedelini ve ortağın küskünlüğünü önceden görürsün.",
+       "Anayasayı değiştirmek için komisyon kurar, Meclis'ten geçirir ya da halkoylamasına gidersin. Ülkelerin gelenekleri reformla değişebilir ya da kaldırılabilir."
+      ]
+     },
+     {
+      "h": "Araştırma ve Yükseliş Yolu",
+      "metin": [
+       "Araştırma ağacı ve Yükseliş Yolu, ülkenin geleceğini çağlar boyunca şekillendirir. Hangi alana yatırım yaptığın, ekonomini, ordunu ve itibarını yıllar sonra bile etkiler."
+      ]
+     },
+     {
+      "h": "Ekonomi, dış ticaret ve savunma",
+      "metin": [
+       "• Dış ticaret: her mal için yerli üretimi, kimden alıp kime satacağını sen seçersin. Uzak güçler ucuz mal sunar ama teslimat riski taşır.",
+       "• Yatırım: uzman heyetleri, yurt dışı yatırım ve yabancı yatırım teşviki ekonomini büyütür.",
+       "• Savunma: güvenlik bütçesini silahlı kuvvetler, jandarma ve istihbarat arasında paylaşırsın; savunma sanayii yatırımla büyür ve silah ihracatına açılır."
+      ]
+     },
+     {
+      "h": "Diplomasi ve Kıtalar Konseyi",
+      "metin": [
+       "Anlaşmalar yap, Konsey'e önerge ver, oylamalarda tarafını seç. Kıta gerginliği herkesin gözü önündedir; tırmanan krizlerde dostlarına silah yardımı ve gönüllü gönderebilirsin.",
+       "Konsey yaptırımları ambargoya dönüşebilir. Ortaklarınla ticareti kısıtlamak ya da askıya almak da senin elinde."
+      ]
+     },
+     {
+      "h": "Savaş ve fetih",
+      "metin": [
+       "Ordularını haritada yönet, Taarruz Harekâtı ekranında saldırını planla ve gerçek zamanlı izle.",
+       "Fethettiğin toprakları askerî, sivil ya da özerk yönetimle idare et; her biri direnişi, uyumu, geliri ve itibarı farklı etkiler. Barış masasında kukla devlet kurabilirsin. Büyük krizlerde Dünya Uzlaşı Asamblesi toplanır: küresel ateşkes, yaptırımlar ve barış gücü kararları alınır."
+      ]
+     },
+     {
+      "h": "Ülkene in",
+      "metin": [
+       "Ülkeni 3B haritada gör; yatırımları, afetleri ve seçim mitinglerini yerinde izle."
+      ]
+     },
+     {
+      "h": "İpuçları",
+      "metin": [
+       "• Bütçe açığını büyütme: borç ve enflasyon istikrarı yavaş yavaş aşındırır.",
+       "• Siyasi sermayeni büyük reformlara sakla.",
+       "• Komşularınla ilişkini izle: gerginlik ve kötü şöhret seni kıtada yalnız bırakabilir.",
+       "• Savaş açmadan önce fethin bedelini düşün: fethedilen topraklar yönetilmek ister.",
+       "Sefer şu an Beta'da. Gördüğün hataları ve önerilerini hanxdestek@gmail.com adresine yaz; her mesajı okuyoruz."
+      ]
+     }
     ]
    },
    "en": {
@@ -158,68 +1063,136 @@
     "baslik": "Statecraft guide: rule your country for sixty years",
     "ozet": "The economy, Parliament, diplomacy, the Council of Continents and war in Statecraft, ReBirth's country-ruling mode: what to know before you start, plus tips.",
     "bolumler": [
-     {"h": "What is Statecraft?", "metin": [
-      "Statecraft (Beta) is ReBirth's grand strategy mode. This time you don't run a single province but a whole country: for sixty years starting in 2031, on the continent of Aldorya.",
-      "To start, pick New game → Statecraft on the main menu and choose one of five countries: Tarsel, Kesra, Varzan, Halvarya or Saranis. Each has its own form of government, traditions and problems."]},
-     {"h": "Know your country", "metin": [
-      "Treasury, growth, debt, inflation, unemployment, stability, public support, parliamentary support, political capital, international reputation and technology are your country's pulse. A short report at the end of each month sums up what is getting better and what is getting worse."]},
-     {"h": "Parliament, laws and the constitution", "metin": [
-      "Balance the budget, pass your laws through Parliament and get ready for elections. You can break with your coalition partner; you see the cost and the partner's resentment in advance.",
-      "To change the constitution, set up a commission, pass it through Parliament or call a referendum. Countries' traditions can be reformed or abolished."]},
-     {"h": "Research and the Path of Ascent", "metin": [
-      "The research tree and the Path of Ascent shape your country's future across eras. Where you invest affects your economy, army and reputation even years later."]},
-     {"h": "Economy, foreign trade and defense", "metin": [
-      "• Foreign trade: for every good you choose domestic production, whom to buy from and whom to sell to. Distant powers offer cheap goods but carry delivery risk.",
-      "• Investment: expert missions, investment abroad and foreign investment incentives grow your economy.",
-      "• Defense: you split the security budget between the armed forces, gendarmerie and intelligence; the defense industry grows with investment and can open up to arms exports."]},
-     {"h": "Diplomacy and the Council of Continents", "metin": [
-      "Sign agreements, table motions at the Council and pick a side in votes. Continental tension is out in the open; when crises escalate you can send arms and volunteers to your friends.",
-      "Council sanctions can turn into embargoes. Restricting or suspending trade with partners is also in your hands."]},
-     {"h": "War and conquest", "metin": [
-      "Command your armies on the map, plan your attack on the Offensive Operation screen and watch it unfold in real time.",
-      "Govern conquered land under military, civil or autonomous rule; each affects resistance, integration, income and reputation differently. At the peace table you can set up a puppet state. In major crises the World Concord Assembly meets to vote on global ceasefires, sanctions and peacekeepers."]},
-     {"h": "Enter your country", "metin": [
-      "See your country on the 3D map and watch investments, disasters and election rallies up close."]},
-     {"h": "Tips", "metin": [
-      "• Don't let the deficit grow: debt and inflation slowly wear down stability.",
-      "• Save political capital for big reforms.",
-      "• Watch your relations with neighbors: tension and a bad reputation can leave you alone on the continent.",
-      "• Think about the cost of conquest before you go to war: conquered land has to be governed.",
-      "Statecraft is in Beta. Send bugs and suggestions to hanxdestek@gmail.com; we read every message."]}
+     {
+      "h": "What is Statecraft?",
+      "metin": [
+       "Statecraft (Beta) is ReBirth's grand strategy mode. This time you don't run a single province but a whole country: for sixty years starting in 2031, on the continent of Aldorya.",
+       "To start, pick New game → Statecraft on the main menu and choose one of five countries: Tarsel, Kesra, Varzan, Halvarya or Saranis. Each has its own form of government, traditions and problems."
+      ]
+     },
+     {
+      "h": "Know your country",
+      "metin": [
+       "Treasury, growth, debt, inflation, unemployment, stability, public support, parliamentary support, political capital, international reputation and technology are your country's pulse. A short report at the end of each month sums up what is getting better and what is getting worse."
+      ]
+     },
+     {
+      "h": "Parliament, laws and the constitution",
+      "metin": [
+       "Balance the budget, pass your laws through Parliament and get ready for elections. You can break with your coalition partner; you see the cost and the partner's resentment in advance.",
+       "To change the constitution, set up a commission, pass it through Parliament or call a referendum. Countries' traditions can be reformed or abolished."
+      ]
+     },
+     {
+      "h": "Research and the Path of Ascent",
+      "metin": [
+       "The research tree and the Path of Ascent shape your country's future across eras. Where you invest affects your economy, army and reputation even years later."
+      ]
+     },
+     {
+      "h": "Economy, foreign trade and defense",
+      "metin": [
+       "• Foreign trade: for every good you choose domestic production, whom to buy from and whom to sell to. Distant powers offer cheap goods but carry delivery risk.",
+       "• Investment: expert missions, investment abroad and foreign investment incentives grow your economy.",
+       "• Defense: you split the security budget between the armed forces, gendarmerie and intelligence; the defense industry grows with investment and can open up to arms exports."
+      ]
+     },
+     {
+      "h": "Diplomacy and the Council of Continents",
+      "metin": [
+       "Sign agreements, table motions at the Council and pick a side in votes. Continental tension is out in the open; when crises escalate you can send arms and volunteers to your friends.",
+       "Council sanctions can turn into embargoes. Restricting or suspending trade with partners is also in your hands."
+      ]
+     },
+     {
+      "h": "War and conquest",
+      "metin": [
+       "Command your armies on the map, plan your attack on the Offensive Operation screen and watch it unfold in real time.",
+       "Govern conquered land under military, civil or autonomous rule; each affects resistance, integration, income and reputation differently. At the peace table you can set up a puppet state. In major crises the World Concord Assembly meets to vote on global ceasefires, sanctions and peacekeepers."
+      ]
+     },
+     {
+      "h": "Enter your country",
+      "metin": [
+       "See your country on the 3D map and watch investments, disasters and election rallies up close."
+      ]
+     },
+     {
+      "h": "Tips",
+      "metin": [
+       "• Don't let the deficit grow: debt and inflation slowly wear down stability.",
+       "• Save political capital for big reforms.",
+       "• Watch your relations with neighbors: tension and a bad reputation can leave you alone on the continent.",
+       "• Think about the cost of conquest before you go to war: conquered land has to be governed.",
+       "Statecraft is in Beta. Send bugs and suggestions to hanxdestek@gmail.com; we read every message."
+      ]
+     }
     ]
    }
   },
   {
    "kimlik": "sandbox",
-   "tarih": "2026-11-21",
+   "tarih": "2026-11-29",
    "gorsel": "assets/img/rehber/sandbox.jpg",
    "tr": {
     "adres": "sandbox",
     "baslik": "Sandbox rehberi: kendi senaryonu kur, oyna ve paylaş",
     "ozet": "Senaryo Atölyesi'nde haritayı, birlikleri, isyancı hücrelerini ve kazanma koşulunu sen belirlersin. Adım adım senaryo kurma, kodla paylaşma ve HanX'e gönderme.",
     "bolumler": [
-     {"h": "Sandbox nedir?", "metin": [
-      "Ana menüdeki Sandbox (Beta) düğmesi Senaryo Atölyesi'ni açar: harekât için bir senaryo düzenleyicisi. Hangi ilin kimde olduğunu, birlikleri, isyancı hücrelerini, kuralları ve kazanma koşulunu sen belirlersin; sonra oynar ve arkadaşlarınla paylaşırsın."]},
-     {"h": "Hızlı başlangıç: şablonlar", "metin": [
-      "Senaryolarım listesi boşken şablon galerisi açılır. Bir şablon seçip Başla'ya dokun; hazır bir senaryo üzerinden düzenlemeye başlarsın."]},
-     {"h": "Dört adımda senaryo", "metin": [
-      "• Harita: fırçalarla illeri Hükümete, çekişmeli ya da Gölge Cephesi'ne ver; birlik ve hücre yerleştir. Bir ile dokununca açılan il dosyasında kontrolü, karargâhları, göstergeleri, birlikleri, hücreleri ve hazır yapıları tek tek ayarlarsın.",
-      "• Kurallar: taraf, harita, zorluk, doktrin, dönem ve zamanın akışı; sivil, askerî, Gölge Cephesi ve olay ayarları; takviyeler.",
-      "• Hedefler: Kazanırsın ve Kaybedersin kartlarına koşullarını ekle, süreyi ve süre dolunca ne olacağını seç.",
-      "• Ad ve paylaş: başlık, kısa açıklama, brifing ve yazar adı."]},
-     {"h": "Dene, kaydet, oyna", "metin": [
-      "Üst çubuktaki Dene ile senaryonu istediğin an oyna, Geri al ile son düzenlemeleri geri al. Oyunda hedef kartı ilerlemeni, sonuç ekranı senaryonun nasıl bittiğini gösterir."]},
-     {"h": "Arkadaşlarınla paylaş", "metin": [
-      "Ad ve paylaş adımında ya da Senaryolarım'da Kodu kopyala'ya dokun: senaryon tek bir kod olarak panoya kopyalanır. Kodu arkadaşına gönder; o da Senaryolarım'daki kod yapıştırma penceresinden içe aktarıp kendi oyununda oynasın. Onların senaryolarını da aynı yolla açabilirsin."]},
-     {"h": "HanX'e gönder", "metin": [
-      "Gurur duyduğun senaryoyu HanX'e gönder düğmesiyle bize yolla. Ekibimizin seçtiği senaryolar, istersen adınla, bütün oyunculara etkinlik olarak sunulur. Gönderimlerin nasıl işlendiği gizlilik politikamızda anlatılıyor."]},
-     {"h": "Topluluk senaryoları", "metin": [
-      "Seçilen senaryoları bu sayfada ve oyunun Haberler bölümünde duyuracağız. İlk senaryo seninki olabilir!"]},
-     {"h": "İyi bir senaryo için ipuçları", "metin": [
-      "• Tek cümlelik bir fikirle başla: başkentte kuşatılmış tek bir kale ya da isyanda bir ülkede elinde kalan son şehir.",
-      "• Hedefleri sade tut: oyuncu neyi başarması gerektiğini ilk bakışta anlasın.",
-      "• Brifinge hikâyeyi yaz: oyuncu neden orada olduğunu bilerek başlasın.",
-      "• Paylaşmadan önce Dene ile en az bir kez baştan sona oyna."]}
+     {
+      "h": "Sandbox nedir?",
+      "metin": [
+       "Sandbox, ana menüde Özel oyun açılımının ilk satırıdır (2.3.0'dan beri; önceden ana menüde ayrı bir düğmeydi). Senaryo Atölyesi'ni açar: harekât için bir senaryo düzenleyicisi. Hangi ilin kimde olduğunu, birlikleri, isyancı hücrelerini, kuralları ve kazanma koşulunu sen belirlersin; sonra oynar ve arkadaşlarınla paylaşırsın."
+      ]
+     },
+     {
+      "h": "Hızlı başlangıç: şablonlar",
+      "metin": [
+       "Senaryolarım listesi boşken şablon galerisi açılır. Bir şablon seçip Başla'ya dokun; hazır bir senaryo üzerinden düzenlemeye başlarsın."
+      ]
+     },
+     {
+      "h": "Dört adımda senaryo",
+      "metin": [
+       "• Harita: fırçalarla illeri Hükümete, çekişmeli ya da Gölge Cephesi'ne ver; birlik ve hücre yerleştir. Bir ile dokununca açılan il dosyasında kontrolü, karargâhları, göstergeleri, birlikleri, hücreleri ve hazır yapıları tek tek ayarlarsın.",
+       "• Kurallar: taraf, harita, zorluk, doktrin, dönem ve zamanın akışı; sivil, askerî, Gölge Cephesi ve olay ayarları; takviyeler.",
+       "• Hedefler: Kazanırsın ve Kaybedersin kartlarına koşullarını ekle, süreyi ve süre dolunca ne olacağını seç.",
+       "• Ad ve paylaş: başlık, kısa açıklama, brifing ve yazar adı."
+      ]
+     },
+     {
+      "h": "Dene, kaydet, oyna",
+      "metin": [
+       "Üst çubuktaki Dene ile senaryonu istediğin an oyna, Geri al ile son düzenlemeleri geri al. Oyunda hedef kartı ilerlemeni, sonuç ekranı senaryonun nasıl bittiğini gösterir."
+      ]
+     },
+     {
+      "h": "Arkadaşlarınla paylaş",
+      "metin": [
+       "Ad ve paylaş adımında ya da Senaryolarım'da Kodu kopyala'ya dokun: senaryon tek bir kod olarak panoya kopyalanır. Kodu arkadaşına gönder; o da Senaryolarım'daki kod yapıştırma penceresinden içe aktarıp kendi oyununda oynasın. Onların senaryolarını da aynı yolla açabilirsin."
+      ]
+     },
+     {
+      "h": "HanX'e gönder",
+      "metin": [
+       "Gurur duyduğun senaryoyu HanX'e gönder düğmesiyle bize yolla. Ekibimizin seçtiği senaryolar, istersen adınla, bütün oyunculara etkinlik olarak sunulur. Gönderimlerin nasıl işlendiği gizlilik politikamızda anlatılıyor."
+      ]
+     },
+     {
+      "h": "Topluluk senaryoları",
+      "metin": [
+       "Seçilen senaryoları bu sayfada ve oyunun Haberler bölümünde duyuracağız. İlk senaryo seninki olabilir!"
+      ]
+     },
+     {
+      "h": "İyi bir senaryo için ipuçları",
+      "metin": [
+       "• Tek cümlelik bir fikirle başla: başkentte kuşatılmış tek bir kale ya da isyanda bir ülkede elinde kalan son şehir.",
+       "• Hedefleri sade tut: oyuncu neyi başarması gerektiğini ilk bakışta anlasın.",
+       "• Brifinge hikâyeyi yaz: oyuncu neden orada olduğunu bilerek başlasın.",
+       "• Paylaşmadan önce Dene ile en az bir kez baştan sona oyna."
+      ]
+     }
     ]
    },
    "en": {
@@ -227,28 +1200,60 @@
     "baslik": "Sandbox guide: build, play and share your own scenario",
     "ozet": "In the Scenario Workshop you set the map, units, insurgent cells and victory condition. Build a scenario step by step, share it with a code and send it to HanX.",
     "bolumler": [
-     {"h": "What is Sandbox?", "metin": [
-      "The Sandbox (Beta) button on the main menu opens the Scenario Workshop: a scenario editor for the campaign. You decide who holds each district, where units and insurgent cells stand, the rules and the victory condition, then play it and share it with friends."]},
-     {"h": "Quick start: templates", "metin": [
-      "While My Scenarios is empty, the template gallery opens. Pick a template and tap Start to begin editing from a ready-made scenario."]},
-     {"h": "A scenario in four steps", "metin": [
-      "• Map: use brushes to give districts to the Government, mark them contested or hand them to the Shadow Front, and place units and cells. Tap a district to open its file and fine-tune control, headquarters, indicators, units, cells and ready-made buildings.",
-      "• Rules: side, map, difficulty, doctrine, phase and the flow of time; civil, military, Shadow Front and event settings; reinforcements.",
-      "• Objectives: add conditions to the You win and You lose cards, then set the duration and what happens when time runs out.",
-      "• Name & share: title, short description, briefing and author name."]},
-     {"h": "Test, save, play", "metin": [
-      "Tap Test on the top bar to play your scenario at any moment, and Undo to roll back your latest edits. In play, an objective card tracks your progress and a results screen shows how your scenario ended."]},
-     {"h": "Share with friends", "metin": [
-      "Tap Copy code in the Name & share step or in My Scenarios: your scenario is copied to the clipboard as a single code. Send it to a friend; they paste it in the paste-code window in My Scenarios and play it in their own game. You can open their scenarios the same way."]},
-     {"h": "Send to HanX", "metin": [
-      "Send the scenario you're proud of with the Send to HanX button. Scenarios picked by our team are offered to every player as events, with your name on them if you wish. Our privacy policy explains how submissions are handled."]},
-     {"h": "Community scenarios", "metin": [
-      "We'll announce picked scenarios on this page and in the game's News section. The first one could be yours!"]},
-     {"h": "Tips for a good scenario", "metin": [
-      "• Start from a one-line idea: a lone fortress under siege in the capital, or the last city left in a country in revolt.",
-      "• Keep objectives simple: players should see at a glance what they need to achieve.",
-      "• Tell the story in the briefing: players should know why they are there.",
-      "• Before sharing, play it once from start to finish with Test."]}
+     {
+      "h": "What is Sandbox?",
+      "metin": [
+       "Sandbox is the first row under Special modes on the main menu (since 2.3.0; before that it had its own main menu button). It opens the Scenario Workshop: a scenario editor for the campaign. You decide who holds each district, where units and insurgent cells stand, the rules and the victory condition, then play it and share it with friends."
+      ]
+     },
+     {
+      "h": "Quick start: templates",
+      "metin": [
+       "While My Scenarios is empty, the template gallery opens. Pick a template and tap Start to begin editing from a ready-made scenario."
+      ]
+     },
+     {
+      "h": "A scenario in four steps",
+      "metin": [
+       "• Map: use brushes to give districts to the Government, mark them contested or hand them to the Shadow Front, and place units and cells. Tap a district to open its file and fine-tune control, headquarters, indicators, units, cells and ready-made buildings.",
+       "• Rules: side, map, difficulty, doctrine, phase and the flow of time; civil, military, Shadow Front and event settings; reinforcements.",
+       "• Objectives: add conditions to the You win and You lose cards, then set the duration and what happens when time runs out.",
+       "• Name & share: title, short description, briefing and author name."
+      ]
+     },
+     {
+      "h": "Test, save, play",
+      "metin": [
+       "Tap Test on the top bar to play your scenario at any moment, and Undo to roll back your latest edits. In play, an objective card tracks your progress and a results screen shows how your scenario ended."
+      ]
+     },
+     {
+      "h": "Share with friends",
+      "metin": [
+       "Tap Copy code in the Name & share step or in My Scenarios: your scenario is copied to the clipboard as a single code. Send it to a friend; they paste it in the paste-code window in My Scenarios and play it in their own game. You can open their scenarios the same way."
+      ]
+     },
+     {
+      "h": "Send to HanX",
+      "metin": [
+       "Send the scenario you're proud of with the Send to HanX button. Scenarios picked by our team are offered to every player as events, with your name on them if you wish. Our privacy policy explains how submissions are handled."
+      ]
+     },
+     {
+      "h": "Community scenarios",
+      "metin": [
+       "We'll announce picked scenarios on this page and in the game's News section. The first one could be yours!"
+      ]
+     },
+     {
+      "h": "Tips for a good scenario",
+      "metin": [
+       "• Start from a one-line idea: a lone fortress under siege in the capital, or the last city left in a country in revolt.",
+       "• Keep objectives simple: players should see at a glance what they need to achieve.",
+       "• Tell the story in the briefing: players should know why they are there.",
+       "• Before sharing, play it once from start to finish with Test."
+      ]
+     }
     ]
    }
   }

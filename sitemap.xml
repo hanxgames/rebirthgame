@@ -369,6 +369,31 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/beginners-guide/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/tr/rehber/harekat/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/harekat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/campaign/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/tr/rehber/cok-oyunculu/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/cok-oyunculu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/multiplayer/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/tr/rehber/golge-cephesi/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/golge-cephesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/shadow-front/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/tr/rehber/kriz-masasi/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/kriz-masasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/crisis-desk/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/tr/rehber/haftalik-etkinlik/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/haftalik-etkinlik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/weekly-event/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/tr/rehber/sefer/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/sefer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/statecraft/"/>
@@ -387,6 +412,31 @@
     <loc>https://rebirthgame.tr/en/guide/beginners-guide/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/beginners-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/baslangic/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/campaign/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/campaign/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/harekat/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/multiplayer/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/cok-oyunculu/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/shadow-front/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/shadow-front/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/golge-cephesi/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/crisis-desk/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/crisis-desk/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/kriz-masasi/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/weekly-event/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/weekly-event/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/haftalik-etkinlik/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/guide/statecraft/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
