@@ -8,6 +8,7 @@
     "nav.home": { tr: "Site", en: "Home", es: "Inicio", pt_BR: "Início", de: "Startseite", fr: "Accueil", id: "Beranda", ja: "ホーム",
       ko: "홈", zh_CN: "首页", zh_TW: "首頁" },
     "nav.community": { tr: "Topluluk", en: "Community", de: "Community", es: "Comunidad", fr: "Communauté", id: "Komunitas", ja: "コミュニティ", ko: "커뮤니티", pt_BR: "Comunidade", zh_CN: "社区", zh_TW: "社群" },
+    "nav.guides": { tr: "Rehberler", en: "Guides", es: "Guías", pt_BR: "Guias", de: "Anleitungen", fr: "Guides", id: "Panduan", ja: "ガイド", ko: "가이드", zh_CN: "攻略", zh_TW: "攻略" },
     "nav.news": { tr: "Haberler", en: "News", es: "Noticias", pt_BR: "Notícias", de: "Nachrichten", fr: "Actualités", id: "Berita",
       ja: "ニュース", ko: "뉴스", zh_CN: "新闻", zh_TW: "新聞" },
     "nav.support": { tr: "Destek", en: "Support", es: "Soporte", pt_BR: "Suporte", de: "Support", fr: "Assistance", id: "Dukungan",
@@ -69,6 +70,10 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll("a[data-keep-lang]"), function (a) {
       a.href = a.getAttribute("data-keep-lang") + "?lang=" + lang;
+    });
+    // rehberler yalnız tr/en (tools/statik.py): Türkçe → /tr/rehber/, diğer diller İngilizcesi
+    Array.prototype.forEach.call(document.querySelectorAll("a[data-rehber]"), function (a) {
+      a.href = lang === "tr" ? "/tr/rehber/" : "/en/guide/";
     });
   }
   var btn = document.getElementById("docLang");

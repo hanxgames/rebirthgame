@@ -34,6 +34,7 @@ const S = {
   "title": { tr: "Topluluk", en: "Community", es: "Comunidad", pt_BR: "Comunidade", de: "Community", fr: "Communauté", id: "Komunitas", ja: "コミュニティ", ko: "커뮤니티", zh_CN: "社区", zh_TW: "社群" },
   "nav.home": { tr: "Site", en: "Home", es: "Inicio", pt_BR: "Início", de: "Startseite", fr: "Accueil", id: "Beranda", ja: "ホーム", ko: "홈", zh_CN: "首页", zh_TW: "首頁" },
   "nav.news": { tr: "Haberler", en: "News", es: "Noticias", pt_BR: "Notícias", de: "News", fr: "Actualités", id: "Berita", ja: "ニュース", ko: "뉴스", zh_CN: "新闻", zh_TW: "新聞" },
+  "nav.guides": { tr: "Rehberler", en: "Guides", es: "Guías", pt_BR: "Guias", de: "Anleitungen", fr: "Guides", id: "Panduan", ja: "ガイド", ko: "가이드", zh_CN: "攻略", zh_TW: "攻略" },
   "nav.community": { tr: "Topluluk", en: "Community", es: "Comunidad", pt_BR: "Comunidade", de: "Community", fr: "Communauté", id: "Komunitas", ja: "コミュニティ", ko: "커뮤니티", zh_CN: "社区", zh_TW: "社群" },
   "nav.support": { tr: "Destek", en: "Support", es: "Soporte", pt_BR: "Suporte", de: "Support", fr: "Assistance", id: "Dukungan", ja: "サポート", ko: "지원", zh_CN: "支持", zh_TW: "支援" },
   "lead": {
@@ -163,6 +164,7 @@ function metinleriUygula() {
   document.title = "ReBirth — " + t("title");
   document.querySelectorAll("[data-tt]").forEach((e) => { e.textContent = t(e.getAttribute("data-tt")); });
   document.querySelectorAll("a[data-keep-lang]").forEach((a) => { a.href = a.getAttribute("data-keep-lang") + "?lang=" + lang; });
+  document.querySelectorAll("a[data-rehber]").forEach((a) => { a.href = lang === "tr" ? "/tr/rehber/" : "/en/guide/"; });
   const f = $("#tpForm");
   f.etiket.innerHTML = "";
   ETIKETLER.forEach((e) => { const o = el("option", null, t("tag." + e)); o.value = e; f.etiket.appendChild(o); });

@@ -117,6 +117,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .nav__burger { display: block; }
 }
 @media (max-width: 520px) { .nav__play { display: none; } .nav { padding-left: 16px; padding-right: 16px; } }
+/* site sayfaları (Haberler, Rehberler, Topluluk): sayfa içi çapalardan çizgiyle ayrılır, vurgu renginde */
+.nav__links a.nav__ext { color: var(--accent); }
+.nav__links a.nav__ext:hover { color: var(--accent-h, var(--text)); }
+.nav__ext--ilk { margin-left: clamp(4px, .8vw, 12px); }
+.nav__ext--ilk::before { content: ""; position: absolute; left: calc(-1 * clamp(10px, 1.2vw, 19px)); top: 8px; bottom: 8px; width: 1px; background: var(--line2); }
+@media (max-width: 1180px) {
+  /* 12 öğe: taşarsa üstten kesilmesin (güvenli ortalama), kısa ekranda sıkışsın */
+  .nav__links { justify-content: flex-start; gap: clamp(2px, 1.3vh, 14px); font-size: clamp(16px, 2.8vh, 24px); }
+  .nav__links > a:first-child { margin-top: auto; }
+  .nav__links > a:last-child { margin-bottom: auto; }
+  .nav__ext--ilk { margin: 10px 0 0; }
+  .nav__ext--ilk::before { left: 50%; top: -10px; bottom: auto; width: 56px; height: 1px; transform: translateX(-50%); }
+}
 
 /* ------------------------------------------------------------ kahraman */
 .hero { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; isolation: isolate; }

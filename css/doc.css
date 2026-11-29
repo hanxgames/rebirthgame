@@ -16,7 +16,16 @@ a:hover { color: var(--accent-h); }
 .doc-nav__right a:hover, .doc-nav__right a.is-on { color: var(--accent); }
 .doc-lang { background: none; border: 1px solid var(--line2); color: var(--muted); border-radius: 99px; padding: 6px 12px; font: inherit; cursor: pointer; }
 .doc-lang b { color: var(--accent); font-weight: 700; }
-@media (max-width: 560px) { .doc-nav__right .hide-s { display: none; } }
+@media (max-width: 560px) {
+  .doc-nav__right .hide-s { display: none; }
+  /* dar ekran: menü logonun altında tam genişlik satır; sığmazsa yana kayar (sayfa taşmaz) */
+  .doc-nav { flex-wrap: wrap; row-gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  .doc-nav__logo { font-size: 22px; }
+  .doc-nav__right { order: 3; width: 100%; gap: 12px; letter-spacing: .08em; font-size: 12.5px; overflow-x: auto; white-space: nowrap;
+    scrollbar-width: none; padding-bottom: 2px; }
+  .doc-nav__right::-webkit-scrollbar { display: none; }
+  .doc-nav__right .doc-lang { margin-left: auto; padding: 5px 10px; flex: none; }
+}
 
 .doc-hero { position: relative; overflow: hidden; padding: clamp(48px, 8vw, 96px) 0 clamp(28px, 4vw, 44px); border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(25,24,23,.55), var(--bg)), url("../assets/img/map/tarsel_gece_k.webp") center / cover; }
