@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReBirth Guides</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://rebirthgame.tr/en/guide/">
+<!-- Rehber dizinine dil yönlendirmesi (oyun içi haber kartı buraya bağlanır): rehberler yalnız tr/en (tools/statik.py) -->
+<script src="js/dil.js?v=4"></script>
+<script>
+  (function () {
+    var k = "en";
+    try { k = window.RBDil ? RBDil.sec() : (navigator.language || "en"); } catch (e) { /* İngilizce */ }
+    location.replace(String(k).slice(0, 2) === "tr" ? "/tr/rehber/" : "/en/guide/");
+  })();
+</script>
+</head>
+<body style="background:#191817;color:#ece4d0;font-family:sans-serif">
+<p><a href="/en/guide/" style="color:#f1ad2a">ReBirth Guides</a> · <a href="/tr/rehber/" style="color:#f1ad2a">ReBirth Rehberleri</a></p>
+</body>
+</html>

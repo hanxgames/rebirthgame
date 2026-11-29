@@ -1,6 +1,100 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-11-29-rehberler-yayinda": {
+   "id": "2026-11-29-rehberler-yayinda",
+   "tarih": "2026-11-29",
+   "etiket": {
+    "tr": "Rehber",
+    "en": "Guides",
+    "es": "Guías",
+    "pt_BR": "Guias",
+    "de": "Anleitungen",
+    "fr": "Guides",
+    "id": "Panduan",
+    "ja": "ガイド",
+    "ko": "가이드",
+    "zh_CN": "攻略",
+    "zh_TW": "攻略",
+    "ru": "Гайды"
+   },
+   "baslik": {
+    "tr": "Rehberler yayında: her kip için ayrı rehber",
+    "en": "Guides are live: a guide for every mode",
+    "es": "Ya están las guías: una para cada modo",
+    "pt_BR": "Guias no ar: um guia para cada modo",
+    "de": "Anleitungen online: eine für jeden Modus",
+    "fr": "Les guides sont en ligne : un pour chaque mode",
+    "id": "Panduan sudah tersedia: satu untuk setiap mode",
+    "ja": "ガイド公開：各モードの攻略を用意しました",
+    "ko": "가이드 공개: 모드마다 가이드가 있습니다",
+    "zh_CN": "攻略上线：每个模式都有专属攻略",
+    "zh_TW": "攻略上線：每個模式都有專屬攻略",
+    "ru": "Гайды уже на сайте: по одному для каждого режима"
+   },
+   "ozet": {
+    "tr": "Sitemizde yeni rehberler var: ilk 30 dakika, Harekât, Çok Oyunculu, Gölge Cephesi, Kriz Masası, Haftalık Etkinlik, Sefer ve Sandbox. Takıldığın yerde bir göz at!",
+    "en": "New guides on our website: your first 30 minutes, Campaign, Multiplayer, Shadow Front, Crisis Desk, Weekly Event, Statecraft and Sandbox. Take a look whenever you get stuck!",
+    "es": "Nuevas guías en nuestra web: los primeros 30 minutos, Campaña, Multijugador, Frente Sombra, Mesa de Crisis, Evento semanal, Estadista y Sandbox. ¡Échales un vistazo!",
+    "pt_BR": "Novos guias no nosso site: os primeiros 30 minutos, Campanha, Multijogador, Frente Sombria, Mesa de Crise, Evento semanal, Estadista e Sandbox. Dê uma olhada!",
+    "de": "Neue Anleitungen auf unserer Website: die ersten 30 Minuten, Einsatz, Mehrspieler, Schattenfront, Krisenstab, Wochen-Event, Staatskunst und Sandbox. Schau rein!",
+    "fr": "Nouveaux guides sur notre site : les 30 premières minutes, Campagne, Multijoueur, Front de l'Ombre, Cellule de crise, Événement hebdomadaire, Gouverner et Sandbox. Jetez-y un œil !",
+    "id": "Panduan baru di situs kami: 30 menit pertama, Operasi, Multipemain, Front Bayangan, Pusat Krisis, Acara Mingguan, Negarawan, dan Sandbox. Lihat saat kamu bingung!",
+    "ja": "公式サイトに新しいガイドを公開：最初の30分、作戦、マルチプレイ、影の戦線、危機対策室、ウィークリーイベント、国家経営、サンドボックス。困ったときにどうぞ！",
+    "ko": "웹사이트에 새 가이드가 올라왔습니다: 첫 30분, 작전, 멀티플레이, 그림자 전선, 위기 대응실, 주간 이벤트, 국가 경영, 샌드박스. 막힐 때 확인해 보세요!",
+    "zh_CN": "官网上线新攻略：最初30分钟、战役、多人游戏、暗影阵线、危机应对室、每周活动、治国和沙盒。卡关时来看看吧！",
+    "zh_TW": "官網上線新攻略：最初30分鐘、戰役、多人遊戲、暗影陣線、危機應變室、每週活動、治國和沙盒。卡關時來看看吧！",
+    "ru": "Новые гайды на нашем сайте: первые 30 минут, Кампания, Мультиплеер, Теневой фронт, Кризисный штаб, Еженедельное событие, Держава и Песочница. Загляните, если застряли!"
+   },
+   "metin": {
+    "tr": [
+     "Sitemizdeki Rehberler bölümünü baştan ele aldık: artık oyunun her kipi için baştan sona anlatan ayrı bir rehber var.",
+     "• Başlangıç: ilk açılıştaki eğitim harekâtı, rehberli tur ve ilk 30 dakikada yapılacaklar.",
+     "• Harekât: dört dönem, göstergeler, karargâh seçimi, birlikler, girişimler, politikalar, hava gücü ve beş haritanın kuralları.",
+     "• Çok Oyunculu: oda kurma, oda koduyla katılma, maç akışı ve kazanma koşulları.",
+     "• Gölge Cephesi: hücreler, eylemler, kontrol noktası, Konsey ve barış masasına giden yol.",
+     "• Kriz Masası: yedi görev ve her görev için ipuçları.",
+     "• Haftalık Etkinlik: kurallar, skor ve Haftanın En'leri.",
+     "• Sefer ve Sandbox rehberleri de güncel.",
+     "Rehberlere sitemizin üst menüsündeki Rehberler bağlantısından da ulaşabilirsin. İyi harekâtlar, Koordinatör!"
+    ],
+    "en": [
+     "We've reworked the Guides section of our website: every mode of the game now has its own guide that covers it from start to finish.",
+     "• Beginner's guide: the training campaign on first launch, the guided tour and what to do in your first 30 minutes.",
+     "• Campaign: the four phases, key stats, choosing your HQ, units, initiatives, policies, air power and the rules of all five maps.",
+     "• Multiplayer: creating a room, joining with a room code, match flow and win conditions.",
+     "• Shadow Front: cells, actions, checkpoints, the Council and the road to the peace table.",
+     "• Crisis Desk: all seven missions with tips for each.",
+     "• Weekly Event: rules, scoring and Best of the Week.",
+     "• The Statecraft and Sandbox guides are up to date too.",
+     "You can also reach the guides from the Guides link in our website's top menu. Good luck, Coordinator!"
+    ]
+   },
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Rehberleri aç",
+      "en": "Open the guides",
+      "es": "Abrir las guías",
+      "pt_BR": "Abrir os guias",
+      "de": "Anleitungen öffnen",
+      "fr": "Ouvrir les guides",
+      "id": "Buka panduan",
+      "ja": "ガイドを開く",
+      "ko": "가이드 열기",
+      "zh_CN": "打开攻略",
+      "zh_TW": "打開攻略",
+      "ru": "Открыть гайды"
+     },
+     "baglanti": "https://rebirthgame.tr/rehberler.html",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-11-29-rehberler-yayinda-a112ed.jpg",
+   "eklendi": "2026-11-29T18:52:30.990436Z",
+   "tur": "haberler"
+  },
   "2026-11-28-rekor-12483": {
    "id": "2026-11-28-rekor-12483",
    "tarih": "2026-11-28",
