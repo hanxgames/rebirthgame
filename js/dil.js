@@ -94,11 +94,22 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-dil-kisa]"), function (e) { e.textContent = BUL[k].kisa; });
     // Apple'ın resmî "Download on the App Store" rozeti: seçili dilin yerel sürümü (assets/img/badge/app-store-<dil>.svg)
     Array.prototype.forEach.call(document.querySelectorAll("img[data-appstore]"), function (e) { rozet(e, k); });
+    // Google'ın resmî "Google Play" rozeti: seçili dilin yerel sürümü (assets/img/badge/google-play-<dil>.png)
+    Array.prototype.forEach.call(document.querySelectorAll("img[data-googleplay]"), function (e) { gpRozet(e, k); });
   }
   function rozet(e, k) {
     e.src = (e.getAttribute("data-appstore") || "") + "assets/img/badge/app-store-" + (APPSTORE_ALT[k] ? k : "en") + ".svg";
     e.alt = APPSTORE_ALT[k] || APPSTORE_ALT.en;
   }
+  function gpRozet(e, k) {
+    e.src = (e.getAttribute("data-googleplay") || "") + "assets/img/badge/google-play-" + (GPLAY_ALT[k] ? k : "en") + ".png";
+    e.alt = GPLAY_ALT[k] || GPLAY_ALT.en;
+  }
+  var GPLAY_ALT = {
+    tr: "Google Play'den İndirin", en: "Get it on Google Play", es: "Disponible en Google Play", pt_BR: "Disponível no Google Play",
+    de: "Jetzt bei Google Play", fr: "Disponible sur Google Play", id: "Temukan di Google Play", ja: "Google Play で手に入れよう",
+    ko: "Google Play에서 다운로드", zh_CN: "下载应用，请到 Google Play", zh_TW: "立即前往 Google Play 下載"
+  };
   var APPSTORE_ALT = {
     tr: "App Store'dan İndirin", en: "Download on the App Store", es: "Descárgalo en el App Store", pt_BR: "Baixar na App Store",
     de: "Laden im App Store", fr: "Télécharger dans l'App Store", id: "Unduh di App Store", ja: "App Storeからダウンロード",
@@ -180,6 +191,6 @@
     dugme.addEventListener("click", function () { if (liste) kapat(); else ac(); });
   }
 
-  window.RBDil = { DILLER: DILLER, coz: coz, sec: sec, kaydet: kaydet, ana: ana, html: html, yukle: yukle, uygula: uygula, rozet: rozet,
+  window.RBDil = { DILLER: DILLER, coz: coz, sec: sec, kaydet: kaydet, ana: ana, html: html, yukle: yukle, uygula: uygula, rozet: rozet, gpRozet: gpRozet,
     kanonik: kanonik, menu: menu, sabit: sabit, sayfa: sayfa };
 })();

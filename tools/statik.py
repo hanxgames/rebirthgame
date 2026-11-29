@@ -20,6 +20,7 @@ DILLER = [
     ("id", "id", "id", "id_ID"), ("ja", "ja", "ja", "ja_JP"), ("ko", "ko", "ko", "ko_KR"),
     ("zh_CN", "zh-CN", "zh-cn", "zh_CN"), ("zh_TW", "zh-TW", "zh-tw", "zh_TW"),
 ]
+GPLAY_ALT = {'tr': "Google Play'den İndirin", 'en': 'Get it on Google Play', 'es': 'Disponible en Google Play', 'pt_BR': 'Disponível no Google Play', 'de': 'Jetzt bei Google Play', 'fr': 'Disponible sur Google Play', 'id': 'Temukan di Google Play', 'ja': 'Google Play で手に入れよう', 'ko': 'Google Play에서 다운로드', 'zh_CN': '下载应用，请到 Google Play', 'zh_TW': '立即前往 Google Play 下載'}
 APPSTORE_ALT = {
     "tr": "App Store'dan İndirin", "en": "Download on the App Store", "es": "Descárgalo en el App Store", "pt_BR": "Baixar na App Store",
     "de": "Laden im App Store", "fr": "Télécharger dans l'App Store", "id": "Unduh di App Store", "ja": "App Storeからダウンロード",
@@ -150,6 +151,8 @@ def dil_sayfasi(kaynak, I, k, hl, kl, og):
     # App Store rozeti, dilini koruyan bağlantılar, sayfa içi çapalar (<base> yüzünden tam yol), SVG kırpma başvuruları
     s = re.sub(r'<img data-appstore="" src="[^"]*" alt="[^"]*"',
                lambda m: '<img data-appstore="" src="assets/img/badge/app-store-%s.svg" alt="%s"' % (k, html.escape(APPSTORE_ALT[k])), s)
+    s = re.sub(r'<img data-googleplay="" src="[^"]*" alt="[^"]*"',
+               lambda m: '<img data-googleplay="" src="assets/img/badge/google-play-%s.png" alt="%s"' % (k, html.escape(GPLAY_ALT[k])), s)
     s = re.sub(r'href="([^"?#]+)" data-keep-lang="([^"]+)"', lambda m: 'href="%s?lang=%s" data-keep-lang="%s"' % (m.group(2), k, m.group(2)), s)
     s = s.replace('href="tr/rehber/" data-rehber', 'href="%s" data-rehber' % ("/tr/rehber/" if k == "tr" else "/en/guide/"))
     s = re.sub(r'href="#([^"]*)"', lambda m: 'href="/%s/#%s"' % (kl, m.group(1)), s)
@@ -274,10 +277,10 @@ def cta(dil, kampanya):
             '  <img class="news-cta__logo" src="assets/img/ui/logo.webp" alt="ReBirth" width="1200" height="560" loading="lazy">\n'
             '  <div class="news-cta__txt"><b>%s</b><span>%s</span></div>\n'
             '  <div class="news-cta__btns">\n'
+            '    <a class="appstore appstore--doc appstore--gp" href="%s%s" target="_blank" rel="noopener"><img src="assets/img/badge/google-play-%s.png" alt="%s" height="44"></a>\n'
             '    <a class="appstore appstore--doc" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img src="assets/img/badge/app-store-%s.svg" alt="%s" height="44"></a>\n'
-            '    <a class="doc-btn" href="%s%s" target="_blank" rel="noopener">%s<span>%s</span></a>\n'
             '    <a class="doc-btn doc-btn--ghost" href="https://hanx-games.itch.io/rebirth" target="_blank" rel="noopener"><span>%s</span></a>\n'
-            '  </div>\n</aside>') % (e(m["cta_b"]), e(m["cta_a"]), dil, e(APPSTORE_ALT[dil]), PLAY_URL, kampanya, PLAY_SVG, e(m["play"]), e(m["pc"]))
+            '  </div>\n</aside>') % (e(m["cta_b"]), e(m["cta_a"]), PLAY_URL, kampanya, dil, e(GPLAY_ALT[dil]), dil, e(APPSTORE_ALT[dil]), e(m["pc"]))
 
 
 def sayfa(dil, yol, alt_yol, tur, baslik, aciklama, gorsel, ld, kicker, h1, meta, icerik):
@@ -317,7 +320,7 @@ def sayfa(dil, yol, alt_yol, tur, baslik, aciklama, gorsel, ld, kicker, h1, meta
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">%(ld)s</script>
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/doc.css?v=11">
+<link rel="stylesheet" href="css/doc.css?v=12">
 <link rel="stylesheet" href="css/dil.css?v=1">
 </head>
 <body class="art">

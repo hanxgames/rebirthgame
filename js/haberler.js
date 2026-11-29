@@ -259,6 +259,19 @@
         govde.appendChild(r);
         if (window.RBDil) window.RBDil.rozet(ri, dil());
       }
+      else if (/^https:\/\/play\.google\.com\//.test(k.baglanti || "")) {
+        // Google Play bağlantısı: Google'ın resmî yerel rozeti (dil.js gpRozet)
+        var g = el("a", "appstore appstore--gp");
+        g.href = k.baglanti;
+        g.target = "_blank";
+        g.rel = "noopener";
+        var gi = document.createElement("img");
+        gi.setAttribute("data-googleplay", "");
+        gi.height = 48;
+        g.appendChild(gi);
+        govde.appendChild(g);
+        if (window.RBDil && window.RBDil.gpRozet) window.RBDil.gpRozet(gi, dil());
+      }
       else if (k.baglanti) {
         var a = el("a", "doc-btn news-btn", y(DETAY));
         a.href = k.baglanti;

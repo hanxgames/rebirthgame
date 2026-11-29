@@ -217,7 +217,7 @@ a:hover { color: var(--accent-h); }
 .news-cta__txt { display: grid; gap: 4px; min-width: 0; }
 .news-cta__txt b { font-family: var(--f-display, Anton, sans-serif); font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.1; color: var(--cream, #ece4d0); }
 .news-cta__txt span { font-family: var(--f-caps); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; color: var(--muted); }
-.news-cta__btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+.news-cta__btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; align-items: center; }
 .doc-btn--ghost { background: transparent; color: var(--cream2, #dbd1ba); border: 1px solid var(--line2); }
 .appstore { display: inline-flex; align-items: center; flex: none; text-decoration: none; transition: transform .25s; }
 .appstore:hover { transform: translateY(-2px); }

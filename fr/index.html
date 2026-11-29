@@ -45,7 +45,7 @@
  "offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://play.google.com/store/apps/details?id=com.hantro.business"},{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.apple.com/app/id6821863283"}]}
 </script>
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="stylesheet" href="css/site.css?v=7">
 <link rel="stylesheet" href="css/dil.css?v=1">
 <link rel="preload" as="image" href="assets/video/hero.jpg">
 </head>
@@ -128,11 +128,8 @@
     <p class="script hero__slogan" data-i18n-html="hero.slogan">Terres fragiles.<br>Demains plus forts.</p>
     <p class="hero__lead" data-i18n="hero.lead">Une province est en ruines et le Front de l'Ombre comble le vide. Vous coordonnez la mission internationale : reconstruisez, gagnez la confiance de la population et mettez fin à la guerre à la table des négociations.</p>
     <div class="hero__ctas">
+      <a class="appstore appstore--lg appstore--gp" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dhero" target="_blank" rel="noopener"><img data-googleplay="" src="assets/img/badge/google-play-fr.png" alt="Disponible sur Google Play" height="56"></a>
       <a class="appstore appstore--lg" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="56"></a>
-      <a class="btn btn--accent btn--lg magnetic" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dhero" target="_blank" rel="noopener">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.7-9.2c.3-.3.3-.8 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6zm12.7 7.4 2.6-1.5c.9.5.9 1.8 0 2.3l-2.6 1.5-2-1.2 2-1.1z"/></svg>
-        <span data-i18n="hero.play">Disponible sur Google Play</span>
-      </a>
       <button class="btn btn--ghost btn--lg magnetic" type="button" data-trailer>
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13c0 .6.7 1 1.2.6l10-6.5c.5-.3.5-1 0-1.3l-10-6.5C8.7 4.5 8 4.9 8 5.5z"/></svg>
         <span data-i18n="hero.trailer">Voir la bande-annonce</span>
@@ -144,7 +141,6 @@
       </a>
     </div>
     <div class="hero__meta">
-      <span class="pill pill--muted" data-i18n="hero.ios">Aussi sur l'App Store</span>
       <span class="hero__free" data-i18n="hero.free">Gratuit pour commencer · Jouable hors ligne · 11 langues</span>
     </div>
   </div>
@@ -479,16 +475,20 @@
         <div class="plan__name" data-i18n="prem.free">Gratuit</div>
         <div class="plan__desc" data-i18n="prem.freeD">Toute la campagne de Tarsel</div>
         <ul><li data-i18n="prem.f1">Province de Tarsel, scénario standard</li><li data-i18n="prem.f2">Doctrine de développement</li><li data-i18n="prem.f3">Toutes les initiatives et unités</li><li class="is-muted" data-i18n="prem.f4">Avec publicités</li></ul>
-        <a class="appstore appstore--plan" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="48"></a>
-        <a class="btn btn--ghost plan__btn" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dpremium_ucretsiz" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.7-9.2c.3-.3.3-.8 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6zm12.7 7.4 2.6-1.5c.9.5.9 1.8 0 2.3l-2.6 1.5-2-1.2 2-1.1z"/></svg><span data-i18n="prem.freeBtn">Télécharger gratuitement</span></a>
+        <div class="plan__stores">
+          <a class="appstore appstore--plan appstore--gp" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dpremium_ucretsiz" target="_blank" rel="noopener"><img data-googleplay="" src="assets/img/badge/google-play-fr.png" alt="Disponible sur Google Play" height="48"></a>
+          <a class="appstore appstore--plan" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="48"></a>
+        </div>
       </div>
       <div class="plan plan--prem reveal">
         <div class="plan__crown">♛</div>
         <div class="plan__name" data-i18n="prem.prem">Premium</div>
         <div class="plan__desc" data-i18n="prem.premD">Achat unique · Sans abonnement</div>
         <ul><li data-i18n="prem.p1">Cartes de Kesra, Varzan, Halvarya et Saranis</li><li data-i18n="prem.p2">Tous les scénarios et doctrines</li><li data-i18n="prem.p3">Cellule de crise et Armée de l'air</li><li data-i18n="prem.p4">Toutes les futures cartes et événements</li><li data-i18n="prem.p5">Sans publicité</li></ul>
-        <a class="appstore appstore--plan" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="48"></a>
-        <a class="btn btn--accent plan__btn" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dpremium" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.7-9.2c.3-.3.3-.8 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6zm12.7 7.4 2.6-1.5c.9.5.9 1.8 0 2.3l-2.6 1.5-2-1.2 2-1.1z"/></svg><span data-i18n="hero.play">Disponible sur Google Play</span></a>
+        <div class="plan__stores">
+          <a class="appstore appstore--plan appstore--gp" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dpremium" target="_blank" rel="noopener"><img data-googleplay="" src="assets/img/badge/google-play-fr.png" alt="Disponible sur Google Play" height="48"></a>
+          <a class="appstore appstore--plan" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="48"></a>
+        </div>
         <p class="plan__note" data-i18n="prem.note">Premium s'achète dans le jeu.</p>
       </div>
     </div>
@@ -533,11 +533,8 @@
     <h2 class="title" data-i18n="cta.title">La province vous attend</h2>
     <p class="lead" data-i18n="cta.lead">Téléchargez le jeu, lancez votre première initiative et regardez Tarsel renaître.</p>
     <div class="hero__ctas">
+      <a class="appstore appstore--lg appstore--gp" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dfinal" target="_blank" rel="noopener"><img data-googleplay="" src="assets/img/badge/google-play-fr.png" alt="Disponible sur Google Play" height="56"></a>
       <a class="appstore appstore--lg" href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener"><img data-appstore="" src="assets/img/badge/app-store-fr.svg" alt="Télécharger dans l&#x27;App Store" height="56"></a>
-      <a class="btn btn--accent btn--lg magnetic" href="https://play.google.com/store/apps/details?id=com.hantro.business&amp;referrer=utm_source%3Drebirthgame.tr%26utm_medium%3Dweb%26utm_campaign%3Dfinal" target="_blank" rel="noopener">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.7-9.2c.3-.3.3-.8 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6zm12.7 7.4 2.6-1.5c.9.5.9 1.8 0 2.3l-2.6 1.5-2-1.2 2-1.1z"/></svg>
-        <span data-i18n="hero.play">Disponible sur Google Play</span>
-      </a>
       <button class="btn btn--ghost btn--lg magnetic" type="button" data-trailer>
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13c0 .6.7 1 1.2.6l10-6.5c.5-.3.5-1 0-1.3l-10-6.5C8.7 4.5 8 4.9 8 5.5z"/></svg>
         <span data-i18n="hero.trailer">Voir la bande-annonce</span>
@@ -584,7 +581,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="js/i18n.js?v=6"></script>
-<script src="js/dil.js?v=4"></script>
+<script src="js/dil.js?v=5"></script>
 <script src="js/host.js?v=2" data-root=""></script>
 <script src="js/map.js"></script>
 <script src="js/main.js?v=6"></script>
