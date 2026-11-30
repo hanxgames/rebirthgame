@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-11-29T21:51:34Z",
+ "guncelleme": "2026-11-30T07:11:54Z",
  "haberler": [
   {
    "id": "2026-11-30-surum-2-3-1",
@@ -468,6 +468,114 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-11-30-guncelleme-2-3-1",
+   "tarih": "2026-11-30",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.1",
+   "baslik": {
+    "tr": "Sürüm 2.3.1: açık odalar, Hızlı maç ve kayıt yuvaları",
+    "en": "Version 2.3.1: open rooms, Quick match and save slots",
+    "es": "Versión 2.3.1: salas abiertas, partida rápida y ranuras de guardado",
+    "pt_BR": "Versão 2.3.1: salas abertas, partida rápida e espaços de salvamento",
+    "de": "Version 2.3.1: Offene Räume, Schnelles Spiel und Speicherplätze",
+    "fr": "Version 2.3.1 : salons ouverts, partie rapide et emplacements de sauvegarde",
+    "id": "Versi 2.3.1: Ruang terbuka, Pertandingan cepat, dan slot simpanan",
+    "ja": "バージョン2.3.1：オープンルーム、クイックマッチ、セーブスロット",
+    "ko": "버전 2.3.1: 공개 방, 빠른 대전, 저장 슬롯",
+    "zh_CN": "版本 2.3.1：公开房间、快速匹配和存档栏位",
+    "zh_TW": "版本 2.3.1：公開房間、快速配對和存檔欄位",
+    "ru": "Версия 2.3.1: открытые комнаты, быстрый матч и слоты сохранений"
+   },
+   "ozet": {
+    "tr": "Çok Oyunculu'da artık oda kodu olmadan rakip bul: açık odalar listelenir, Hızlı maç seni tek dokunuşla maça sokar. 1 Aralık Salı 23:00'e (TSİ) kadar Çok Oyunculu herkese ücretsiz!",
+    "en": "Find an opponent in Multiplayer without a room code: open rooms are listed and Quick match puts you in a game with one tap. Multiplayer is free for everyone until Tuesday, 1 December at 20:00 UTC!",
+    "es": "Encuentra rival en el multijugador sin código de sala: las salas abiertas aparecen en una lista y la partida rápida te mete en una con un toque. ¡Multijugador gratis para todos hasta el martes 1 de diciembre a las 20:00 UTC!",
+    "pt_BR": "Encontre um rival no multijogador sem código de sala: as salas abertas aparecem numa lista e a partida rápida te coloca num jogo com um toque. Multijogador grátis para todos até terça, 1º de dezembro, às 20:00 UTC!",
+    "de": "Finde im Mehrspieler einen Gegner ohne Raumcode: Offene Räume werden aufgelistet, und Schnelles Spiel bringt dich mit einem Tipp ins Match. Mehrspieler ist bis Dienstag, 1. Dezember, 20:00 UTC für alle kostenlos!",
+    "fr": "Trouvez un adversaire en multijoueur sans code de salon : les salons ouverts sont listés et la partie rapide vous lance d'un seul geste. Multijoueur gratuit pour tous jusqu'au mardi 1er décembre à 20 h UTC !",
+    "id": "Cari lawan di Multipemain tanpa kode ruang: Ruang terbuka ditampilkan dalam daftar dan Pertandingan cepat memasukkanmu ke laga dengan satu ketukan. Multipemain gratis untuk semua sampai Selasa, 1 Desember pukul 20.00 UTC!",
+    "ja": "マルチプレイでルームコードなしで対戦相手を探そう：オープンルームが一覧表示され、クイックマッチならワンタップで対戦開始。12月1日（火）20:00 UTCまでマルチプレイは全員無料！",
+    "ko": "이제 멀티플레이에서 방 코드 없이 상대를 찾으세요. 공개 방이 목록으로 표시되고, 빠른 대전은 한 번의 터치로 경기에 들어갑니다. 12월 1일(화) 20:00 UTC까지 멀티플레이 모두 무료!",
+    "zh_CN": "多人游戏无需房间码也能找到对手：公开房间会列出，快速匹配一键开战。多人游戏在 12 月 1 日（周二）20:00 UTC 前对所有人免费！",
+    "zh_TW": "多人遊戲不需房間碼也能找到對手：公開房間會列出，快速配對一鍵開戰。多人遊戲在 12 月 1 日（週二）20:00 UTC 前對所有人免費！",
+    "ru": "В мультиплеере теперь можно найти соперника без кода комнаты: открытые комнаты показаны списком, а быстрый матч запускает игру одним касанием. Мультиплеер бесплатен для всех до вторника, 1 декабря, 20:00 UTC!"
+   },
+   "metin": {
+    "tr": [
+     "2.3.1 Google Play'de yayında! Çok Oyunculu'da rakip bulmak artık çok daha kolay, Sefer'e yeni göstergeler geldi ve Harekât ile Sefer'de birden çok kayıt tutabiliyorsun.",
+     "Çok Oyunculu: açık odalar ve Hızlı maç",
+     "• Lobide açık odalar listelenir: harita, oynayacağın taraf, hız ve süre bir bakışta görünür. Bir odaya dokun ve katıl; oda kodu gerekmez.",
+     "• Hızlı maç seni tek dokunuşla uygun bir odaya sokar.",
+     "• Oda kurarken Herkese açık (varsayılan) ya da Yalnız kodla seçebilirsin.",
+     "• Açık odada beklerken oyunda kal: uygulamadan çıkarsan oda listeden düşer. Oda 20 dakika açık kalır.",
+     "• Çok Oyunculu 1 Aralık 2026 Salı 23:00'e (TSİ) kadar herkese ücretsiz, oda kurmak dahil. Sonrasında oda kurmak abonelikle; odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsiz.",
+     "Sefer",
+     "• 2× hız seçeneği.",
+     "• Zafer ve yenilgi paneli: nasıl kazanılır, nasıl kaybedilir ve şu an nerede olduğun.",
+     "• Üst çubukta ilerleme göstergesi ve takvim durduğunda nedenini söyleyen gösterge.",
+     "Kayıt yuvaları",
+     "• Harekât ve Sefer için 3'er kayıt yuvası: Yeni oyun'da Harekât ya da Sefer'e dokununca sağda yuva paneli açılır. Mevcut kaydın 1. yuvada aynen durur.",
+     "Güncelleme şimdilik yalnız Android'de; iOS sürümü ayrıca gelecek. Açık odaları görmek için oyunu Google Play'den 2.3.1'e güncelle. Sahada görüşmek üzere!"
+    ],
+    "en": [
+     "2.3.1 is out now on Google Play! Finding an opponent in Multiplayer is now much easier, Statecraft gets new indicators, and you can keep several saves in the Campaign and Statecraft.",
+     "Multiplayer: open rooms and Quick match",
+     "• The lobby lists open rooms: the map, the side you'll play, speed and duration at a glance. Tap a room to join; no room code needed.",
+     "• Quick match puts you in a suitable room with one tap.",
+     "• When creating a room, choose Public (default) or Code only.",
+     "• Stay in the game while waiting in an open room: if you leave the app, the room drops off the list. A room stays open for 20 minutes.",
+     "• Multiplayer is free for everyone until Tuesday, 1 December 2026 at 20:00 UTC, room creation included. After that, creating a room needs a subscription; joining a room (from the list, with Quick match or with a code) is always free.",
+     "Statecraft",
+     "• A 2× speed option.",
+     "• A Victory and defeat panel: how to win, how to lose and where you stand right now.",
+     "• A progress indicator on the top bar, and an indicator that tells you why the calendar has stopped.",
+     "Save slots",
+     "• 3 save slots each for the Campaign and Statecraft: in New game, tap Campaign or Statecraft and the slot panel opens on the right. Your existing save stays in slot 1, unchanged.",
+     "This update is Android-only for now; the iOS version will follow separately. Update to 2.3.1 on Google Play to see open rooms. See you on the battlefield!"
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-11-30-guncelleme-2-3-1-c57291.jpg",
+   "eklendi": "2026-11-30T07:11:54.245140Z"
+  },
+  {
    "id": "2026-11-12-surum-2-2-7",
    "tarih": "2026-11-12",
    "etiket": {
@@ -747,72 +855,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-06-surum-2-2-4-e496e4.jpg",
    "eklendi": "2026-11-06T16:06:53.731965Z"
-  },
-  {
-   "id": "2026-11-03-surum-2-2-0",
-   "tarih": "2026-11-03",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新"
-   },
-   "surum": "2.2.0",
-   "baslik": {
-    "tr": "Sürüm 2.2.0: Sefer (Beta) ve Haftalık Etkinlik",
-    "en": "Version 2.2.0: Statecraft (Beta) and the Weekly Event",
-    "es": "Versión 2.2.0: Estadista (Beta) y el Evento semanal",
-    "pt_BR": "Versão 2.2.0: Estadista (Beta) e o Evento semanal",
-    "de": "Version 2.2.0: Staatskunst (Beta) und Wochen-Event",
-    "fr": "Version 2.2.0 : Gouverner (bêta) et l'Événement hebdo",
-    "id": "Versi 2.2.0: Negarawan (Beta) dan Acara Mingguan",
-    "ja": "バージョン2.2.0：国家経営（ベータ）とウィークリーイベント",
-    "ko": "버전 2.2.0: 국가 경영(베타)과 주간 이벤트",
-    "zh_CN": "版本 2.2.0：治国（测试版）与每周活动",
-    "zh_TW": "版本 2.2.0：治國（測試版）與每週活動"
-   },
-   "ozet": {
-    "tr": "Yeni Haftalık Etkinlik ve ülke yönetimi modu Sefer (Beta) geldi. Kara Kolera 30 Kasım'a kadar sürüyor; haber paneli her açılışta açık, düzeltmeler.",
-    "en": "The new Weekly Event and the country management mode Statecraft (Beta) are here. Black Cholera runs until November 30; news panel opens on launch, fixes.",
-    "es": "Llegan el Evento semanal y el modo de gestión de país Estadista (Beta). Cólera Negro sigue hasta el 30 de noviembre; noticias al abrir y correcciones.",
-    "pt_BR": "Chegaram o Evento semanal e o modo de gestão de país Estadista (Beta). Cólera Negra segue até 30 de novembro; notícias ao abrir e correções.",
-    "de": "Neu: das Wochen-Event und der Modus Staatskunst (Beta). Schwarze Cholera läuft bis 30. November; Nachrichten beim Start offen, Korrekturen.",
-    "fr": "Nouveaux : l'Événement hebdomadaire et le mode Gouverner (bêta). Choléra noir dure jusqu'au 30 novembre ; actualités au lancement, correctifs.",
-    "id": "Hadir Acara Mingguan baru dan mode pengelolaan negara Negarawan (Beta). Kolera Hitam berlangsung hingga 30 November; panel berita terbuka, perbaikan.",
-    "ja": "新しいウィークリーイベントと国家運営モード「国家経営（ベータ）」が登場。黒コレラは11月30日まで。ニュースパネルは起動時に表示、各種修正も。",
-    "ko": "새로운 주간 이벤트와 국가 운영 모드 '국가 경영(베타)' 추가. 흑콜레라는 11월 30일까지. 뉴스 패널은 실행 시 열림, 각종 수정.",
-    "zh_CN": "全新每周活动与国家治理模式“治国（测试版）”上线。黑霍乱活动持续到11月30日；新闻面板每次启动时打开，并有多项修复。",
-    "zh_TW": "全新每週活動與國家治理模式「治國（測試版）」上線。黑霍亂活動持續到11月30日；新聞面板每次啟動時開啟，並有多項修正。"
-   },
-   "metin": {
-    "tr": [
-     "2.2.0 Google Play'de yayında!",
-     "• YENİ · Haftalık Etkinlik: her hafta yeni bir harita ve yeni kurallar; herkes aynı koşullarla oynar. Haftanın En'leri'nde ilk 3'e gir! İlk etkinlik 9 Kasım'da: Kesra: Durmayan Zaman.",
-     "• YENİ · Sefer (Beta): ülkeni altmış yıl yönet; ekonomi, meclis, diplomasi, Kıtalar Konseyi ve savaş. Ana menüde Yeni oyun → Sefer.",
-     "• Kara Kolera etkinliği 30 Kasım'a kadar sürüyor.",
-     "• Haber paneli artık her açılışta açık.",
-     "• Çeviri ve arayüz düzeltmeleri.",
-     "Sefer ve Haftalık Etkinlik'in ayrıntıları Haberler'de. İyi oyunlar!"
-    ],
-    "en": [
-     "2.2.0 is out now on Google Play!",
-     "• NEW · Weekly Event: a new map and new rules every week, and everyone plays under the same conditions. Reach the top 3 in Best of the Week! The first event starts on November 9: Kesra: No Pause.",
-     "• NEW · Statecraft (Beta): rule your country for sixty years: economy, parliament, diplomacy, the Council of Continents and war. Main menu: New game → Statecraft.",
-     "• The Black Cholera event runs until November 30.",
-     "• The news panel now opens on every launch.",
-     "• Translation and interface fixes.",
-     "Read more about Statecraft and the Weekly Event in News. Have fun!"
-    ]
-   },
-   "gorsel": "assets/img/haber/2026-11-03-surum-2-2-0-94b6d7.jpg",
-   "eklendi": "2026-11-03T18:58:55.097946Z"
   }
  ]
 }
