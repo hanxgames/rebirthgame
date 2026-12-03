@@ -1,6 +1,214 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-03-topluluk-haritasi": {
+   "id": "2026-12-03-topluluk-haritasi",
+   "tarih": "2026-12-03",
+   "etiket": {
+    "tr": "Yeni",
+    "en": "New",
+    "es": "Nuevo",
+    "pt_BR": "Novo",
+    "de": "Neu",
+    "fr": "Nouveau",
+    "id": "Baru",
+    "ja": "新着",
+    "ko": "신규",
+    "zh_CN": "新",
+    "zh_TW": "新",
+    "ru": "Новое"
+   },
+   "surum": "2.3.2",
+   "baslik": {
+    "tr": "Topluluk Haritası geldi: senaryonu yayınla, başkalarınınkini oyna!",
+    "en": "Community Maps are here: publish your scenario, play everyone else's!",
+    "es": "Llegan los Mapas de la comunidad: ¡publica tu escenario y juega los de otros!",
+    "pt_BR": "Chegaram os Mapas da comunidade: publique seu cenário e jogue os dos outros!",
+    "de": "Community-Karten sind da: Veröffentliche dein Szenario, spiele die der anderen!",
+    "fr": "Les Cartes de la communauté arrivent : publiez votre scénario, jouez ceux des autres !",
+    "id": "Peta Komunitas hadir: terbitkan skenariomu, mainkan milik orang lain!",
+    "ja": "コミュニティマップ登場：自作シナリオを公開して、みんなのシナリオを遊ぼう！",
+    "ko": "커뮤니티 맵 등장: 내 시나리오를 공개하고 다른 사람의 시나리오를 플레이하세요!",
+    "zh_CN": "社区地图来了：发布你的剧本，畅玩大家的作品！",
+    "zh_TW": "社群地圖來了：發布你的情境，暢玩大家的作品！",
+    "ru": "Карты сообщества уже здесь: публикуйте свои сценарии и играйте в чужие!"
+   },
+   "ozet": {
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
+   },
+   "metin": {
+    "tr": [
+     "Yeni Topluluk Haritası ile Senaryo Atölyesi'nde kurduğun senaryoları bütün oyuncularla paylaşabilirsin.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
+     "Senaryonu kur, yayınla ve topluluğun en sevdiği harita sen ol!"
+    ],
+    "en": [
+     "With the new Community Maps you can share the scenarios you build in the Scenario Workshop with every player.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
+     "Build your scenario, publish it and become the community's favourite map!"
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.2"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    },
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-03-topluluk-haritasi-9a2b83.jpg",
+   "eklendi": "2026-12-03T18:28:37.405706Z",
+   "tur": "haberler"
+  },
+  "2026-12-03-guncelleme-2-3-2": {
+   "id": "2026-12-03-guncelleme-2-3-2",
+   "tarih": "2026-12-03",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.2",
+   "baslik": {
+    "tr": "Sürüm 2.3.2: Topluluk Haritası",
+    "en": "Version 2.3.2: Community Maps",
+    "es": "Versión 2.3.2: Mapas de la comunidad",
+    "pt_BR": "Versão 2.3.2: Mapas da comunidade",
+    "de": "Version 2.3.2: Community-Karten",
+    "fr": "Version 2.3.2 : Cartes de la communauté",
+    "id": "Versi 2.3.2: Peta Komunitas",
+    "ja": "バージョン2.3.2：コミュニティマップ",
+    "ko": "버전 2.3.2: 커뮤니티 맵",
+    "zh_CN": "版本 2.3.2：社区地图",
+    "zh_TW": "版本 2.3.2：社群地圖",
+    "ru": "Версия 2.3.2: Карты сообщества"
+   },
+   "ozet": {
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
+   },
+   "metin": {
+    "tr": [
+     "2.3.2 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder."
+    ],
+    "en": [
+     "2.3.2 is out now! This update brings Community Maps.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.2"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-03-guncelleme-2-3-2-9a2b83.jpg",
+   "eklendi": "2026-12-03T18:28:39.785410Z",
+   "tur": "guncellemeler"
+  },
   "2026-11-30-surum-2-3-1": {
    "id": "2026-11-30-surum-2-3-1",
    "tarih": "2026-11-30",

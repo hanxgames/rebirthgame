@@ -1,8 +1,121 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-11-30T07:11:54Z",
+ "guncelleme": "2026-12-03T18:28:39Z",
  "haberler": [
+  {
+   "id": "2026-12-03-topluluk-haritasi",
+   "tarih": "2026-12-03",
+   "etiket": {
+    "tr": "Yeni",
+    "en": "New",
+    "es": "Nuevo",
+    "pt_BR": "Novo",
+    "de": "Neu",
+    "fr": "Nouveau",
+    "id": "Baru",
+    "ja": "新着",
+    "ko": "신규",
+    "zh_CN": "新",
+    "zh_TW": "新",
+    "ru": "Новое"
+   },
+   "surum": "2.3.2",
+   "baslik": {
+    "tr": "Topluluk Haritası geldi: senaryonu yayınla, başkalarınınkini oyna!",
+    "en": "Community Maps are here: publish your scenario, play everyone else's!",
+    "es": "Llegan los Mapas de la comunidad: ¡publica tu escenario y juega los de otros!",
+    "pt_BR": "Chegaram os Mapas da comunidade: publique seu cenário e jogue os dos outros!",
+    "de": "Community-Karten sind da: Veröffentliche dein Szenario, spiele die der anderen!",
+    "fr": "Les Cartes de la communauté arrivent : publiez votre scénario, jouez ceux des autres !",
+    "id": "Peta Komunitas hadir: terbitkan skenariomu, mainkan milik orang lain!",
+    "ja": "コミュニティマップ登場：自作シナリオを公開して、みんなのシナリオを遊ぼう！",
+    "ko": "커뮤니티 맵 등장: 내 시나리오를 공개하고 다른 사람의 시나리오를 플레이하세요!",
+    "zh_CN": "社区地图来了：发布你的剧本，畅玩大家的作品！",
+    "zh_TW": "社群地圖來了：發布你的情境，暢玩大家的作品！",
+    "ru": "Карты сообщества уже здесь: публикуйте свои сценарии и играйте в чужие!"
+   },
+   "ozet": {
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
+   },
+   "metin": {
+    "tr": [
+     "Yeni Topluluk Haritası ile Senaryo Atölyesi'nde kurduğun senaryoları bütün oyuncularla paylaşabilirsin.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
+     "Senaryonu kur, yayınla ve topluluğun en sevdiği harita sen ol!"
+    ],
+    "en": [
+     "With the new Community Maps you can share the scenarios you build in the Scenario Workshop with every player.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
+     "Build your scenario, publish it and become the community's favourite map!"
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.2"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    },
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-03-topluluk-haritasi-9a2b83.jpg",
+   "eklendi": "2026-12-03T18:28:37.405706Z"
+  },
   {
    "id": "2026-11-30-surum-2-3-1",
    "tarih": "2026-11-30",
@@ -396,77 +509,102 @@
    ],
    "gorsel": "assets/img/haber/2026-11-25-cok-oyunculu-geldi-c57291.jpg",
    "eklendi": "2026-11-25T12:46:59.453836Z"
-  },
-  {
-   "id": "2026-11-22-topluluk-acildi",
-   "tarih": "2026-11-22",
-   "etiket": {
-    "tr": "Topluluk",
-    "en": "Community",
-    "es": "Comunidad",
-    "pt_BR": "Comunidade",
-    "de": "Community",
-    "fr": "Communauté",
-    "id": "Komunitas",
-    "ja": "コミュニティ",
-    "ko": "커뮤니티",
-    "zh_CN": "社区",
-    "zh_TW": "社群",
-    "ru": "Сообщество"
-   },
-   "baslik": {
-    "tr": "Topluluk açıldı: görüşlerini paylaş!",
-    "en": "The Community is open: share your thoughts!",
-    "es": "¡Abrimos la Comunidad: comparte tus ideas!",
-    "pt_BR": "A Comunidade abriu: compartilhe suas ideias!",
-    "de": "Die Community ist offen: Teilen Sie Ihre Ideen!",
-    "fr": "La Communauté est ouverte : partagez vos idées !",
-    "id": "Komunitas sudah dibuka: bagikan pendapat Anda!",
-    "ja": "コミュニティ開設：あなたの声を聞かせて！",
-    "ko": "커뮤니티 오픈! 의견을 나눠 주세요",
-    "zh_CN": "社区开放了：分享你的想法！",
-    "zh_TW": "社群開放了：分享你的想法！",
-    "ru": "Сообщество открыто: делитесь мнением!"
-   },
-   "ozet": {
-    "tr": "Sitemizdeki yeni Topluluk'ta öneri, hata bildirimi, strateji ve ekran görüntülerini paylaş; oy ver, yorum yap, diğer komutanlarla tartış!",
-    "en": "Share suggestions, bug reports, strategies and screenshots in our new Community; vote, comment and talk with other commanders!",
-    "es": "Comparta sugerencias, errores, estrategias y capturas; vote, comente y hable con otros comandantes.",
-    "pt_BR": "Compartilhe sugestões, bugs, estratégias e capturas; vote, comente e converse com outros comandantes.",
-    "de": "Teilen Sie Vorschläge, Fehler, Strategien und Screenshots, stimmen Sie ab und diskutieren Sie mit anderen.",
-    "fr": "Partagez suggestions, bugs, stratégies et captures ; votez, commentez et discutez avec d'autres commandants.",
-    "id": "Bagikan saran, bug, strategi, dan tangkapan layar; beri suara dan berdiskusi dengan komandan lain.",
-    "ja": "提案、不具合報告、戦略、スクリーンショットを共有して、投票やコメントでほかの司令官と語り合おう！",
-    "ko": "제안, 버그 제보, 전략, 게임 화면을 공유하고 투표와 의견으로 다른 지휘관들과 이야기해 보세요!",
-    "zh_CN": "在新社区分享建议、问题报告、策略和截图，投票、评论，与其他指挥官交流！",
-    "zh_TW": "在新社群分享建議、問題回報、策略和截圖，投票、留言，與其他指揮官交流！",
-    "ru": "Делитесь идеями, ошибками, стратегиями и скриншотами; голосуйте, комментируйте и общайтесь с другими командирами."
-   },
-   "metin": {
-    "tr": [
-     "ReBirth'ün topluluk sayfası açıldı! Sitemizdeki Topluluk bölümünde oyunla ilgili her şeyi paylaşabilirsin.",
-     "• Öneri, hata bildirimi, strateji ya da senaryo fikrini yaz; istersen bir ekran görüntüsü ekle.",
-     "• Beğendiğin gönderilere oy ver; gönderileri en çok beğenilen, en çok yorumlanan ya da en yeni diye sırala.",
-     "• Yorumlarda diğer komutanlarla tartış; başka dildeki gönderileri tek dokunuşla çevir.",
-     "• Google hesabınla giriş yapıp bir takma ad seçmen yeterli; e-postan hiçbir zaman görünmez.",
-     "En çok oy alan önerileri yakından takip ediyoruz. Haydi, ilk gönderini paylaş!"
-    ],
-    "en": [
-     "ReBirth's community page is open! Share anything about the game in the Community section of our website.",
-     "• Post a suggestion, bug report, strategy or scenario idea, and add a screenshot if you like.",
-     "• Upvote the posts you like and sort posts by top, most comments or newest.",
-     "• Discuss with other commanders in the comments, and translate posts in other languages with one tap.",
-     "• Just sign in with your Google account and pick a nickname; your email is never shown.",
-     "We keep a close eye on the most-voted suggestions. Go ahead and share your first post!"
-    ]
-   },
-   "baglanti": "https://rebirthgame.tr/topluluk.html",
-   "gorsel": "assets/img/haber/2026-11-22-topluluk-acildi-c917d6.jpg",
-   "eklendi": "2026-11-21T21:13:17.996181Z",
-   "tepki": "kalp"
   }
  ],
  "guncellemeler": [
+  {
+   "id": "2026-12-03-guncelleme-2-3-2",
+   "tarih": "2026-12-03",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.2",
+   "baslik": {
+    "tr": "Sürüm 2.3.2: Topluluk Haritası",
+    "en": "Version 2.3.2: Community Maps",
+    "es": "Versión 2.3.2: Mapas de la comunidad",
+    "pt_BR": "Versão 2.3.2: Mapas da comunidade",
+    "de": "Version 2.3.2: Community-Karten",
+    "fr": "Version 2.3.2 : Cartes de la communauté",
+    "id": "Versi 2.3.2: Peta Komunitas",
+    "ja": "バージョン2.3.2：コミュニティマップ",
+    "ko": "버전 2.3.2: 커뮤니티 맵",
+    "zh_CN": "版本 2.3.2：社区地图",
+    "zh_TW": "版本 2.3.2：社群地圖",
+    "ru": "Версия 2.3.2: Карты сообщества"
+   },
+   "ozet": {
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
+   },
+   "metin": {
+    "tr": [
+     "2.3.2 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder."
+    ],
+    "en": [
+     "2.3.2 is out now! This update brings Community Maps.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.2"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-03-guncelleme-2-3-2-9a2b83.jpg",
+   "eklendi": "2026-12-03T18:28:39.785410Z"
+  },
   {
    "id": "2026-11-30-guncelleme-2-3-1",
    "tarih": "2026-11-30",
@@ -784,77 +922,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-09-surum-2-2-5-5b9321.jpg",
    "eklendi": "2026-11-09T08:34:12.162003Z"
-  },
-  {
-   "id": "2026-11-06-surum-2-2-4",
-   "tarih": "2026-11-06",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新"
-   },
-   "surum": "2.2.4",
-   "baslik": {
-    "tr": "Sürüm 2.2.4: Daha sağlam Sefer, daha güvenli kararlar",
-    "en": "Version 2.2.4: Steadier Statecraft, safer decisions",
-    "es": "Versión 2.2.4: Estadista más estable y decisiones seguras",
-    "pt_BR": "Versão 2.2.4: Estadista mais estável e decisões seguras",
-    "de": "Version 2.2.4: Stabilere Staatskunst und Tippschutz",
-    "fr": "Version 2.2.4 : Gouverner plus stable, choix plus sûrs",
-    "id": "Versi 2.2.4: Negarawan lebih stabil, keputusan aman",
-    "ja": "バージョン2.2.4：国家経営の安定化と誤タップ防止",
-    "ko": "버전 2.2.4: 안정성 개선과 오터치 방지",
-    "zh_CN": "版本 2.2.4：治国更稳定，决策防误触",
-    "zh_TW": "版本 2.2.4：治國更穩定，決策防誤觸"
-   },
-   "ozet": {
-    "tr": "Sefer (Beta) çökmeleri giderildi, karar pencerelerine yanlış dokunuş koruması geldi, ordular fethedilen adadan denizle dönüyor; Play Games girişi iyileşti.",
-    "en": "Statecraft (Beta) crash fixes, an accidental-tap guard on decision windows, armies can sail home from conquered islands and better Play Games sign-in.",
-    "es": "Correcciones de cierres en Estadista (Beta), protección contra toques accidentales y ejércitos que vuelven por mar desde las islas.",
-    "pt_BR": "Correções de travamentos em Estadista (Beta), proteção contra toques acidentais e exércitos que voltam por mar das ilhas.",
-    "de": "Absturzkorrekturen für Staatskunst (Beta), Schutz vor versehentlichem Tippen und Armeen, die übers Meer von Inseln heimkehren.",
-    "fr": "Plantages corrigés dans Gouverner (bêta), protection contre les appuis accidentels et armées rapatriées des îles par la mer.",
-    "id": "Perbaikan crash di Negarawan (Beta), perlindungan dari ketukan tidak sengaja, dan pasukan kembali lewat laut dari pulau.",
-    "ja": "国家経営（ベータ）のクラッシュを修正。決定ウィンドウの誤タップ防止、征服した島から軍が海路で帰還、Play ゲームのログインも改善。",
-    "ko": "국가 경영(베타) 충돌 수정, 결정 창 오터치 방지, 점령한 섬에서 군대가 바다로 귀환, Play 게임즈 로그인 개선.",
-    "zh_CN": "修复治国（测试版）崩溃，决策窗口防误触，军队可从占领的岛屿经海路返回，并改进 Play 游戏登录。",
-    "zh_TW": "修正治國（測試版）當機，決策視窗防誤觸，軍隊可從占領的島嶼經海路返回，並改善 Play 遊戲登入。"
-   },
-   "metin": {
-    "tr": [
-     "2.2.4 Google Play'de yayında! Bu sürüm, oyuncularımızın Google Play yorumlarında bildirdiği sorunları düzeltiyor.",
-     "• Sefer (Beta): bazı telefonlarda oyunu kapatan çökmeler giderildi.",
-     "• Karar pencerelerinde yanlış dokunuş koruması: oyun sırasında kendiliğinden açılan bir karar penceresi, yanlışlıkla seçim yapmayasın diye kısa bir an bekler; düğmeler, altlarındaki çizgi dolunca etkinleşir.",
-     "• Sefer: fethettiğin adada kalan ordular artık denizden ana toprağa dönebiliyor. Barışta kendiliğinden, bedelsiz ve kayıpsız dönerler; savaşta geçişin riski düşman donanmasına bağlı. Hareket emriyle adaya ya da adadan ordu da gönderebilirsin.",
-     "• Haftalık Etkinlik: ana menüdeki düğme artık ilk etkinlikten önce de görünüyor; geri sayımı ve kuralları önceden incele. İlk etkinlik 9 Kasım Pazartesi başlıyor.",
-     "• Sefer dünya haritası zayıf telefonlarda daha akıcı; İHA kamerasında birlik adları artık seçtiğin dilde.",
-     "• Play Games girişi iyileştirildi.",
-     "Yorumlarınız için teşekkürler, iyi oyunlar!"
-    ],
-    "en": [
-     "2.2.4 is out now on Google Play! This update fixes issues our players reported in their Google Play reviews.",
-     "• Statecraft (Beta): fixed crashes that closed the game on some phones.",
-     "• Accidental-tap guard on decision windows: when a decision window pops up during play, it waits a brief moment so you don't pick an option by mistake; the buttons become active once the line under them fills up.",
-     "• Statecraft: armies left on a conquered island can now return to the mainland by sea. In peacetime they sail home on their own, at no cost and without losses; in wartime the crossing's risk depends on the enemy fleet. You can also send armies to or from an island with the Move order.",
-     "• Weekly Event: the main menu button now shows up before the first event, so you can check the countdown and the rules in advance. The first event starts on Monday, November 9.",
-     "• The Statecraft world map runs smoother on low-end phones, and unit names in the Recon Drone camera now appear in your language.",
-     "• Improved Play Games sign-in.",
-     "Thank you for your reviews, and have fun!"
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "gorsel": "assets/img/haber/2026-11-06-surum-2-2-4-e496e4.jpg",
-   "eklendi": "2026-11-06T16:06:53.731965Z"
   }
  ]
 }
