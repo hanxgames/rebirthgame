@@ -459,11 +459,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-04-guncelleme-2-3-3/"/>
   </url>
   <url>
-    <loc>https://rebirthgame.tr/tr/haber/2026-12-03-guncelleme-2-3-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-03-guncelleme-2-3-2/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-03-guncelleme-2-3-2/"/>
-  </url>
-  <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-12-03-topluluk-haritasi/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-03-topluluk-haritasi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-03-topluluk-haritasi/"/>
@@ -627,11 +622,6 @@
     <loc>https://rebirthgame.tr/en/news/2026-12-04-guncelleme-2-3-3/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-04-guncelleme-2-3-3/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-04-guncelleme-2-3-3/"/>
-  </url>
-  <url>
-    <loc>https://rebirthgame.tr/en/news/2026-12-03-guncelleme-2-3-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-03-guncelleme-2-3-2/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-03-guncelleme-2-3-2/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/news/2026-12-03-topluluk-haritasi/</loc><changefreq>weekly</changefreq><priority>0.6</priority>

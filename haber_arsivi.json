@@ -20,39 +20,51 @@
    },
    "surum": "2.3.3",
    "baslik": {
-    "tr": "Sürüm 2.3.3: Topluluk Haritası düzeltmesi",
-    "en": "Version 2.3.3: Community Maps fix",
-    "es": "Versión 2.3.3: corrección de Mapas de la comunidad",
-    "pt_BR": "Versão 2.3.3: correção dos Mapas da comunidade",
-    "de": "Version 2.3.3: Fehlerbehebung für Community-Karten",
-    "fr": "Version 2.3.3 : correctif des Cartes de la communauté",
-    "id": "Versi 2.3.3: Perbaikan Peta Komunitas",
-    "ja": "バージョン2.3.3：コミュニティマップの修正",
-    "ko": "버전 2.3.3: 커뮤니티 맵 수정",
-    "zh_CN": "版本 2.3.3：社区地图修复",
-    "zh_TW": "版本 2.3.3：社群地圖修正",
-    "ru": "Версия 2.3.3: исправление Карт сообщества"
+    "tr": "Sürüm 2.3.3: Topluluk Haritası",
+    "en": "Version 2.3.3: Community Maps",
+    "es": "Versión 2.3.3: Mapas de la comunidad",
+    "pt_BR": "Versão 2.3.3: Mapas da comunidade",
+    "de": "Version 2.3.3: Community-Karten",
+    "fr": "Version 2.3.3 : Cartes de la communauté",
+    "id": "Versi 2.3.3: Peta Komunitas",
+    "ja": "バージョン2.3.3：コミュニティマップ",
+    "ko": "버전 2.3.3: 커뮤니티 맵",
+    "zh_CN": "版本 2.3.3：社区地图",
+    "zh_TW": "版本 2.3.3：社群地圖",
+    "ru": "Версия 2.3.3: Карты сообщества"
    },
    "ozet": {
-    "tr": "Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi.",
-    "en": "Fixed a bug that prevented some Community Maps scenarios published in another language from opening.",
-    "es": "Se corrigió un error que impedía abrir algunos escenarios de Mapas de la comunidad publicados en otro idioma.",
-    "pt_BR": "Corrigido um erro que impedia a abertura de alguns cenários dos Mapas da comunidade publicados em outro idioma.",
-    "de": "Ein Fehler wurde behoben, durch den sich manche in einer anderen Sprache veröffentlichte Szenarien der Community-Karten nicht öffnen ließen.",
-    "fr": "Correction d'un bug qui empêchait d'ouvrir certains scénarios des Cartes de la communauté publiés dans une autre langue.",
-    "id": "Memperbaiki bug yang membuat beberapa skenario Peta Komunitas yang diterbitkan dalam bahasa lain tidak bisa dibuka.",
-    "ja": "別の言語で公開された一部のコミュニティマップのシナリオが開けない不具合を修正しました。",
-    "ko": "다른 언어로 공개된 일부 커뮤니티 맵 시나리오가 열리지 않던 버그를 수정했습니다.",
-    "zh_CN": "修复了部分以其他语言发布的社区地图剧本无法打开的问题。",
-    "zh_TW": "修正了部分以其他語言發布的社群地圖情境無法開啟的問題。",
-    "ru": "Исправлена ошибка, из-за которой некоторые сценарии из Карт сообщества, опубликованные на другом языке, не открывались."
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
    },
    "metin": {
     "tr": [
-     "2.3.3 yayında! Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
+     "2.3.3 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
+     "• Düzeltme: Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
     ],
     "en": [
-     "2.3.3 is out now! Fixed a bug that prevented some Community Maps scenarios published in another language from opening."
+     "2.3.3 is out now! This update brings Community Maps.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
+     "• Fix: some Community Maps scenarios published in another language could not be opened; this is now fixed."
     ]
    },
    "platform": [
@@ -82,7 +94,7 @@
     }
    ],
    "gorsel": "assets/img/haber/2026-12-04-guncelleme-2-3-3-9a2b83.jpg",
-   "eklendi": "2026-12-03T21:26:08.636917Z",
+   "eklendi": "2026-12-03T21:30:34.257984Z",
    "tur": "guncellemeler"
   },
   "2026-12-03-topluluk-haritasi": {
@@ -198,100 +210,6 @@
    "gorsel": "assets/img/haber/2026-12-03-topluluk-haritasi-9a2b83.jpg",
    "eklendi": "2026-12-03T18:28:37.405706Z",
    "tur": "haberler"
-  },
-  "2026-12-03-guncelleme-2-3-2": {
-   "id": "2026-12-03-guncelleme-2-3-2",
-   "tarih": "2026-12-03",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "surum": "2.3.2",
-   "baslik": {
-    "tr": "Sürüm 2.3.2: Topluluk Haritası",
-    "en": "Version 2.3.2: Community Maps",
-    "es": "Versión 2.3.2: Mapas de la comunidad",
-    "pt_BR": "Versão 2.3.2: Mapas da comunidade",
-    "de": "Version 2.3.2: Community-Karten",
-    "fr": "Version 2.3.2 : Cartes de la communauté",
-    "id": "Versi 2.3.2: Peta Komunitas",
-    "ja": "バージョン2.3.2：コミュニティマップ",
-    "ko": "버전 2.3.2: 커뮤니티 맵",
-    "zh_CN": "版本 2.3.2：社区地图",
-    "zh_TW": "版本 2.3.2：社群地圖",
-    "ru": "Версия 2.3.2: Карты сообщества"
-   },
-   "ozet": {
-    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
-    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
-    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
-    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
-    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
-    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
-    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
-    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
-    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
-    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
-    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
-    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
-   },
-   "metin": {
-    "tr": [
-     "2.3.2 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
-     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
-     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
-     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
-     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
-     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder."
-    ],
-    "en": [
-     "2.3.2 is out now! This update brings Community Maps.",
-     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
-     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
-     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
-     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
-     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios>=2.3.2"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-03-guncelleme-2-3-2-9a2b83.jpg",
-   "eklendi": "2026-12-03T18:28:39.785410Z",
-   "tur": "guncellemeler"
   },
   "2026-11-30-surum-2-3-1": {
    "id": "2026-11-30-surum-2-3-1",

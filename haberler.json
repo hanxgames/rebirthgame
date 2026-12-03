@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-03T21:26:08Z",
+ "guncelleme": "2026-12-03T21:30:44Z",
  "haberler": [
   {
    "id": "2026-12-03-topluluk-haritasi",
@@ -531,39 +531,51 @@
    },
    "surum": "2.3.3",
    "baslik": {
-    "tr": "Sürüm 2.3.3: Topluluk Haritası düzeltmesi",
-    "en": "Version 2.3.3: Community Maps fix",
-    "es": "Versión 2.3.3: corrección de Mapas de la comunidad",
-    "pt_BR": "Versão 2.3.3: correção dos Mapas da comunidade",
-    "de": "Version 2.3.3: Fehlerbehebung für Community-Karten",
-    "fr": "Version 2.3.3 : correctif des Cartes de la communauté",
-    "id": "Versi 2.3.3: Perbaikan Peta Komunitas",
-    "ja": "バージョン2.3.3：コミュニティマップの修正",
-    "ko": "버전 2.3.3: 커뮤니티 맵 수정",
-    "zh_CN": "版本 2.3.3：社区地图修复",
-    "zh_TW": "版本 2.3.3：社群地圖修正",
-    "ru": "Версия 2.3.3: исправление Карт сообщества"
+    "tr": "Sürüm 2.3.3: Topluluk Haritası",
+    "en": "Version 2.3.3: Community Maps",
+    "es": "Versión 2.3.3: Mapas de la comunidad",
+    "pt_BR": "Versão 2.3.3: Mapas da comunidade",
+    "de": "Version 2.3.3: Community-Karten",
+    "fr": "Version 2.3.3 : Cartes de la communauté",
+    "id": "Versi 2.3.3: Peta Komunitas",
+    "ja": "バージョン2.3.3：コミュニティマップ",
+    "ko": "버전 2.3.3: 커뮤니티 맵",
+    "zh_CN": "版本 2.3.3：社区地图",
+    "zh_TW": "版本 2.3.3：社群地圖",
+    "ru": "Версия 2.3.3: Карты сообщества"
    },
    "ozet": {
-    "tr": "Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi.",
-    "en": "Fixed a bug that prevented some Community Maps scenarios published in another language from opening.",
-    "es": "Se corrigió un error que impedía abrir algunos escenarios de Mapas de la comunidad publicados en otro idioma.",
-    "pt_BR": "Corrigido um erro que impedia a abertura de alguns cenários dos Mapas da comunidade publicados em outro idioma.",
-    "de": "Ein Fehler wurde behoben, durch den sich manche in einer anderen Sprache veröffentlichte Szenarien der Community-Karten nicht öffnen ließen.",
-    "fr": "Correction d'un bug qui empêchait d'ouvrir certains scénarios des Cartes de la communauté publiés dans une autre langue.",
-    "id": "Memperbaiki bug yang membuat beberapa skenario Peta Komunitas yang diterbitkan dalam bahasa lain tidak bisa dibuka.",
-    "ja": "別の言語で公開された一部のコミュニティマップのシナリオが開けない不具合を修正しました。",
-    "ko": "다른 언어로 공개된 일부 커뮤니티 맵 시나리오가 열리지 않던 버그를 수정했습니다.",
-    "zh_CN": "修复了部分以其他语言发布的社区地图剧本无法打开的问题。",
-    "zh_TW": "修正了部分以其他語言發布的社群地圖情境無法開啟的問題。",
-    "ru": "Исправлена ошибка, из-за которой некоторые сценарии из Карт сообщества, опубликованные на другом языке, не открывались."
+    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
+    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
+    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
+    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
+    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
+    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
+    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
+    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
+    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
+    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
+    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
+    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
    },
    "metin": {
     "tr": [
-     "2.3.3 yayında! Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
+     "2.3.3 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
+     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
+     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
+     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
+     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
+     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
+     "• Düzeltme: Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
     ],
     "en": [
-     "2.3.3 is out now! Fixed a bug that prevented some Community Maps scenarios published in another language from opening."
+     "2.3.3 is out now! This update brings Community Maps.",
+     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
+     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
+     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
+     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
+     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
+     "• Fix: some Community Maps scenarios published in another language could not be opened; this is now fixed."
     ]
    },
    "platform": [
@@ -593,100 +605,7 @@
     }
    ],
    "gorsel": "assets/img/haber/2026-12-04-guncelleme-2-3-3-9a2b83.jpg",
-   "eklendi": "2026-12-03T21:26:08.636917Z"
-  },
-  {
-   "id": "2026-12-03-guncelleme-2-3-2",
-   "tarih": "2026-12-03",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "surum": "2.3.2",
-   "baslik": {
-    "tr": "Sürüm 2.3.2: Topluluk Haritası",
-    "en": "Version 2.3.2: Community Maps",
-    "es": "Versión 2.3.2: Mapas de la comunidad",
-    "pt_BR": "Versão 2.3.2: Mapas da comunidade",
-    "de": "Version 2.3.2: Community-Karten",
-    "fr": "Version 2.3.2 : Cartes de la communauté",
-    "id": "Versi 2.3.2: Peta Komunitas",
-    "ja": "バージョン2.3.2：コミュニティマップ",
-    "ko": "버전 2.3.2: 커뮤니티 맵",
-    "zh_CN": "版本 2.3.2：社区地图",
-    "zh_TW": "版本 2.3.2：社群地圖",
-    "ru": "Версия 2.3.2: Карты сообщества"
-   },
-   "ozet": {
-    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
-    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
-    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
-    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
-    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
-    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
-    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
-    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
-    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
-    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
-    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
-    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
-   },
-   "metin": {
-    "tr": [
-     "2.3.2 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
-     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
-     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
-     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
-     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
-     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder."
-    ],
-    "en": [
-     "2.3.2 is out now! This update brings Community Maps.",
-     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
-     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
-     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
-     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
-     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios>=2.3.2"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-03-guncelleme-2-3-2-9a2b83.jpg",
-   "eklendi": "2026-12-03T18:28:39.785410Z"
+   "eklendi": "2026-12-03T21:30:34.257984Z"
   },
   {
    "id": "2026-11-30-guncelleme-2-3-1",
@@ -932,6 +851,79 @@
    ],
    "gorsel": "assets/img/haber/2026-11-11-surum-2-2-6-7f0809.jpg",
    "eklendi": "2026-11-11T05:24:56.672560Z"
+  },
+  {
+   "id": "2026-11-09-surum-2-2-5",
+   "tarih": "2026-11-09",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新"
+   },
+   "surum": "2.2.5",
+   "baslik": {
+    "tr": "Sürüm 2.2.5: Sefer'de devlet, ticaret ve savunma",
+    "en": "Version 2.2.5: Government, trade and defense",
+    "es": "Versión 2.2.5: gobierno, comercio y defensa en Estadista",
+    "pt_BR": "Versão 2.2.5: governo, comércio e defesa em Estadista",
+    "de": "Version 2.2.5: Staat, Handel und Verteidigung",
+    "fr": "Version 2.2.5 : régime, commerce et défense",
+    "id": "Versi 2.2.5: pemerintahan, perdagangan, pertahanan",
+    "ja": "バージョン2.2.5：国家経営に政体・貿易・防衛",
+    "ko": "버전 2.2.5: 정치 체제, 무역, 국방",
+    "zh_CN": "版本 2.2.5：治国新增政体、贸易与国防",
+    "zh_TW": "版本 2.2.5：治國新增政體、貿易與國防"
+   },
+   "ozet": {
+    "tr": "Sefer'e devlet düzeni ve anayasa, gelenekler, dış ticaret ve yaptırımlar, savunma sanayii geldi; savaş odası takılması ve bir çökme giderildi.",
+    "en": "Statecraft adds forms of government and constitutional change, traditions, foreign trade and sanctions, and a defense industry; plus fixes.",
+    "es": "Estadista suma forma de gobierno y Constitución, tradiciones, comercio exterior, sanciones e industria de defensa, y correcciones.",
+    "pt_BR": "Estadista ganha forma de governo e Constituição, tradições, comércio exterior, sanções e indústria de defesa, além de correções.",
+    "de": "Staatskunst bringt Staatsform und Verfassung, Traditionen, Außenhandel, Sanktionen und Rüstungsindustrie, dazu Korrekturen.",
+    "fr": "Gouverner ajoute régime et Constitution, traditions, commerce extérieur, sanctions et industrie de défense, plus des correctifs.",
+    "id": "Negarawan kini punya bentuk pemerintahan dan konstitusi, tradisi, perdagangan, sanksi, dan industri pertahanan; plus perbaikan.",
+    "ja": "国家経営に政体と憲法改正、伝統、対外貿易と制裁、防衛産業が登場。作戦室のフリーズとクラッシュも修正。",
+    "ko": "국가 경영에 정치 체제와 개헌, 전통, 대외 무역과 제재, 방위 산업 추가. 전쟁 상황실 멈춤과 충돌도 수정.",
+    "zh_CN": "治国新增政体与修宪、传统、对外贸易与制裁、国防工业，并修复作战室卡住与崩溃问题。",
+    "zh_TW": "治國新增政體與修憲、傳統、對外貿易與制裁、國防工業，並修正作戰室卡住與當機問題。"
+   },
+   "metin": {
+    "tr": [
+     "2.2.5 Google Play'de yayında! Bu sürüm Sefer'e (Beta) devlet düzeni, dış ticaret ve savunma sanayii getiriyor.",
+     "• Sefer (Beta), devlet düzeni: her ülkenin kendi yönetim biçimi var. Anayasayı değiştirmek için komisyon kurar, Meclis'ten geçirir ya da halkoylamasına gidersin. Halvarya'da tacın siyasi rolü ve veraset kararlarını etkiliyor; ülkelerin gelenekleri reformla değişebilir ya da kaldırılabilir.",
+     "• Sefer, koalisyon: hükümet ortağınla yollarını ayırabilirsin; bedelini ve ortağın küskünlüğünü önceden görürsün. Siyasi sermaye dengesi de yenilendi.",
+     "• Sefer, dış ticaret: her mal için yerli üretimi, kimden alıp kime satacağını sen seçersin. Ortaklarla ticareti kısıtlayabilir ya da askıya alabilirsin; Konsey yaptırımları ambargoya dönüşür. Uzak güçler ucuz mal sunar ama teslimat riski taşır. Uzman heyeti, yurt dışı yatırım ve yabancı yatırım teşviki de eklendi.",
+     "• Sefer, savunma: güvenlik bütçesi silahlı kuvvetler, jandarma ve istihbarat arasında paylaşılıyor. Savunma sanayii yatırımla büyüyor, silah ihracatına açılıyor; tedarik politikasını sen belirliyorsun.",
+     "• Sefer, ordu: Birlik kur paneli, her an açabileceğin askerî kılavuz ve üst üste binen ordular için \"Hangi ordu?\" seçimi. Savaş odasındaki takılma giderildi, 4. Ordu'nun kurulup dağılması artık bildiriliyor.",
+     "• Gölge Cephesi: hücre emirleri artık hücrenin çevresindeki emir çarkında.",
+     "• Yeni metinlerin hepsi 11 dilde; Sefer'de kıta krizlerinin sıklığı daha dengeli. Ülke görünümündeyken biten seferden yeni sefere geçince oluşan çökme giderildi.",
+     "Teşekkürler Prempiti! Bu sürümdeki yeniliklerin ve düzeltmelerin büyük bölümü oyuncumuz Prempiti'nin ayrıntılı önerilerinden geldi. Zaman ayırıp yazdığın için çok teşekkür ederiz."
+    ],
+    "en": [
+     "2.2.5 is out now on Google Play! This update brings forms of government, foreign trade and a defense industry to Statecraft (Beta).",
+     "• Statecraft (Beta), form of government: every country has its own system. To change the constitution you set up a commission, pass it through Parliament or call a referendum. In Halvarya the Crown's political role and the line of succession shape your decisions, and each country's traditions can be reformed or abolished.",
+     "• Statecraft, coalition: you can part ways with a coalition partner and see the cost and the partner's resentment in advance. Political capital has been rebalanced too.",
+     "• Statecraft, foreign trade: for every commodity you choose how much to produce at home, who to buy from and who to sell to. You can restrict or suspend trade with partners, and Council sanctions turn into embargoes. Distant powers offer cheap goods at the risk of delivery disruptions. Expert delegations, investment abroad and a foreign investment program are also in.",
+     "• Statecraft, defense: the security budget is split between the armed forces, the gendarmerie and intelligence. The defense industry grows with investment and opens up arms exports, and you set the procurement policy.",
+     "• Statecraft, army: a Raise unit panel, a military handbook you can open any time and a \"Which army?\" picker for overlapping armies. The war room freeze is fixed, and you are now told when the 4th Army forms or disbands.",
+     "• Shadow Front: cell orders now sit on the order wheel around the cell.",
+     "• All new texts in 11 languages, and continental crises in Statecraft come at a steadier pace. Fixed a crash when starting a new campaign after one ended in the country view.",
+     "Thank you, Prempiti! Most of the new features and fixes in this update came from the detailed suggestions of our player Prempiti. Thank you for taking the time to write to us."
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "gorsel": "assets/img/haber/2026-11-09-surum-2-2-5-5b9321.jpg",
+   "eklendi": "2026-11-09T08:34:12.162003Z"
   }
  ]
 }
