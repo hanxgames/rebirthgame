@@ -1,6 +1,90 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-04-guncelleme-2-3-3": {
+   "id": "2026-12-04-guncelleme-2-3-3",
+   "tarih": "2026-12-04",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.3",
+   "baslik": {
+    "tr": "Sürüm 2.3.3: Topluluk Haritası düzeltmesi",
+    "en": "Version 2.3.3: Community Maps fix",
+    "es": "Versión 2.3.3: corrección de Mapas de la comunidad",
+    "pt_BR": "Versão 2.3.3: correção dos Mapas da comunidade",
+    "de": "Version 2.3.3: Fehlerbehebung für Community-Karten",
+    "fr": "Version 2.3.3 : correctif des Cartes de la communauté",
+    "id": "Versi 2.3.3: Perbaikan Peta Komunitas",
+    "ja": "バージョン2.3.3：コミュニティマップの修正",
+    "ko": "버전 2.3.3: 커뮤니티 맵 수정",
+    "zh_CN": "版本 2.3.3：社区地图修复",
+    "zh_TW": "版本 2.3.3：社群地圖修正",
+    "ru": "Версия 2.3.3: исправление Карт сообщества"
+   },
+   "ozet": {
+    "tr": "Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi.",
+    "en": "Fixed a bug that prevented some Community Maps scenarios published in another language from opening.",
+    "es": "Se corrigió un error que impedía abrir algunos escenarios de Mapas de la comunidad publicados en otro idioma.",
+    "pt_BR": "Corrigido um erro que impedia a abertura de alguns cenários dos Mapas da comunidade publicados em outro idioma.",
+    "de": "Ein Fehler wurde behoben, durch den sich manche in einer anderen Sprache veröffentlichte Szenarien der Community-Karten nicht öffnen ließen.",
+    "fr": "Correction d'un bug qui empêchait d'ouvrir certains scénarios des Cartes de la communauté publiés dans une autre langue.",
+    "id": "Memperbaiki bug yang membuat beberapa skenario Peta Komunitas yang diterbitkan dalam bahasa lain tidak bisa dibuka.",
+    "ja": "別の言語で公開された一部のコミュニティマップのシナリオが開けない不具合を修正しました。",
+    "ko": "다른 언어로 공개된 일부 커뮤니티 맵 시나리오가 열리지 않던 버그를 수정했습니다.",
+    "zh_CN": "修复了部分以其他语言发布的社区地图剧本无法打开的问题。",
+    "zh_TW": "修正了部分以其他語言發布的社群地圖情境無法開啟的問題。",
+    "ru": "Исправлена ошибка, из-за которой некоторые сценарии из Карт сообщества, опубликованные на другом языке, не открывались."
+   },
+   "metin": {
+    "tr": [
+     "2.3.3 yayında! Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
+    ],
+    "en": [
+     "2.3.3 is out now! Fixed a bug that prevented some Community Maps scenarios published in another language from opening."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.3"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-04-guncelleme-2-3-3-9a2b83.jpg",
+   "eklendi": "2026-12-03T21:26:08.636917Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-03-topluluk-haritasi": {
    "id": "2026-12-03-topluluk-haritasi",
    "tarih": "2026-12-03",
