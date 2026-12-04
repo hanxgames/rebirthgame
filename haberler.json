@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-03T21:30:44Z",
+ "guncelleme": "2026-12-04T15:07:39Z",
  "haberler": [
   {
    "id": "2026-12-03-topluluk-haritasi",
@@ -71,7 +71,7 @@
    },
    "platform": [
     "android",
-    "ios>=2.3.2"
+    "ios"
    ],
    "tepki": "kalp",
    "dugmeler": [
@@ -580,7 +580,7 @@
    },
    "platform": [
     "android",
-    "ios>=2.3.3"
+    "ios"
    ],
    "tepki": "kalp",
    "dugmeler": [
