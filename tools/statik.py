@@ -429,9 +429,18 @@ def metin_dil(k, alan, dil):
     return v.get(dil) or v.get("en") or v.get("tr") or ""
 
 
+def sitede(k):
+    """kayıt sitede (haber sayfaları, site haritası, paylaşım sayfaları, haberler.html) görünür mü: platform listesi yoksa ya da
+    en az bir koşulsuz öğe (android | ios | pc | web) varsa. Yalnız sürüm koşullu öğeli kayıt (ör. ["android>=2.3.4"]) yalnız
+    oyun içidir: sürüm mağazada yayına girmeden yayınlanabilir, o sürümü kuran oyuncu görür; yayından sonra öğeyi düz
+    "android" yapınca sitede de çıkar (js/haberler.js aynı kuralı uygular)."""
+    pl = k.get("platform")
+    return not isinstance(pl, list) or any(x in ("android", "ios", "pc", "web") for x in pl)
+
+
 def haber_sayfalari(akis=None):
     a = arsiv_guncelle(akis)
-    kayitlar = sorted(a["kayitlar"].values(), key=lambda k: (k.get("tarih", ""), k.get("eklendi", "")), reverse=True)
+    kayitlar = sorted((k for k in a["kayitlar"].values() if sitede(k)), key=lambda k: (k.get("tarih", ""), k.get("eklendi", "")), reverse=True)
     istenen, sitemap, degisen = set(), [], []
     for dil in ("tr", "en"):
         Y, m = YOL[dil], MET[dil]

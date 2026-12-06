@@ -176,6 +176,8 @@ def paylas_sayfalari(akis: dict) -> None:
     istenen = set()
     for liste in TURLER.values():
         for k in akis.get(liste, []):
+            if not statik.sitede(k):   # yalnız oyun içi kayıt: paylaşım sayfası yok
+                continue
             v = k.get("video") if isinstance(k.get("video"), dict) else {}
             gorsel = v.get("kapak") or k["gorsel"]
             try:

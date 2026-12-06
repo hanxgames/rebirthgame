@@ -70,9 +70,14 @@
     var t = Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0));
     return son && !m[4] ? t + 86400000 : t;
   }
+  function sitede(k) {   // yalnız sürüm koşullu platform öğeli kayıt (ör. ["android>=2.3.4"]) yalnız oyun içidir (tools/statik.py sitede)
+    // oyundaki "Detayları gör" (haberler.html#kimlik) kaydı yine açar; listede görünmez
+    if (!Array.isArray(k.platform) || k.id === decodeURIComponent((location.hash || "").slice(1))) return true;
+    return k.platform.some(function (x) { return x === "android" || x === "ios" || x === "pc" || x === "web"; });
+  }
   function gorunur(k) {
     var simdi = Date.now(), b = zaman(k.baslangic, false), s = zaman(k.bitis, true);
-    return !(b != null && simdi < b) && !(s != null && simdi >= s);
+    return sitede(k) && !(b != null && simdi < b) && !(s != null && simdi >= s);
   }
   function gorunumUygula(art, k) {
     var renk = k.renk && typeof k.renk === "object" ? k.renk : {};

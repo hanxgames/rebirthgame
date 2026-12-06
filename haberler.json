@@ -1,8 +1,91 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-04T15:07:39Z",
+ "guncelleme": "2026-12-06T20:34:08Z",
  "haberler": [
+  {
+   "id": "2026-12-07-yeni-seslendirmeler",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Yeni",
+    "en": "New",
+    "es": "Nuevo",
+    "pt_BR": "Novo",
+    "de": "Neu",
+    "fr": "Nouveau",
+    "id": "Baru",
+    "ja": "新着",
+    "ko": "신규",
+    "zh_CN": "新",
+    "zh_TW": "新",
+    "ru": "Новое"
+   },
+   "surum": "2.3.4",
+   "baslik": {
+    "tr": "ReBirth artık daha çok konuşuyor!",
+    "en": "ReBirth has more to say!",
+    "es": "¡ReBirth tiene más que decir!",
+    "pt_BR": "ReBirth tem mais a dizer!",
+    "de": "ReBirth hat jetzt mehr zu sagen!",
+    "fr": "ReBirth a plus de choses à dire !",
+    "id": "ReBirth kini lebih banyak bicara!",
+    "ja": "ReBirthがもっとしゃべる！",
+    "ko": "ReBirth가 더 많이 말합니다!",
+    "zh_CN": "ReBirth 有更多话要说！",
+    "zh_TW": "ReBirth 有更多話要說！",
+    "ru": "ReBirth теперь говорит больше!"
+   },
+   "ozet": {
+    "tr": "Danışmanların, birliklerin ve rakibin artık daha çok sesi var: 2.3.4 ile yeni Türkçe ve İngilizce seslendirmeler geldi. Ana menüdeki yeni düğmeyle r/ReBirthSocial'a katıl!",
+    "en": "Your advisors, units and opponents now have a lot more to say: 2.3.4 brings new Turkish and English voice-overs. Join r/ReBirthSocial with the new main menu button!",
+    "es": "Tus asesores, tus unidades y tus rivales tienen mucho más que decir: la 2.3.4 trae nuevas voces en turco e inglés. ¡Únete a r/ReBirthSocial con el nuevo botón del menú principal!",
+    "pt_BR": "Seus conselheiros, unidades e rivais agora têm muito mais a dizer: a 2.3.4 traz novas vozes em turco e inglês. Entre no r/ReBirthSocial pelo novo botão do menu principal!",
+    "de": "Deine Berater, Einheiten und Gegner haben jetzt viel mehr zu sagen: 2.3.4 bringt neue Sprachausgabe auf Türkisch und Englisch. Tritt r/ReBirthSocial über die neue Taste im Hauptmenü bei!",
+    "fr": "Vos conseillers, vos unités et vos adversaires ont bien plus à dire : la 2.3.4 apporte de nouvelles voix en turc et en anglais. Rejoignez r/ReBirthSocial avec le nouveau bouton du menu principal !",
+    "id": "Penasihat, unit, dan lawanmu kini punya lebih banyak hal untuk dikatakan: 2.3.4 menghadirkan pengisi suara baru dalam bahasa Turki dan Inggris. Gabung ke r/ReBirthSocial lewat tombol baru di menu utama!",
+    "ja": "顧問も部隊も対戦相手も、もっとしゃべるように！2.3.4でトルコ語と英語の新しいボイスが登場。メインメニューの新しいボタンからr/ReBirthSocialに参加しよう！",
+    "ko": "고문, 부대, 상대가 이제 훨씬 더 많이 말합니다. 2.3.4에서 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴의 새 버튼으로 r/ReBirthSocial에 참여하세요!",
+    "zh_CN": "你的顾问、部队和对手现在有更多话要说：2.3.4 带来全新的土耳其语和英语配音。通过主菜单的新按钮加入 r/ReBirthSocial！",
+    "zh_TW": "你的顧問、部隊和對手現在有更多話要說：2.3.4 帶來全新的土耳其語和英語配音。透過主選單的新按鈕加入 r/ReBirthSocial！",
+    "ru": "Советникам, отрядам и соперникам теперь есть что сказать: в 2.3.4 появилась новая озвучка на турецком и английском. Присоединяйтесь к r/ReBirthSocial через новую кнопку в главном меню!"
+   },
+   "metin": {
+    "tr": [
+     "Rehberli eğitimden ilk harekât anlarına, Kesra, Varzan, Halvarya ve Saranis açılışlarından Haftalık görevlere ve çevrimiçi maçlara kadar oyunun her köşesinde yeni Türkçe ve İngilizce sesler var; danışmanlar dönem baskısı ve siyasi sermaye için uyarıyor, birlikler emirlere yeni cevaplar veriyor.",
+     "Ana menüdeki yeni Reddit düğmesiyle r/ReBirthSocial topluluğuna katıl: stratejilerini paylaş, sorularını sor, fikirlerini anlat. Sahada görüşmek üzere!"
+    ],
+    "en": [
+     "From the tutorial and first campaign moments to the Kesra, Varzan, Halvarya and Saranis intros, the Weekly mission and online matches, there are new Turkish and English voices all over the game; advisors warn you about era pressure and political capital, and units answer your orders with new replies.",
+     "Join the r/ReBirthSocial community with the new Reddit button on the main menu: share your strategies, ask questions and tell us your ideas. See you on the battlefield!"
+    ]
+   },
+   "platform": [
+    "android>=2.3.4"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-07-yeni-seslendirmeler-709094.jpg",
+   "eklendi": "2026-12-06T20:34:03.552670Z"
+  },
   {
    "id": "2026-12-03-topluluk-haritasi",
    "tarih": "2026-12-03",
@@ -396,122 +479,76 @@
    "tepki": "kalp",
    "gorsel": "assets/img/haber/2026-11-28-rekor-12483-3f67ef.jpg",
    "eklendi": "2026-11-28T19:27:14.307277Z"
-  },
-  {
-   "id": "2026-11-25-cok-oyunculu-geldi",
-   "tarih": "2026-11-25",
-   "etiket": {
-    "tr": "Yeni mod",
-    "en": "New mode",
-    "es": "Nuevo modo",
-    "pt_BR": "Novo modo",
-    "de": "Neuer Modus",
-    "fr": "Nouveau mode",
-    "id": "Mode baru",
-    "ja": "新モード",
-    "ko": "새 모드",
-    "zh_CN": "新模式",
-    "zh_TW": "新模式",
-    "ru": "Новый режим"
-   },
-   "baslik": {
-    "tr": "Çok Oyunculu açıldı: hemen oyna!",
-    "en": "Multiplayer is live: play now!",
-    "es": "¡El multijugador ya está abierto: juega ahora!",
-    "pt_BR": "O multijogador está no ar: jogue agora!",
-    "de": "Mehrspieler ist live: Jetzt spielen!",
-    "fr": "Le multijoueur est ouvert : jouez maintenant !",
-    "id": "Multiplayer sudah dibuka: main sekarang!",
-    "ja": "マルチプレイ解禁：今すぐプレイ！",
-    "ko": "멀티플레이 오픈: 지금 플레이하세요!",
-    "zh_CN": "多人模式已开放：立即开玩！",
-    "zh_TW": "多人模式已開放：立即開玩！",
-    "ru": "Мультиплеер открыт: играйте прямо сейчас!"
-   },
-   "ozet": {
-    "tr": "Çok Oyunculu erişime açıldı! Android 2.3.0 ile arkadaşınla 1v1 canlı maç yap: biriniz Misyon, diğeriniz İsyancı. Pazar 21:00'e (TSİ) kadar herkese ücretsiz ve sınırsız!",
-    "en": "Multiplayer is now open! With Android 2.3.0, play a live 1v1 match with a friend: one leads the Mission, the other the Rebels. Free and unlimited for everyone until Sunday 18:00 UTC!",
-    "es": "¡El multijugador ya está abierto! Con Android 2.3.0, juegue una partida 1v1 en vivo con un amigo: uno dirige la Misión y el otro a los Insurgentes. ¡Gratis e ilimitado para todos hasta el domingo a las 18:00 UTC!",
-    "pt_BR": "O multijogador está aberto! No Android 2.3.0, jogue uma partida 1v1 ao vivo com um amigo: um comanda a Missão e o outro os Insurgentes. Grátis e ilimitado para todos até domingo às 18:00 UTC!",
-    "de": "Mehrspieler ist jetzt offen! Mit Android 2.3.0 spielen Sie live 1v1 gegen einen Freund: einer führt die Mission, der andere die Rebellen. Bis Sonntag 18:00 UTC für alle kostenlos und unbegrenzt!",
-    "fr": "Le multijoueur est ouvert ! Avec Android 2.3.0, jouez un match 1v1 en direct avec un ami : l'un dirige la Mission, l'autre les Rebelles. Gratuit et illimité pour tous jusqu'à dimanche 18:00 UTC !",
-    "id": "Multiplayer sudah dibuka! Dengan Android 2.3.0, mainkan pertandingan 1v1 langsung bersama teman: satu memimpin Misi, yang lain Pemberontak. Gratis dan tanpa batas untuk semua hingga Minggu pukul 18:00 UTC!",
-    "ja": "マルチプレイが解禁！Android 2.3.0で友だちとリアルタイム1v1対戦：一人がミッション、もう一人が反乱軍を指揮。日曜18:00（UTC）まで全員無料・無制限！",
-    "ko": "멀티플레이가 열렸습니다! Android 2.3.0에서 친구와 실시간 1v1 대전을 즐기세요. 한 명은 미션, 다른 한 명은 반군을 지휘합니다. 일요일 18:00(UTC)까지 모두 무료, 무제한!",
-    "zh_CN": "多人模式已开放！在 Android 2.3.0 中与好友进行 1v1 实时对战：一方指挥任务部队，另一方指挥叛军。周日 18:00（UTC）前所有人免费无限畅玩！",
-    "zh_TW": "多人模式已開放！在 Android 2.3.0 與好友進行 1v1 即時對戰：一方指揮任務部隊，另一方指揮叛軍。週日 18:00（UTC）前所有人免費無限暢玩！",
-    "ru": "Мультиплеер открыт! В Android 2.3.0 сыграйте матч 1 на 1 в реальном времени с другом: один командует Миссией, другой — повстанцами. Бесплатно и без ограничений для всех до воскресенья, 21:00 по Москве!"
-   },
-   "metin": {
-    "tr": [
-     "ReBirth'e Çok Oyunculu geldi! Android 2.3.0 ile bir arkadaşınla 1v1 canlı maç yapabilirsin: biriniz Misyon'u, diğeriniz İsyancı'yı yönetir; aynı haritada, aynı anda.",
-     "• Oda kur ve oda kodunu arkadaşına ver; arkadaşın kodu girip odana katılsın.",
-     "• Çok Oyunculu açık: ana menüdeki Çok Oyunculu düğmesine dokun, hemen oda kur.",
-     "• Açılış hafta sonu herkese ücretsiz: 29 Kasım Pazar 21:00'e (TSİ) kadar.",
-     "• Sonrasında oda kurmak için Çok Oyunculu aboneliği gerekir: haftalık, aylık ya da 3 aylık; ilk 3 gün ücretsiz deneme, Google Play'den istediğin an iptal. Odaya katılmak her zaman ücretsiz; tek oyunculu oyunun tamamı aboneliksiz.",
-     "• Arkadaşını davet et: davet bağlantınla gelen yeni oyuncu 24 saat erişim kazanır.",
-     "• Oynamak için hesabının Play Games'e bağlı olması gerekir.",
-     "Çok Oyunculu şimdilik yalnız Android'de; iOS sürümü daha sonra gelecek. Aynı güncellemede Sandbox, ana menüden \"Özel oyun\"un içine taşındı. Oyununu Google Play'den 2.3.0'a güncelle, sahada görüşelim!"
-    ],
-    "en": [
-     "Multiplayer has arrived in ReBirth! With Android 2.3.0 you can play a live 1v1 match with a friend: one of you leads the Mission, the other the Rebels, on the same map at the same time.",
-     "• Create a room and give the room code to your friend; they enter the code to join you.",
-     "• Multiplayer is open: tap the Multiplayer button in the main menu and create a room right away.",
-     "• Free for everyone on opening weekend: until Sunday, 29 November at 18:00 UTC.",
-     "• After that, creating a room requires a Multiplayer subscription: weekly, monthly or 3 months, with a 3-day free trial and cancel any time on Google Play. Joining a room is always free, and the whole single-player game needs no subscription.",
-     "• Invite your friends: a new player who arrives through your invite link gets 24 hours of access.",
-     "• To play, your account must be linked to Play Games.",
-     "Multiplayer is Android-only for now; the iOS version will come later. In the same update, Sandbox moved from the main menu into \"Custom game\". Update to 2.3.0 on Google Play and see you on the battlefield!"
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    },
-    {
-     "metin": {
-      "tr": "Detaylar",
-      "en": "Details",
-      "es": "Detalles",
-      "pt_BR": "Detalhes",
-      "de": "Details",
-      "fr": "Détails",
-      "id": "Detail",
-      "ja": "詳細",
-      "ko": "자세히",
-      "zh_CN": "详情",
-      "zh_TW": "詳情",
-      "ru": "Подробнее"
-     },
-     "baglanti": "detay",
-     "stil": "ikincil"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-11-25-cok-oyunculu-geldi-c57291.jpg",
-   "eklendi": "2026-11-25T12:46:59.453836Z"
   }
  ],
  "guncellemeler": [
+  {
+   "id": "2026-12-07-guncelleme-2-3-4",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.4",
+   "baslik": {
+    "tr": "Sürüm 2.3.4: yeni seslendirmeler ve Reddit topluluğu",
+    "en": "Version 2.3.4: new voice-overs and the Reddit community",
+    "es": "Versión 2.3.4: nuevas voces y la comunidad de Reddit",
+    "pt_BR": "Versão 2.3.4: novas vozes e a comunidade no Reddit",
+    "de": "Version 2.3.4: neue Sprachausgabe und die Reddit-Community",
+    "fr": "Version 2.3.4 : nouvelles voix et la communauté Reddit",
+    "id": "Versi 2.3.4: pengisi suara baru dan komunitas Reddit",
+    "ja": "バージョン2.3.4：新しいボイスとRedditコミュニティ",
+    "ko": "버전 2.3.4: 새 음성과 Reddit 커뮤니티",
+    "zh_CN": "版本 2.3.4：新增配音与 Reddit 社区",
+    "zh_TW": "版本 2.3.4：新增配音與 Reddit 社群",
+    "ru": "Версия 2.3.4: новая озвучка и сообщество Reddit"
+   },
+   "ozet": {
+    "tr": "Eğitimden harekât açılışlarına, Haftalık görevden çevrimiçi maçlara yeni Türkçe ve İngilizce seslendirmeler; ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
+    "en": "New Turkish and English voice-overs, from the tutorial and campaign intros to the Weekly mission and online matches; plus a Reddit community button on the main menu (r/ReBirthSocial).",
+    "es": "Nuevas voces en turco e inglés, del tutorial y los inicios de campaña a la misión semanal y las partidas en línea; y un botón de la comunidad de Reddit en el menú principal (r/ReBirthSocial).",
+    "pt_BR": "Novas vozes em turco e inglês, do tutorial e das aberturas de campanha à missão semanal e às partidas online; e um botão da comunidade no Reddit no menu principal (r/ReBirthSocial).",
+    "de": "Neue Sprachausgabe auf Türkisch und Englisch, vom Tutorial und den Kampagnenauftakten bis zur Wochenmission und zu Online-Matches; dazu eine Reddit-Community-Taste im Hauptmenü (r/ReBirthSocial).",
+    "fr": "Nouvelles voix en turc et en anglais, du tutoriel et des ouvertures de campagne à la mission hebdo et aux parties en ligne ; et un bouton communauté Reddit au menu principal (r/ReBirthSocial).",
+    "id": "Pengisi suara baru dalam bahasa Turki dan Inggris, dari tutorial dan pembuka kampanye hingga misi Mingguan dan pertandingan online; serta tombol komunitas Reddit di menu utama (r/ReBirthSocial).",
+    "ja": "チュートリアルやキャンペーン導入からウィークリーミッション、オンライン対戦まで、トルコ語・英語の新しいボイスを追加。メインメニューにRedditコミュニティボタン（r/ReBirthSocial）も登場！",
+    "ko": "튜토리얼과 캠페인 도입부터 주간 임무, 온라인 대전까지 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴에 Reddit 커뮤니티 버튼(r/ReBirthSocial)도 생겼습니다!",
+    "zh_CN": "从教程、战役开场到每周任务和在线对战，新增土耳其语和英语配音；主菜单还新增了 Reddit 社区按钮（r/ReBirthSocial）！",
+    "zh_TW": "從教學、戰役開場到每週任務和線上對戰，新增土耳其語和英語配音；主選單也新增了 Reddit 社群按鈕（r/ReBirthSocial）！",
+    "ru": "Новая озвучка на турецком и английском — от обучения и вступлений кампаний до еженедельной миссии и онлайн-матчей; а в главном меню появилась кнопка сообщества Reddit (r/ReBirthSocial)."
+   },
+   "metin": {
+    "tr": [
+     "2.3.4 yayında! Bu sürüm oyuna yeni sesler ve Reddit topluluğumuza giden bir kapı getiriyor.",
+     "• Yeni Türkçe ve İngilizce seslendirmeler: rehberli eğitim adımları, ilk harekât anları, açılış hikâyesi, Kesra, Varzan, Halvarya ve Saranis harekât açılışları, Haftalık görev başı ve sonu, çevrimiçi maç anları (rakip koptu, döndü, duraklatma), dönem baskısı ve siyasi sermaye danışman uyarıları, birliklere yeni cevaplar.",
+     "• Ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
+     "• Çevrimiçi maç sonu sesi düzeltildi; küçük iyileştirmeler."
+    ],
+    "en": [
+     "2.3.4 is out now! This update brings new voices to the game and a door to our Reddit community.",
+     "• New Turkish and English voice-overs: tutorial steps, first campaign moments, the opening prologue, Kesra, Varzan, Halvarya and Saranis campaign intros, Weekly mission start and end, online match moments (opponent left, returned, pause), advisor warnings on era pressure and political capital, and new unit replies.",
+     "• New Reddit community button on the main menu (r/ReBirthSocial).",
+     "• Fixed the online match end sound; minor improvements."
+    ]
+   },
+   "platform": [
+    "android>=2.3.4"
+   ],
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-07-guncelleme-2-3-4-b72e55.jpg",
+   "eklendi": "2026-12-06T20:34:08.877722Z"
+  },
   {
    "id": "2026-12-04-guncelleme-2-3-3",
    "tarih": "2026-12-04",
@@ -851,79 +888,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-11-surum-2-2-6-7f0809.jpg",
    "eklendi": "2026-11-11T05:24:56.672560Z"
-  },
-  {
-   "id": "2026-11-09-surum-2-2-5",
-   "tarih": "2026-11-09",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新"
-   },
-   "surum": "2.2.5",
-   "baslik": {
-    "tr": "Sürüm 2.2.5: Sefer'de devlet, ticaret ve savunma",
-    "en": "Version 2.2.5: Government, trade and defense",
-    "es": "Versión 2.2.5: gobierno, comercio y defensa en Estadista",
-    "pt_BR": "Versão 2.2.5: governo, comércio e defesa em Estadista",
-    "de": "Version 2.2.5: Staat, Handel und Verteidigung",
-    "fr": "Version 2.2.5 : régime, commerce et défense",
-    "id": "Versi 2.2.5: pemerintahan, perdagangan, pertahanan",
-    "ja": "バージョン2.2.5：国家経営に政体・貿易・防衛",
-    "ko": "버전 2.2.5: 정치 체제, 무역, 국방",
-    "zh_CN": "版本 2.2.5：治国新增政体、贸易与国防",
-    "zh_TW": "版本 2.2.5：治國新增政體、貿易與國防"
-   },
-   "ozet": {
-    "tr": "Sefer'e devlet düzeni ve anayasa, gelenekler, dış ticaret ve yaptırımlar, savunma sanayii geldi; savaş odası takılması ve bir çökme giderildi.",
-    "en": "Statecraft adds forms of government and constitutional change, traditions, foreign trade and sanctions, and a defense industry; plus fixes.",
-    "es": "Estadista suma forma de gobierno y Constitución, tradiciones, comercio exterior, sanciones e industria de defensa, y correcciones.",
-    "pt_BR": "Estadista ganha forma de governo e Constituição, tradições, comércio exterior, sanções e indústria de defesa, além de correções.",
-    "de": "Staatskunst bringt Staatsform und Verfassung, Traditionen, Außenhandel, Sanktionen und Rüstungsindustrie, dazu Korrekturen.",
-    "fr": "Gouverner ajoute régime et Constitution, traditions, commerce extérieur, sanctions et industrie de défense, plus des correctifs.",
-    "id": "Negarawan kini punya bentuk pemerintahan dan konstitusi, tradisi, perdagangan, sanksi, dan industri pertahanan; plus perbaikan.",
-    "ja": "国家経営に政体と憲法改正、伝統、対外貿易と制裁、防衛産業が登場。作戦室のフリーズとクラッシュも修正。",
-    "ko": "국가 경영에 정치 체제와 개헌, 전통, 대외 무역과 제재, 방위 산업 추가. 전쟁 상황실 멈춤과 충돌도 수정.",
-    "zh_CN": "治国新增政体与修宪、传统、对外贸易与制裁、国防工业，并修复作战室卡住与崩溃问题。",
-    "zh_TW": "治國新增政體與修憲、傳統、對外貿易與制裁、國防工業，並修正作戰室卡住與當機問題。"
-   },
-   "metin": {
-    "tr": [
-     "2.2.5 Google Play'de yayında! Bu sürüm Sefer'e (Beta) devlet düzeni, dış ticaret ve savunma sanayii getiriyor.",
-     "• Sefer (Beta), devlet düzeni: her ülkenin kendi yönetim biçimi var. Anayasayı değiştirmek için komisyon kurar, Meclis'ten geçirir ya da halkoylamasına gidersin. Halvarya'da tacın siyasi rolü ve veraset kararlarını etkiliyor; ülkelerin gelenekleri reformla değişebilir ya da kaldırılabilir.",
-     "• Sefer, koalisyon: hükümet ortağınla yollarını ayırabilirsin; bedelini ve ortağın küskünlüğünü önceden görürsün. Siyasi sermaye dengesi de yenilendi.",
-     "• Sefer, dış ticaret: her mal için yerli üretimi, kimden alıp kime satacağını sen seçersin. Ortaklarla ticareti kısıtlayabilir ya da askıya alabilirsin; Konsey yaptırımları ambargoya dönüşür. Uzak güçler ucuz mal sunar ama teslimat riski taşır. Uzman heyeti, yurt dışı yatırım ve yabancı yatırım teşviki de eklendi.",
-     "• Sefer, savunma: güvenlik bütçesi silahlı kuvvetler, jandarma ve istihbarat arasında paylaşılıyor. Savunma sanayii yatırımla büyüyor, silah ihracatına açılıyor; tedarik politikasını sen belirliyorsun.",
-     "• Sefer, ordu: Birlik kur paneli, her an açabileceğin askerî kılavuz ve üst üste binen ordular için \"Hangi ordu?\" seçimi. Savaş odasındaki takılma giderildi, 4. Ordu'nun kurulup dağılması artık bildiriliyor.",
-     "• Gölge Cephesi: hücre emirleri artık hücrenin çevresindeki emir çarkında.",
-     "• Yeni metinlerin hepsi 11 dilde; Sefer'de kıta krizlerinin sıklığı daha dengeli. Ülke görünümündeyken biten seferden yeni sefere geçince oluşan çökme giderildi.",
-     "Teşekkürler Prempiti! Bu sürümdeki yeniliklerin ve düzeltmelerin büyük bölümü oyuncumuz Prempiti'nin ayrıntılı önerilerinden geldi. Zaman ayırıp yazdığın için çok teşekkür ederiz."
-    ],
-    "en": [
-     "2.2.5 is out now on Google Play! This update brings forms of government, foreign trade and a defense industry to Statecraft (Beta).",
-     "• Statecraft (Beta), form of government: every country has its own system. To change the constitution you set up a commission, pass it through Parliament or call a referendum. In Halvarya the Crown's political role and the line of succession shape your decisions, and each country's traditions can be reformed or abolished.",
-     "• Statecraft, coalition: you can part ways with a coalition partner and see the cost and the partner's resentment in advance. Political capital has been rebalanced too.",
-     "• Statecraft, foreign trade: for every commodity you choose how much to produce at home, who to buy from and who to sell to. You can restrict or suspend trade with partners, and Council sanctions turn into embargoes. Distant powers offer cheap goods at the risk of delivery disruptions. Expert delegations, investment abroad and a foreign investment program are also in.",
-     "• Statecraft, defense: the security budget is split between the armed forces, the gendarmerie and intelligence. The defense industry grows with investment and opens up arms exports, and you set the procurement policy.",
-     "• Statecraft, army: a Raise unit panel, a military handbook you can open any time and a \"Which army?\" picker for overlapping armies. The war room freeze is fixed, and you are now told when the 4th Army forms or disbands.",
-     "• Shadow Front: cell orders now sit on the order wheel around the cell.",
-     "• All new texts in 11 languages, and continental crises in Statecraft come at a steadier pace. Fixed a crash when starting a new campaign after one ended in the country view.",
-     "Thank you, Prempiti! Most of the new features and fixes in this update came from the detailed suggestions of our player Prempiti. Thank you for taking the time to write to us."
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "gorsel": "assets/img/haber/2026-11-09-surum-2-2-5-5b9321.jpg",
-   "eklendi": "2026-11-09T08:34:12.162003Z"
   }
  ]
 }

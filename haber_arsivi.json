@@ -1,6 +1,158 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-07-yeni-seslendirmeler": {
+   "id": "2026-12-07-yeni-seslendirmeler",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Yeni",
+    "en": "New",
+    "es": "Nuevo",
+    "pt_BR": "Novo",
+    "de": "Neu",
+    "fr": "Nouveau",
+    "id": "Baru",
+    "ja": "新着",
+    "ko": "신규",
+    "zh_CN": "新",
+    "zh_TW": "新",
+    "ru": "Новое"
+   },
+   "surum": "2.3.4",
+   "baslik": {
+    "tr": "ReBirth artık daha çok konuşuyor!",
+    "en": "ReBirth has more to say!",
+    "es": "¡ReBirth tiene más que decir!",
+    "pt_BR": "ReBirth tem mais a dizer!",
+    "de": "ReBirth hat jetzt mehr zu sagen!",
+    "fr": "ReBirth a plus de choses à dire !",
+    "id": "ReBirth kini lebih banyak bicara!",
+    "ja": "ReBirthがもっとしゃべる！",
+    "ko": "ReBirth가 더 많이 말합니다!",
+    "zh_CN": "ReBirth 有更多话要说！",
+    "zh_TW": "ReBirth 有更多話要說！",
+    "ru": "ReBirth теперь говорит больше!"
+   },
+   "ozet": {
+    "tr": "Danışmanların, birliklerin ve rakibin artık daha çok sesi var: 2.3.4 ile yeni Türkçe ve İngilizce seslendirmeler geldi. Ana menüdeki yeni düğmeyle r/ReBirthSocial'a katıl!",
+    "en": "Your advisors, units and opponents now have a lot more to say: 2.3.4 brings new Turkish and English voice-overs. Join r/ReBirthSocial with the new main menu button!",
+    "es": "Tus asesores, tus unidades y tus rivales tienen mucho más que decir: la 2.3.4 trae nuevas voces en turco e inglés. ¡Únete a r/ReBirthSocial con el nuevo botón del menú principal!",
+    "pt_BR": "Seus conselheiros, unidades e rivais agora têm muito mais a dizer: a 2.3.4 traz novas vozes em turco e inglês. Entre no r/ReBirthSocial pelo novo botão do menu principal!",
+    "de": "Deine Berater, Einheiten und Gegner haben jetzt viel mehr zu sagen: 2.3.4 bringt neue Sprachausgabe auf Türkisch und Englisch. Tritt r/ReBirthSocial über die neue Taste im Hauptmenü bei!",
+    "fr": "Vos conseillers, vos unités et vos adversaires ont bien plus à dire : la 2.3.4 apporte de nouvelles voix en turc et en anglais. Rejoignez r/ReBirthSocial avec le nouveau bouton du menu principal !",
+    "id": "Penasihat, unit, dan lawanmu kini punya lebih banyak hal untuk dikatakan: 2.3.4 menghadirkan pengisi suara baru dalam bahasa Turki dan Inggris. Gabung ke r/ReBirthSocial lewat tombol baru di menu utama!",
+    "ja": "顧問も部隊も対戦相手も、もっとしゃべるように！2.3.4でトルコ語と英語の新しいボイスが登場。メインメニューの新しいボタンからr/ReBirthSocialに参加しよう！",
+    "ko": "고문, 부대, 상대가 이제 훨씬 더 많이 말합니다. 2.3.4에서 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴의 새 버튼으로 r/ReBirthSocial에 참여하세요!",
+    "zh_CN": "你的顾问、部队和对手现在有更多话要说：2.3.4 带来全新的土耳其语和英语配音。通过主菜单的新按钮加入 r/ReBirthSocial！",
+    "zh_TW": "你的顧問、部隊和對手現在有更多話要說：2.3.4 帶來全新的土耳其語和英語配音。透過主選單的新按鈕加入 r/ReBirthSocial！",
+    "ru": "Советникам, отрядам и соперникам теперь есть что сказать: в 2.3.4 появилась новая озвучка на турецком и английском. Присоединяйтесь к r/ReBirthSocial через новую кнопку в главном меню!"
+   },
+   "metin": {
+    "tr": [
+     "Rehberli eğitimden ilk harekât anlarına, Kesra, Varzan, Halvarya ve Saranis açılışlarından Haftalık görevlere ve çevrimiçi maçlara kadar oyunun her köşesinde yeni Türkçe ve İngilizce sesler var; danışmanlar dönem baskısı ve siyasi sermaye için uyarıyor, birlikler emirlere yeni cevaplar veriyor.",
+     "Ana menüdeki yeni Reddit düğmesiyle r/ReBirthSocial topluluğuna katıl: stratejilerini paylaş, sorularını sor, fikirlerini anlat. Sahada görüşmek üzere!"
+    ],
+    "en": [
+     "From the tutorial and first campaign moments to the Kesra, Varzan, Halvarya and Saranis intros, the Weekly mission and online matches, there are new Turkish and English voices all over the game; advisors warn you about era pressure and political capital, and units answer your orders with new replies.",
+     "Join the r/ReBirthSocial community with the new Reddit button on the main menu: share your strategies, ask questions and tell us your ideas. See you on the battlefield!"
+    ]
+   },
+   "platform": [
+    "android>=2.3.4"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-07-yeni-seslendirmeler-709094.jpg",
+   "eklendi": "2026-12-06T20:34:03.552670Z",
+   "tur": "haberler"
+  },
+  "2026-12-07-guncelleme-2-3-4": {
+   "id": "2026-12-07-guncelleme-2-3-4",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.4",
+   "baslik": {
+    "tr": "Sürüm 2.3.4: yeni seslendirmeler ve Reddit topluluğu",
+    "en": "Version 2.3.4: new voice-overs and the Reddit community",
+    "es": "Versión 2.3.4: nuevas voces y la comunidad de Reddit",
+    "pt_BR": "Versão 2.3.4: novas vozes e a comunidade no Reddit",
+    "de": "Version 2.3.4: neue Sprachausgabe und die Reddit-Community",
+    "fr": "Version 2.3.4 : nouvelles voix et la communauté Reddit",
+    "id": "Versi 2.3.4: pengisi suara baru dan komunitas Reddit",
+    "ja": "バージョン2.3.4：新しいボイスとRedditコミュニティ",
+    "ko": "버전 2.3.4: 새 음성과 Reddit 커뮤니티",
+    "zh_CN": "版本 2.3.4：新增配音与 Reddit 社区",
+    "zh_TW": "版本 2.3.4：新增配音與 Reddit 社群",
+    "ru": "Версия 2.3.4: новая озвучка и сообщество Reddit"
+   },
+   "ozet": {
+    "tr": "Eğitimden harekât açılışlarına, Haftalık görevden çevrimiçi maçlara yeni Türkçe ve İngilizce seslendirmeler; ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
+    "en": "New Turkish and English voice-overs, from the tutorial and campaign intros to the Weekly mission and online matches; plus a Reddit community button on the main menu (r/ReBirthSocial).",
+    "es": "Nuevas voces en turco e inglés, del tutorial y los inicios de campaña a la misión semanal y las partidas en línea; y un botón de la comunidad de Reddit en el menú principal (r/ReBirthSocial).",
+    "pt_BR": "Novas vozes em turco e inglês, do tutorial e das aberturas de campanha à missão semanal e às partidas online; e um botão da comunidade no Reddit no menu principal (r/ReBirthSocial).",
+    "de": "Neue Sprachausgabe auf Türkisch und Englisch, vom Tutorial und den Kampagnenauftakten bis zur Wochenmission und zu Online-Matches; dazu eine Reddit-Community-Taste im Hauptmenü (r/ReBirthSocial).",
+    "fr": "Nouvelles voix en turc et en anglais, du tutoriel et des ouvertures de campagne à la mission hebdo et aux parties en ligne ; et un bouton communauté Reddit au menu principal (r/ReBirthSocial).",
+    "id": "Pengisi suara baru dalam bahasa Turki dan Inggris, dari tutorial dan pembuka kampanye hingga misi Mingguan dan pertandingan online; serta tombol komunitas Reddit di menu utama (r/ReBirthSocial).",
+    "ja": "チュートリアルやキャンペーン導入からウィークリーミッション、オンライン対戦まで、トルコ語・英語の新しいボイスを追加。メインメニューにRedditコミュニティボタン（r/ReBirthSocial）も登場！",
+    "ko": "튜토리얼과 캠페인 도입부터 주간 임무, 온라인 대전까지 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴에 Reddit 커뮤니티 버튼(r/ReBirthSocial)도 생겼습니다!",
+    "zh_CN": "从教程、战役开场到每周任务和在线对战，新增土耳其语和英语配音；主菜单还新增了 Reddit 社区按钮（r/ReBirthSocial）！",
+    "zh_TW": "從教學、戰役開場到每週任務和線上對戰，新增土耳其語和英語配音；主選單也新增了 Reddit 社群按鈕（r/ReBirthSocial）！",
+    "ru": "Новая озвучка на турецком и английском — от обучения и вступлений кампаний до еженедельной миссии и онлайн-матчей; а в главном меню появилась кнопка сообщества Reddit (r/ReBirthSocial)."
+   },
+   "metin": {
+    "tr": [
+     "2.3.4 yayında! Bu sürüm oyuna yeni sesler ve Reddit topluluğumuza giden bir kapı getiriyor.",
+     "• Yeni Türkçe ve İngilizce seslendirmeler: rehberli eğitim adımları, ilk harekât anları, açılış hikâyesi, Kesra, Varzan, Halvarya ve Saranis harekât açılışları, Haftalık görev başı ve sonu, çevrimiçi maç anları (rakip koptu, döndü, duraklatma), dönem baskısı ve siyasi sermaye danışman uyarıları, birliklere yeni cevaplar.",
+     "• Ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
+     "• Çevrimiçi maç sonu sesi düzeltildi; küçük iyileştirmeler."
+    ],
+    "en": [
+     "2.3.4 is out now! This update brings new voices to the game and a door to our Reddit community.",
+     "• New Turkish and English voice-overs: tutorial steps, first campaign moments, the opening prologue, Kesra, Varzan, Halvarya and Saranis campaign intros, Weekly mission start and end, online match moments (opponent left, returned, pause), advisor warnings on era pressure and political capital, and new unit replies.",
+     "• New Reddit community button on the main menu (r/ReBirthSocial).",
+     "• Fixed the online match end sound; minor improvements."
+    ]
+   },
+   "platform": [
+    "android>=2.3.4"
+   ],
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-07-guncelleme-2-3-4-b72e55.jpg",
+   "eklendi": "2026-12-06T20:34:08.877722Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-04-guncelleme-2-3-3": {
    "id": "2026-12-04-guncelleme-2-3-3",
    "tarih": "2026-12-04",
