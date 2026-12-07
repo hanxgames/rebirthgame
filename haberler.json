@@ -1,8 +1,102 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-07T15:35:04Z",
+ "guncelleme": "2026-12-07T15:58:52Z",
  "haberler": [
+  {
+   "id": "2026-12-07-kara-kolera-sezon-2",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Yakında",
+    "en": "Coming soon",
+    "es": "Próximamente",
+    "pt_BR": "Em breve",
+    "de": "Demnächst",
+    "fr": "Bientôt",
+    "id": "Segera",
+    "ja": "近日登場",
+    "ko": "곧 공개",
+    "zh_CN": "即将推出",
+    "zh_TW": "即將推出",
+    "ru": "Скоро"
+   },
+   "baslik": {
+    "tr": "Kara Kolera geri dönüyor: Sezon 2 – İkinci Dalga",
+    "en": "Black Cholera returns: Season 2 – The Second Wave",
+    "es": "Vuelve el Cólera Negro: Temporada 2 – La Segunda Ola",
+    "pt_BR": "A Cólera Negra está de volta: Temporada 2 – A Segunda Onda",
+    "de": "Die Schwarze Cholera kehrt zurück: Saison 2 – Die zweite Welle",
+    "fr": "Le Choléra noir revient : Saison 2 – La Deuxième Vague",
+    "id": "Kolera Hitam kembali: Musim 2 – Gelombang Kedua",
+    "ja": "黒コレラ再来：シーズン2「第二波」",
+    "ko": "흑콜레라가 돌아온다: 제2편, 두 번째 물결",
+    "zh_CN": "黑霍乱回归：第二季《第二波》",
+    "zh_TW": "黑霍亂回歸：第二季《第二波》",
+    "ru": "Чёрная холера возвращается: Сезон 2 — Вторая волна"
+   },
+   "ozet": {
+    "tr": "Kış geldi. Salgın bitmedi, değişti. Karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Çok yakında, herkese açık. Kampını hazırla!",
+    "en": "Winter has come. The outbreak isn't over — it has changed. This time you decide where to build the quarantine camp; every other city is infected. Coming soon, open to everyone. Get your camp ready!",
+    "es": "Llegó el invierno. La epidemia no terminó: cambió. Esta vez tú decides dónde levantar el campo de cuarentena; todas las demás ciudades están infectadas. Muy pronto, abierto a todos. ¡Prepara tu campamento!",
+    "pt_BR": "O inverno chegou. A epidemia não acabou: mudou. Desta vez você decide onde montar o campo de quarentena; todas as outras cidades estão infectadas. Em breve, aberto a todos. Prepare seu acampamento!",
+    "de": "Der Winter ist da. Die Seuche ist nicht vorbei, sie hat sich verändert. Diesmal entscheidest du, wo das Quarantänelager steht; jede andere Stadt ist infiziert. Bald, für alle offen. Mach dein Lager bereit!",
+    "fr": "L'hiver est là. L'épidémie n'est pas finie : elle a changé. Cette fois, c'est vous qui choisissez où bâtir le camp de quarantaine ; toutes les autres villes sont infectées. Bientôt, ouvert à tous. Préparez votre camp !",
+    "id": "Musim dingin tiba. Wabah belum berakhir, ia berubah. Kali ini kamu yang menentukan di mana kamp karantina dibangun; semua kota lain terinfeksi. Segera hadir, terbuka untuk semua. Siapkan kampmu!",
+    "ja": "冬が来た。感染は終わっていない、姿を変えただけだ。今回は隔離キャンプの場所を君が決める。ほかの都市はすべて感染している。近日登場、誰でもプレイ可能。キャンプの準備を！",
+    "ko": "겨울이 왔다. 전염병은 끝나지 않았다, 변했을 뿐. 이번에는 격리 캠프를 어디에 세울지 당신이 정한다. 나머지 모든 도시는 감염되었다. 곧 공개, 모두에게 열린다. 캠프를 준비하라!",
+    "zh_CN": "冬天来了。疫情没有结束，而是变了。这一次由你决定隔离营建在哪里；其余每座城市都已感染。即将推出，向所有人开放。准备好你的营地！",
+    "zh_TW": "冬天來了。疫情沒有結束，而是變了。這一次由你決定隔離營建在哪裡；其餘每座城市都已感染。即將推出，向所有人開放。準備好你的營地！",
+    "ru": "Пришла зима. Эпидемия не закончилась — она изменилась. На этот раз вы решаете, где разбить карантинный лагерь; все остальные города заражены. Скоро, для всех. Готовьте лагерь!"
+   },
+   "metin": {
+    "tr": [
+     "Kış geldi. Salgın bitmedi, değişti.",
+     "Kara Kolera, Sezon 2 – İkinci Dalga ile geri dönüyor.",
+     "• Bu kez karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Tedaviyi onlara ulaştırmak sana kalıyor.",
+     "• Verdiğin her karar bir gün kapına geri dönecek.",
+     "• Yeni düşmanlar, zorluk seviyeleri ve baştan elden geçen savaş görüntüsü.",
+     "• Bu kez herkese açık.",
+     "Çok yakında. Kampını hazırla."
+    ],
+    "en": [
+     "Winter has come. The outbreak isn't over — it has changed.",
+     "Black Cholera returns with Season 2 – The Second Wave.",
+     "• This time you decide where to build the quarantine camp; every other city is infected. Getting the cure to them is up to you.",
+     "• Every decision you make will come back to your door one day.",
+     "• New enemies, difficulty levels and completely reworked battle visuals.",
+     "• This time it's open to everyone.",
+     "Coming soon. Get your camp ready."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios",
+    "pc"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-07-kara-kolera-sezon-2-8d1deb.jpg",
+   "eklendi": "2026-12-07T15:58:52.911730Z"
+  },
   {
    "id": "2026-12-07-yeni-seslendirmeler",
    "tarih": "2026-12-07",
@@ -435,69 +529,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-29-rehberler-yayinda-a112ed.jpg",
    "eklendi": "2026-11-29T18:52:30.990436Z"
-  },
-  {
-   "id": "2026-11-28-rekor-12483",
-   "tarih": "2026-11-28",
-   "etiket": {
-    "tr": "Rekor",
-    "en": "Record",
-    "es": "Récord",
-    "pt_BR": "Recorde",
-    "de": "Rekord",
-    "fr": "Record",
-    "id": "Rekor",
-    "ja": "記録更新",
-    "ko": "신기록",
-    "zh_CN": "新纪录",
-    "zh_TW": "新紀錄",
-    "ru": "Рекорд"
-   },
-   "baslik": {
-    "tr": "Rekor kırdık: 24 saatte 12.483 oyuncu!",
-    "en": "New record: 12,483 players in 24 hours!",
-    "es": "¡Nuevo récord: 12.483 jugadores en 24 horas!",
-    "pt_BR": "Novo recorde: 12.483 jogadores em 24 horas!",
-    "de": "Neuer Rekord: 12.483 Spieler in 24 Stunden!",
-    "fr": "Nouveau record : 12 483 joueurs en 24 heures !",
-    "id": "Rekor baru: 12.483 pemain dalam 24 jam!",
-    "ja": "記録更新：24時間で12,483人がプレイ！",
-    "ko": "신기록: 24시간 만에 12,483명!",
-    "zh_CN": "新纪录：24小时内12,483名玩家！",
-    "zh_TW": "新紀錄：24小時內12,483名玩家！",
-    "ru": "Новый рекорд: 12 483 игрока за 24 часа!"
-   },
-   "ozet": {
-    "tr": "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı. Teşekkürler komutanlar!",
-    "en": "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms. Thank you, commanders!",
-    "es": "Con el lanzamiento del multijugador, ReBirth batió un récord con 12.483 jugadores en 24 horas y ya superamos los 20.000 jugadores en todas las plataformas. ¡Gracias, comandantes!",
-    "pt_BR": "Com o lançamento do multijogador, ReBirth bateu recorde com 12.483 jogadores em 24 horas, e passamos de 20.000 jogadores em todas as plataformas. Obrigado, comandantes!",
-    "de": "Mit dem Start des Mehrspielermodus hat ReBirth mit 12.483 Spielern in 24 Stunden einen Rekord aufgestellt, und auf allen Plattformen haben wir die Marke von 20.000 Spielern überschritten. Danke, Kommandanten!",
-    "fr": "Avec le lancement du multijoueur, ReBirth a battu un record avec 12 483 joueurs en 24 heures, et nous avons dépassé les 20 000 joueurs sur toutes les plateformes. Merci, commandants !",
-    "id": "Dengan peluncuran Multiplayer, ReBirth mencetak rekor 12.483 pemain dalam 24 jam, dan jumlah pemain kami melewati 20.000 di semua platform. Terima kasih, para komandan!",
-    "ja": "マルチプレイの開始とともに、ReBirthは24時間で12,483人のプレイヤーという記録を達成し、全プラットフォームのプレイヤー数は20,000人を突破しました。司令官のみなさん、ありがとう！",
-    "ko": "멀티플레이 오픈과 함께 ReBirth가 24시간 만에 12,483명의 플레이어로 신기록을 세웠고, 전체 플랫폼 플레이어 수가 20,000명을 넘었습니다. 감사합니다, 지휘관 여러분!",
-    "zh_CN": "随着多人模式上线，ReBirth 在24小时内迎来12,483名玩家，创下新纪录，全平台玩家数已突破20,000。感谢各位指挥官！",
-    "zh_TW": "隨著多人模式上線，ReBirth 在24小時內迎來12,483名玩家，創下新紀錄，全平台玩家數已突破20,000。感謝各位指揮官！",
-    "ru": "С запуском мультиплеера ReBirth установила рекорд: 12 483 игрока за 24 часа, а число игроков на всех платформах превысило 20 000. Спасибо, командиры!"
-   },
-   "metin": {
-    "tr": [
-     "Çok Oyunculu'nun açılışıyla ReBirth 24 saatte 12.483 oyuncuyla rekor kırdı ve bütün platformlarda oyuncu sayımız 20.000'i aştı!",
-     "Bu ilgi için hepinize çok teşekkür ederiz. Daha iyi bir oyun deneyimi için tüm gücümüzle çalışmaya devam ediyoruz.",
-     "• Çok Oyunculu Pazar 21:00'e (TSİ) kadar herkese ücretsiz ve sınırsız.",
-     "• Arkadaşını davet et, 1v1 maçta kim kazanacak görün!"
-    ],
-    "en": [
-     "With the launch of Multiplayer, ReBirth set a record with 12,483 players in 24 hours, and our player count passed 20,000 across all platforms!",
-     "Thank you all so much for your support. We keep working with everything we've got to give you an even better game.",
-     "• Multiplayer is free and unlimited for everyone until Sunday at 18:00 UTC.",
-     "• Invite a friend and find out who wins the 1v1!"
-    ]
-   },
-   "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-11-28-rekor-12483-3f67ef.jpg",
-   "eklendi": "2026-11-28T19:27:14.307277Z"
   }
  ],
  "guncellemeler": [

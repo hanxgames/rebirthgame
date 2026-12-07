@@ -104,6 +104,101 @@
    "eklendi": "2026-12-06T20:34:03.552670Z",
    "tur": "haberler"
   },
+  "2026-12-07-kara-kolera-sezon-2": {
+   "id": "2026-12-07-kara-kolera-sezon-2",
+   "tarih": "2026-12-07",
+   "etiket": {
+    "tr": "Yakında",
+    "en": "Coming soon",
+    "es": "Próximamente",
+    "pt_BR": "Em breve",
+    "de": "Demnächst",
+    "fr": "Bientôt",
+    "id": "Segera",
+    "ja": "近日登場",
+    "ko": "곧 공개",
+    "zh_CN": "即将推出",
+    "zh_TW": "即將推出",
+    "ru": "Скоро"
+   },
+   "baslik": {
+    "tr": "Kara Kolera geri dönüyor: Sezon 2 – İkinci Dalga",
+    "en": "Black Cholera returns: Season 2 – The Second Wave",
+    "es": "Vuelve el Cólera Negro: Temporada 2 – La Segunda Ola",
+    "pt_BR": "A Cólera Negra está de volta: Temporada 2 – A Segunda Onda",
+    "de": "Die Schwarze Cholera kehrt zurück: Saison 2 – Die zweite Welle",
+    "fr": "Le Choléra noir revient : Saison 2 – La Deuxième Vague",
+    "id": "Kolera Hitam kembali: Musim 2 – Gelombang Kedua",
+    "ja": "黒コレラ再来：シーズン2「第二波」",
+    "ko": "흑콜레라가 돌아온다: 제2편, 두 번째 물결",
+    "zh_CN": "黑霍乱回归：第二季《第二波》",
+    "zh_TW": "黑霍亂回歸：第二季《第二波》",
+    "ru": "Чёрная холера возвращается: Сезон 2 — Вторая волна"
+   },
+   "ozet": {
+    "tr": "Kış geldi. Salgın bitmedi, değişti. Karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Çok yakında, herkese açık. Kampını hazırla!",
+    "en": "Winter has come. The outbreak isn't over — it has changed. This time you decide where to build the quarantine camp; every other city is infected. Coming soon, open to everyone. Get your camp ready!",
+    "es": "Llegó el invierno. La epidemia no terminó: cambió. Esta vez tú decides dónde levantar el campo de cuarentena; todas las demás ciudades están infectadas. Muy pronto, abierto a todos. ¡Prepara tu campamento!",
+    "pt_BR": "O inverno chegou. A epidemia não acabou: mudou. Desta vez você decide onde montar o campo de quarentena; todas as outras cidades estão infectadas. Em breve, aberto a todos. Prepare seu acampamento!",
+    "de": "Der Winter ist da. Die Seuche ist nicht vorbei, sie hat sich verändert. Diesmal entscheidest du, wo das Quarantänelager steht; jede andere Stadt ist infiziert. Bald, für alle offen. Mach dein Lager bereit!",
+    "fr": "L'hiver est là. L'épidémie n'est pas finie : elle a changé. Cette fois, c'est vous qui choisissez où bâtir le camp de quarantaine ; toutes les autres villes sont infectées. Bientôt, ouvert à tous. Préparez votre camp !",
+    "id": "Musim dingin tiba. Wabah belum berakhir, ia berubah. Kali ini kamu yang menentukan di mana kamp karantina dibangun; semua kota lain terinfeksi. Segera hadir, terbuka untuk semua. Siapkan kampmu!",
+    "ja": "冬が来た。感染は終わっていない、姿を変えただけだ。今回は隔離キャンプの場所を君が決める。ほかの都市はすべて感染している。近日登場、誰でもプレイ可能。キャンプの準備を！",
+    "ko": "겨울이 왔다. 전염병은 끝나지 않았다, 변했을 뿐. 이번에는 격리 캠프를 어디에 세울지 당신이 정한다. 나머지 모든 도시는 감염되었다. 곧 공개, 모두에게 열린다. 캠프를 준비하라!",
+    "zh_CN": "冬天来了。疫情没有结束，而是变了。这一次由你决定隔离营建在哪里；其余每座城市都已感染。即将推出，向所有人开放。准备好你的营地！",
+    "zh_TW": "冬天來了。疫情沒有結束，而是變了。這一次由你決定隔離營建在哪裡；其餘每座城市都已感染。即將推出，向所有人開放。準備好你的營地！",
+    "ru": "Пришла зима. Эпидемия не закончилась — она изменилась. На этот раз вы решаете, где разбить карантинный лагерь; все остальные города заражены. Скоро, для всех. Готовьте лагерь!"
+   },
+   "metin": {
+    "tr": [
+     "Kış geldi. Salgın bitmedi, değişti.",
+     "Kara Kolera, Sezon 2 – İkinci Dalga ile geri dönüyor.",
+     "• Bu kez karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Tedaviyi onlara ulaştırmak sana kalıyor.",
+     "• Verdiğin her karar bir gün kapına geri dönecek.",
+     "• Yeni düşmanlar, zorluk seviyeleri ve baştan elden geçen savaş görüntüsü.",
+     "• Bu kez herkese açık.",
+     "Çok yakında. Kampını hazırla."
+    ],
+    "en": [
+     "Winter has come. The outbreak isn't over — it has changed.",
+     "Black Cholera returns with Season 2 – The Second Wave.",
+     "• This time you decide where to build the quarantine camp; every other city is infected. Getting the cure to them is up to you.",
+     "• Every decision you make will come back to your door one day.",
+     "• New enemies, difficulty levels and completely reworked battle visuals.",
+     "• This time it's open to everyone.",
+     "Coming soon. Get your camp ready."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios",
+    "pc"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-07-kara-kolera-sezon-2-8d1deb.jpg",
+   "eklendi": "2026-12-07T15:58:52.911730Z",
+   "tur": "haberler"
+  },
   "2026-12-07-guncelleme-2-3-4": {
    "id": "2026-12-07-guncelleme-2-3-4",
    "tarih": "2026-12-07",
