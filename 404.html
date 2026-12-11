@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReBirth: page not found</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico">
+<script>
+  // Eski paylaşım bağlantısı (/paylas/<dil>/<kimlik>.html): haber akıştan düşünce sayfası silinir → haberin kalıcı sayfasına git
+  (function () {
+    var m = location.pathname.match(/^\/paylas\/([A-Za-z_]+)\/([0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+)\.html$/);
+    if (m) location.replace(m[1] === "tr" ? "/tr/haber/" + m[2] + "/" : "/en/news/" + m[2] + "/");
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0d0f12; color: #e8e4dc;
+         font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+  a { color: #f0a030; }
+</style>
+</head>
+<body>
+<main>
+  <h1>404</h1>
+  <p>Bu sayfa bulunamadı. · This page could not be found.</p>
+  <p><a href="/">rebirthgame.tr</a> · <a href="/haberler.html">Haberler / News</a></p>
+</main>
+</body>
+</html>
