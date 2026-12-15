@@ -1,8 +1,74 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-07T16:53:22Z",
+ "guncelleme": "2026-12-15T13:13:41Z",
  "haberler": [
+  {
+   "id": "2026-12-15-yeni-dil-anketi",
+   "tarih": "2026-12-15",
+   "etiket": {
+    "tr": "Anket",
+    "en": "Poll",
+    "es": "Encuesta",
+    "pt_BR": "Enquete",
+    "de": "Umfrage",
+    "fr": "Sondage",
+    "id": "Jajak pendapat",
+    "ja": "投票",
+    "ko": "투표",
+    "zh_CN": "投票",
+    "zh_TW": "投票",
+    "ru": "Опрос"
+   },
+   "baslik": {
+    "tr": "Sıradaki dili sen seç!",
+    "en": "You choose the next language!",
+    "es": "¡Elige el próximo idioma!",
+    "pt_BR": "Escolha o próximo idioma!",
+    "de": "Wählen Sie die nächste Sprache!",
+    "fr": "Choisissez la prochaine langue !",
+    "id": "Pilih bahasa berikutnya!",
+    "ja": "次の言語はあなたが選ぶ！",
+    "ko": "다음 언어는 여러분이 정합니다!",
+    "zh_CN": "下一种语言由你决定！",
+    "zh_TW": "下一種語言由你決定！",
+    "ru": "Выберите следующий язык!"
+   },
+   "ozet": {
+    "tr": "ReBirth'e yeni dil geliyor ve hangisi olacağına siz karar vereceksiniz! Reddit topluluğumuzdaki ankete katıl, oyunu kendi dilinde oynamak için oyunu ver.",
+    "en": "A new language is coming to ReBirth and you decide which one! Join the poll in our Reddit community and vote for the language you want to play in.",
+    "es": "¡Llega un nuevo idioma a ReBirth y usted decide cuál! Participe en la encuesta de nuestra comunidad de Reddit y vote por el idioma que quiere.",
+    "pt_BR": "Um novo idioma está chegando ao ReBirth e você decide qual! Participe da enquete na nossa comunidade do Reddit e vote no idioma que quer.",
+    "de": "ReBirth bekommt eine neue Sprache, und Sie entscheiden, welche! Machen Sie bei der Umfrage in unserer Reddit-Community mit und stimmen Sie ab.",
+    "fr": "Une nouvelle langue arrive dans ReBirth et c'est vous qui choisissez ! Participez au sondage de notre communauté Reddit et votez pour votre langue.",
+    "id": "Bahasa baru akan hadir di ReBirth dan Anda yang menentukan! Ikuti jajak pendapat di komunitas Reddit kami dan pilih bahasa yang Anda inginkan.",
+    "ja": "ReBirthに新しい言語が追加されます。どの言語にするかはあなた次第！Redditコミュニティの投票に参加して、遊びたい言語に投票しよう。",
+    "ko": "ReBirth에 새 언어가 추가됩니다. 어떤 언어일지는 여러분이 정합니다! Reddit 커뮤니티 투표에 참여해 원하는 언어에 투표하세요.",
+    "zh_CN": "ReBirth 即将加入新语言，由你决定是哪一种！快来参加我们 Reddit 社区的投票，选出你想要的语言。",
+    "zh_TW": "ReBirth 即將加入新語言，由你決定是哪一種！快來參加我們 Reddit 社群的投票，選出你想要的語言。",
+    "ru": "В ReBirth появится новый язык, и выбираете его вы! Примите участие в опросе в нашем сообществе Reddit и проголосуйте за нужный язык."
+   },
+   "metin": {
+    "tr": [
+     "ReBirth şu an 12 dilde oynanıyor ve sıradaki yeni dili oyuncularımız seçecek!",
+     "• Reddit topluluğumuz r/ReBirthSocial'daki ankete katıl.",
+     "• Seçenekler: İtalyanca, Arapça, Lehçe, Vietnamca, Hintçe, Tayca.",
+     "• En çok oyu alan dil oyuna eklenecek.",
+     "Arkadaşlarını da çağır, dilini oyuna sen getir!"
+    ],
+    "en": [
+     "ReBirth is currently played in 12 languages, and our players will choose the next one!",
+     "• Join the poll in our Reddit community r/ReBirthSocial.",
+     "• Options: Italian, Arabic, Polish, Vietnamese, Hindi, Thai.",
+     "• The language with the most votes will be added to the game.",
+     "Bring your friends and get your language into the game!"
+    ]
+   },
+   "baglanti": "https://www.reddit.com/r/ReBirthSocial/",
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-15-yeni-dil-anketi-e52ff4.jpg",
+   "eklendi": "2026-12-15T13:13:40.990202Z"
+  },
   {
    "id": "2026-12-07-kara-kolera-sezon-2",
    "tarih": "2026-12-07",
@@ -436,99 +502,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-30-surum-2-3-1-c57291.jpg",
    "eklendi": "2026-11-29T21:51:34.028643Z"
-  },
-  {
-   "id": "2026-11-29-rehberler-yayinda",
-   "tarih": "2026-11-29",
-   "etiket": {
-    "tr": "Rehber",
-    "en": "Guides",
-    "es": "Guías",
-    "pt_BR": "Guias",
-    "de": "Anleitungen",
-    "fr": "Guides",
-    "id": "Panduan",
-    "ja": "ガイド",
-    "ko": "가이드",
-    "zh_CN": "攻略",
-    "zh_TW": "攻略",
-    "ru": "Гайды"
-   },
-   "baslik": {
-    "tr": "Rehberler yayında: her kip için ayrı rehber",
-    "en": "Guides are live: a guide for every mode",
-    "es": "Ya están las guías: una para cada modo",
-    "pt_BR": "Guias no ar: um guia para cada modo",
-    "de": "Anleitungen online: eine für jeden Modus",
-    "fr": "Les guides sont en ligne : un pour chaque mode",
-    "id": "Panduan sudah tersedia: satu untuk setiap mode",
-    "ja": "ガイド公開：各モードの攻略を用意しました",
-    "ko": "가이드 공개: 모드마다 가이드가 있습니다",
-    "zh_CN": "攻略上线：每个模式都有专属攻略",
-    "zh_TW": "攻略上線：每個模式都有專屬攻略",
-    "ru": "Гайды уже на сайте: по одному для каждого режима"
-   },
-   "ozet": {
-    "tr": "Sitemizde yeni rehberler var: ilk 30 dakika, Harekât, Çok Oyunculu, Gölge Cephesi, Kriz Masası, Haftalık Etkinlik, Sefer ve Sandbox. Takıldığın yerde bir göz at!",
-    "en": "New guides on our website: your first 30 minutes, Campaign, Multiplayer, Shadow Front, Crisis Desk, Weekly Event, Statecraft and Sandbox. Take a look whenever you get stuck!",
-    "es": "Nuevas guías en nuestra web: los primeros 30 minutos, Campaña, Multijugador, Frente Sombra, Mesa de Crisis, Evento semanal, Estadista y Sandbox. ¡Échales un vistazo!",
-    "pt_BR": "Novos guias no nosso site: os primeiros 30 minutos, Campanha, Multijogador, Frente Sombria, Mesa de Crise, Evento semanal, Estadista e Sandbox. Dê uma olhada!",
-    "de": "Neue Anleitungen auf unserer Website: die ersten 30 Minuten, Einsatz, Mehrspieler, Schattenfront, Krisenstab, Wochen-Event, Staatskunst und Sandbox. Schau rein!",
-    "fr": "Nouveaux guides sur notre site : les 30 premières minutes, Campagne, Multijoueur, Front de l'Ombre, Cellule de crise, Événement hebdomadaire, Gouverner et Sandbox. Jetez-y un œil !",
-    "id": "Panduan baru di situs kami: 30 menit pertama, Operasi, Multipemain, Front Bayangan, Pusat Krisis, Acara Mingguan, Negarawan, dan Sandbox. Lihat saat kamu bingung!",
-    "ja": "公式サイトに新しいガイドを公開：最初の30分、作戦、マルチプレイ、影の戦線、危機対策室、ウィークリーイベント、国家経営、サンドボックス。困ったときにどうぞ！",
-    "ko": "웹사이트에 새 가이드가 올라왔습니다: 첫 30분, 작전, 멀티플레이, 그림자 전선, 위기 대응실, 주간 이벤트, 국가 경영, 샌드박스. 막힐 때 확인해 보세요!",
-    "zh_CN": "官网上线新攻略：最初30分钟、战役、多人游戏、暗影阵线、危机应对室、每周活动、治国和沙盒。卡关时来看看吧！",
-    "zh_TW": "官網上線新攻略：最初30分鐘、戰役、多人遊戲、暗影陣線、危機應變室、每週活動、治國和沙盒。卡關時來看看吧！",
-    "ru": "Новые гайды на нашем сайте: первые 30 минут, Кампания, Мультиплеер, Теневой фронт, Кризисный штаб, Еженедельное событие, Держава и Песочница. Загляните, если застряли!"
-   },
-   "metin": {
-    "tr": [
-     "Sitemizdeki Rehberler bölümünü baştan ele aldık: artık oyunun her kipi için baştan sona anlatan ayrı bir rehber var.",
-     "• Başlangıç: ilk açılıştaki eğitim harekâtı, rehberli tur ve ilk 30 dakikada yapılacaklar.",
-     "• Harekât: dört dönem, göstergeler, karargâh seçimi, birlikler, girişimler, politikalar, hava gücü ve beş haritanın kuralları.",
-     "• Çok Oyunculu: oda kurma, oda koduyla katılma, maç akışı ve kazanma koşulları.",
-     "• Gölge Cephesi: hücreler, eylemler, kontrol noktası, Konsey ve barış masasına giden yol.",
-     "• Kriz Masası: yedi görev ve her görev için ipuçları.",
-     "• Haftalık Etkinlik: kurallar, skor ve Haftanın En'leri.",
-     "• Sefer ve Sandbox rehberleri de güncel.",
-     "Rehberlere sitemizin üst menüsündeki Rehberler bağlantısından da ulaşabilirsin. İyi harekâtlar, Koordinatör!"
-    ],
-    "en": [
-     "We've reworked the Guides section of our website: every mode of the game now has its own guide that covers it from start to finish.",
-     "• Beginner's guide: the training campaign on first launch, the guided tour and what to do in your first 30 minutes.",
-     "• Campaign: the four phases, key stats, choosing your HQ, units, initiatives, policies, air power and the rules of all five maps.",
-     "• Multiplayer: creating a room, joining with a room code, match flow and win conditions.",
-     "• Shadow Front: cells, actions, checkpoints, the Council and the road to the peace table.",
-     "• Crisis Desk: all seven missions with tips for each.",
-     "• Weekly Event: rules, scoring and Best of the Week.",
-     "• The Statecraft and Sandbox guides are up to date too.",
-     "You can also reach the guides from the Guides link in our website's top menu. Good luck, Coordinator!"
-    ]
-   },
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Rehberleri aç",
-      "en": "Open the guides",
-      "es": "Abrir las guías",
-      "pt_BR": "Abrir os guias",
-      "de": "Anleitungen öffnen",
-      "fr": "Ouvrir les guides",
-      "id": "Buka panduan",
-      "ja": "ガイドを開く",
-      "ko": "가이드 열기",
-      "zh_CN": "打开攻略",
-      "zh_TW": "打開攻略",
-      "ru": "Открыть гайды"
-     },
-     "baglanti": "https://rebirthgame.tr/rehberler.html",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-11-29-rehberler-yayinda-a112ed.jpg",
-   "eklendi": "2026-11-29T18:52:30.990436Z"
   }
  ],
  "guncellemeler": [

@@ -1,6 +1,73 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-15-yeni-dil-anketi": {
+   "id": "2026-12-15-yeni-dil-anketi",
+   "tarih": "2026-12-15",
+   "etiket": {
+    "tr": "Anket",
+    "en": "Poll",
+    "es": "Encuesta",
+    "pt_BR": "Enquete",
+    "de": "Umfrage",
+    "fr": "Sondage",
+    "id": "Jajak pendapat",
+    "ja": "投票",
+    "ko": "투표",
+    "zh_CN": "投票",
+    "zh_TW": "投票",
+    "ru": "Опрос"
+   },
+   "baslik": {
+    "tr": "Sıradaki dili sen seç!",
+    "en": "You choose the next language!",
+    "es": "¡Elige el próximo idioma!",
+    "pt_BR": "Escolha o próximo idioma!",
+    "de": "Wählen Sie die nächste Sprache!",
+    "fr": "Choisissez la prochaine langue !",
+    "id": "Pilih bahasa berikutnya!",
+    "ja": "次の言語はあなたが選ぶ！",
+    "ko": "다음 언어는 여러분이 정합니다!",
+    "zh_CN": "下一种语言由你决定！",
+    "zh_TW": "下一種語言由你決定！",
+    "ru": "Выберите следующий язык!"
+   },
+   "ozet": {
+    "tr": "ReBirth'e yeni dil geliyor ve hangisi olacağına siz karar vereceksiniz! Reddit topluluğumuzdaki ankete katıl, oyunu kendi dilinde oynamak için oyunu ver.",
+    "en": "A new language is coming to ReBirth and you decide which one! Join the poll in our Reddit community and vote for the language you want to play in.",
+    "es": "¡Llega un nuevo idioma a ReBirth y usted decide cuál! Participe en la encuesta de nuestra comunidad de Reddit y vote por el idioma que quiere.",
+    "pt_BR": "Um novo idioma está chegando ao ReBirth e você decide qual! Participe da enquete na nossa comunidade do Reddit e vote no idioma que quer.",
+    "de": "ReBirth bekommt eine neue Sprache, und Sie entscheiden, welche! Machen Sie bei der Umfrage in unserer Reddit-Community mit und stimmen Sie ab.",
+    "fr": "Une nouvelle langue arrive dans ReBirth et c'est vous qui choisissez ! Participez au sondage de notre communauté Reddit et votez pour votre langue.",
+    "id": "Bahasa baru akan hadir di ReBirth dan Anda yang menentukan! Ikuti jajak pendapat di komunitas Reddit kami dan pilih bahasa yang Anda inginkan.",
+    "ja": "ReBirthに新しい言語が追加されます。どの言語にするかはあなた次第！Redditコミュニティの投票に参加して、遊びたい言語に投票しよう。",
+    "ko": "ReBirth에 새 언어가 추가됩니다. 어떤 언어일지는 여러분이 정합니다! Reddit 커뮤니티 투표에 참여해 원하는 언어에 투표하세요.",
+    "zh_CN": "ReBirth 即将加入新语言，由你决定是哪一种！快来参加我们 Reddit 社区的投票，选出你想要的语言。",
+    "zh_TW": "ReBirth 即將加入新語言，由你決定是哪一種！快來參加我們 Reddit 社群的投票，選出你想要的語言。",
+    "ru": "В ReBirth появится новый язык, и выбираете его вы! Примите участие в опросе в нашем сообществе Reddit и проголосуйте за нужный язык."
+   },
+   "metin": {
+    "tr": [
+     "ReBirth şu an 12 dilde oynanıyor ve sıradaki yeni dili oyuncularımız seçecek!",
+     "• Reddit topluluğumuz r/ReBirthSocial'daki ankete katıl.",
+     "• Seçenekler: İtalyanca, Arapça, Lehçe, Vietnamca, Hintçe, Tayca.",
+     "• En çok oyu alan dil oyuna eklenecek.",
+     "Arkadaşlarını da çağır, dilini oyuna sen getir!"
+    ],
+    "en": [
+     "ReBirth is currently played in 12 languages, and our players will choose the next one!",
+     "• Join the poll in our Reddit community r/ReBirthSocial.",
+     "• Options: Italian, Arabic, Polish, Vietnamese, Hindi, Thai.",
+     "• The language with the most votes will be added to the game.",
+     "Bring your friends and get your language into the game!"
+    ]
+   },
+   "baglanti": "https://www.reddit.com/r/ReBirthSocial/",
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-15-yeni-dil-anketi-e52ff4.jpg",
+   "eklendi": "2026-12-15T13:13:40.990202Z",
+   "tur": "haberler"
+  },
   "2026-12-07-yeni-seslendirmeler": {
    "id": "2026-12-07-yeni-seslendirmeler",
    "tarih": "2026-12-07",
