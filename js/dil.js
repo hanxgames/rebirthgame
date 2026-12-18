@@ -44,6 +44,8 @@
     if (q) return q;
     if (location.hash === "#tr") return "tr";
     try { var s = coz(localStorage.getItem("rb_lang")); if (s) return s; } catch (e) {}
+    // arama motoru botu kök sayfayı kendi (Türkçe) dilinde görsün: tarayıcı diline geçerse /en/'in kopyası sayılıyor (Search Console)
+    if (/bot|crawl|spider|slurp|lighthouse|google-inspectiontool/i.test(navigator.userAgent || "")) return "tr";
     var liste = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
     for (var i = 0; i < liste.length; i++) { var c = coz(liste[i]); if (c) return c; }
     return "en";
