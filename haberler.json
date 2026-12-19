@@ -1,8 +1,156 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-15T13:19:39Z",
+ "guncelleme": "2026-12-19T17:02:26Z",
  "haberler": [
+  {
+   "id": "2026-12-19-discord-sunucusu",
+   "tarih": "2026-12-19",
+   "etiket": {
+    "tr": "Topluluk",
+    "en": "Community",
+    "es": "Comunidad",
+    "pt_BR": "Comunidade",
+    "de": "Community",
+    "fr": "Communauté",
+    "id": "Komunitas",
+    "ja": "コミュニティ",
+    "ko": "커뮤니티",
+    "zh_CN": "社区",
+    "zh_TW": "社群",
+    "ru": "Сообщество"
+   },
+   "baslik": {
+    "tr": "ReBirth Discord sunucusu açıldı",
+    "en": "The ReBirth Discord server is open",
+    "es": "¡Abrimos el servidor de Discord de ReBirth!",
+    "pt_BR": "O servidor do ReBirth no Discord está aberto",
+    "de": "Der ReBirth-Discord-Server ist da",
+    "fr": "Le serveur Discord de ReBirth est ouvert",
+    "id": "Server Discord ReBirth sudah dibuka",
+    "ja": "ReBirth公式Discordサーバー開設！",
+    "ko": "ReBirth 디스코드 서버가 열렸습니다",
+    "zh_CN": "ReBirth Discord 服务器正式开放",
+    "zh_TW": "ReBirth Discord 伺服器正式開放",
+    "ru": "Открыт Discord-сервер ReBirth"
+   },
+   "ozet": {
+    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş, Çok Oyunculu için rakip bul. Katılmak için dokun!",
+    "en": "Our official Discord server is open! Talk directly with the developers, share your ideas and bug reports, and find opponents for Multiplayer. Tap to join!",
+    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores, comparte ideas y errores, y encuentra rivales para el multijugador. ¡Toca para unirte!",
+    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores, envie ideias e bugs e encontre adversários para o Multijogador. Toque para entrar!",
+    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern, teile Ideen und Fehlerberichte und finde Gegner für den Mehrspielermodus. Tippe zum Beitreten!",
+    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs, partagez vos idées et vos bugs, et trouvez des adversaires pour le multijoueur. Touchez pour rejoindre !",
+    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang, bagikan ide dan laporan bug, dan cari lawan untuk Multipemain. Ketuk untuk bergabung!",
+    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したり、マルチプレイの対戦相手を探したりできます。タップして参加しよう！",
+    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하고, 멀티플레이 상대를 찾아보세요. 눌러서 참여하세요!",
+    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告，为多人模式寻找对手。点击加入！",
+    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報，為多人模式尋找對手。點擊加入！",
+    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках, ищите соперников для сетевой игры. Нажмите, чтобы вступить!"
+   },
+   "metin": {
+    "tr": [
+     "ReBirth'ün resmî Discord sunucusu açıldı. Oyuncularımızla bir araya geleceğimiz yeni buluşma noktası burası!",
+     "• Geliştiricilerle doğrudan konuş.",
+     "• Önerilerini ve bulduğun hataları paylaş.",
+     "• Çok Oyunculu için rakip bul.",
+     "• Duyuruları ve haberleri ilk sen gör.",
+     "Hemen katıl: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "en": [
+     "The official ReBirth Discord server is open. It's our new place to meet and talk with our players!",
+     "• Talk directly with the developers.",
+     "• Share your ideas and the bugs you find.",
+     "• Find opponents for Multiplayer.",
+     "• Be the first to see announcements and news.",
+     "Join now: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "es": [
+     "Abrimos el servidor oficial de ReBirth en Discord. ¡Es nuestro nuevo punto de encuentro con los jugadores!",
+     "• Habla directamente con los desarrolladores.",
+     "• Comparte tus ideas y los errores que encuentres.",
+     "• Encuentra rivales para el multijugador.",
+     "• Entérate primero de los anuncios y novedades.",
+     "Únete ya: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "pt_BR": [
+     "O servidor oficial do ReBirth no Discord está aberto. É o nosso novo ponto de encontro com os jogadores!",
+     "• Fale direto com os desenvolvedores.",
+     "• Compartilhe suas ideias e os bugs que encontrar.",
+     "• Encontre adversários para o Multijogador.",
+     "• Veja os anúncios e novidades em primeira mão.",
+     "Entre agora: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "de": [
+     "Der offizielle ReBirth-Discord-Server ist da. Hier treffen wir uns ab jetzt mit unseren Spielern!",
+     "• Sprich direkt mit den Entwicklern.",
+     "• Teile deine Ideen und gefundene Fehler.",
+     "• Finde Gegner für den Mehrspielermodus.",
+     "• Erfahre Ankündigungen und Neuigkeiten zuerst.",
+     "Jetzt beitreten: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "fr": [
+     "Le serveur Discord officiel de ReBirth est ouvert. C'est notre nouveau point de rencontre avec les joueurs !",
+     "• Parlez directement aux développeurs.",
+     "• Partagez vos idées et les bugs que vous trouvez.",
+     "• Trouvez des adversaires pour le multijoueur.",
+     "• Découvrez les annonces et les nouveautés en premier.",
+     "Rejoignez-nous : https://discord.gg/eDR6Ztxdkh"
+    ],
+    "id": [
+     "Server Discord resmi ReBirth sudah dibuka. Inilah tempat baru kami untuk berkumpul bersama para pemain!",
+     "• Ngobrol langsung dengan pengembang.",
+     "• Bagikan ide dan bug yang kamu temukan.",
+     "• Cari lawan untuk Multipemain.",
+     "• Jadi yang pertama melihat pengumuman dan berita.",
+     "Gabung sekarang: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ja": [
+     "ReBirth公式Discordサーバーがオープンしました。プレイヤーの皆さんと交流する新しい場所です！",
+     "• 開発者と直接話せます。",
+     "• アイデアや見つけたバグを共有できます。",
+     "• マルチプレイの対戦相手を探せます。",
+     "• お知らせやニュースをいち早くチェックできます。",
+     "今すぐ参加：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ko": [
+     "ReBirth 공식 디스코드 서버가 열렸습니다. 플레이어 여러분과 만나는 새로운 공간입니다!",
+     "• 개발자와 직접 이야기하세요.",
+     "• 아이디어와 발견한 버그를 공유하세요.",
+     "• 멀티플레이 상대를 찾으세요.",
+     "• 공지와 소식을 가장 먼저 확인하세요.",
+     "지금 참여하기: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "zh_CN": [
+     "ReBirth 官方 Discord 服务器已开放，这是我们与玩家交流的新据点！",
+     "• 与开发者直接交流。",
+     "• 分享你的建议和发现的错误。",
+     "• 为多人模式寻找对手。",
+     "• 第一时间获取公告和新闻。",
+     "立即加入：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "zh_TW": [
+     "ReBirth 官方 Discord 伺服器已開放，這是我們與玩家交流的新據點！",
+     "• 與開發者直接交流。",
+     "• 分享你的建議和發現的錯誤。",
+     "• 為多人模式尋找對手。",
+     "• 第一時間取得公告與新聞。",
+     "立即加入：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ru": [
+     "Открыт официальный Discord-сервер ReBirth — наше новое место встречи с игроками!",
+     "• Общайтесь с разработчиками напрямую.",
+     "• Делитесь идеями и найденными ошибками.",
+     "• Ищите соперников для сетевой игры.",
+     "• Первыми узнавайте об анонсах и новостях.",
+     "Присоединяйтесь: https://discord.gg/eDR6Ztxdkh"
+    ]
+   },
+   "baglanti": "https://discord.gg/eDR6Ztxdkh",
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-19-discord-sunucusu-c135cc.jpg",
+   "eklendi": "2026-12-19T17:02:26.956951Z"
+  },
   {
    "id": "2026-12-15-yeni-dil-anketi",
    "tarih": "2026-12-15",
@@ -377,131 +525,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-03-topluluk-haritasi-9a2b83.jpg",
    "eklendi": "2026-12-03T18:28:37.405706Z"
-  },
-  {
-   "id": "2026-11-30-surum-2-3-1",
-   "tarih": "2026-11-30",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "baslik": {
-    "tr": "2.3.1: açık odalar ve Hızlı maç geldi!",
-    "en": "2.3.1: open rooms and Quick match are here!",
-    "es": "2.3.1: ¡llegan las salas abiertas y la partida rápida!",
-    "pt_BR": "2.3.1: chegaram as salas abertas e a partida rápida!",
-    "de": "2.3.1: Offene Räume und Schnelles Spiel sind da!",
-    "fr": "2.3.1 : salons ouverts et partie rapide !",
-    "id": "2.3.1: Ruang terbuka dan Pertandingan cepat telah hadir!",
-    "ja": "2.3.1：オープンルームとクイックマッチ登場！",
-    "ko": "2.3.1: 공개 방과 빠른 대전 등장!",
-    "zh_CN": "2.3.1：公开房间和快速匹配来了！",
-    "zh_TW": "2.3.1：公開房間和快速配對來了！",
-    "ru": "2.3.1: открытые комнаты и быстрый матч!"
-   },
-   "ozet": {
-    "tr": "Çok Oyunculu'da artık oda kodu olmadan rakip bul: açık odalar listelenir, Hızlı maç seni tek dokunuşla maça sokar. 1 Aralık Salı 23:00'e (TSİ) kadar Çok Oyunculu herkese ücretsiz!",
-    "en": "Find an opponent in Multiplayer without a room code: open rooms are listed and Quick match puts you in a game with one tap. Multiplayer is free for everyone until Tuesday, 1 December at 20:00 UTC!",
-    "es": "Encuentra rival en el multijugador sin código de sala: las salas abiertas aparecen en una lista y la partida rápida te mete en una con un toque. ¡Multijugador gratis para todos hasta el martes 1 de diciembre a las 20:00 UTC!",
-    "pt_BR": "Encontre um rival no multijogador sem código de sala: as salas abertas aparecem numa lista e a partida rápida te coloca num jogo com um toque. Multijogador grátis para todos até terça, 1º de dezembro, às 20:00 UTC!",
-    "de": "Finde im Mehrspieler einen Gegner ohne Raumcode: Offene Räume werden aufgelistet, und Schnelles Spiel bringt dich mit einem Tipp ins Match. Mehrspieler ist bis Dienstag, 1. Dezember, 20:00 UTC für alle kostenlos!",
-    "fr": "Trouvez un adversaire en multijoueur sans code de salon : les salons ouverts sont listés et la partie rapide vous lance d'un seul geste. Multijoueur gratuit pour tous jusqu'au mardi 1er décembre à 20 h UTC !",
-    "id": "Cari lawan di Multipemain tanpa kode ruang: Ruang terbuka ditampilkan dalam daftar dan Pertandingan cepat memasukkanmu ke laga dengan satu ketukan. Multipemain gratis untuk semua sampai Selasa, 1 Desember pukul 20.00 UTC!",
-    "ja": "マルチプレイでルームコードなしで対戦相手を探そう：オープンルームが一覧表示され、クイックマッチならワンタップで対戦開始。12月1日（火）20:00 UTCまでマルチプレイは全員無料！",
-    "ko": "이제 멀티플레이에서 방 코드 없이 상대를 찾으세요. 공개 방이 목록으로 표시되고, 빠른 대전은 한 번의 터치로 경기에 들어갑니다. 12월 1일(화) 20:00 UTC까지 멀티플레이 모두 무료!",
-    "zh_CN": "多人游戏无需房间码也能找到对手：公开房间会列出，快速匹配一键开战。多人游戏在 12 月 1 日（周二）20:00 UTC 前对所有人免费！",
-    "zh_TW": "多人遊戲不需房間碼也能找到對手：公開房間會列出，快速配對一鍵開戰。多人遊戲在 12 月 1 日（週二）20:00 UTC 前對所有人免費！",
-    "ru": "В мультиплеере теперь можно найти соперника без кода комнаты: открытые комнаты показаны списком, а быстрый матч запускает игру одним касанием. Мультиплеер бесплатен для всех до вторника, 1 декабря, 20:00 UTC!"
-   },
-   "metin": {
-    "tr": [
-     "Android 2.3.1 yayında! Çok Oyunculu'da rakip bulmak artık çok daha kolay, Sefer'e yeni göstergeler geldi ve Harekât ile Sefer'de birden çok kayıt tutabiliyorsun.",
-     "Çok Oyunculu: açık odalar ve Hızlı maç",
-     "• Lobide açık odalar listelenir: harita, oynayacağın taraf, hız ve süre bir bakışta görünür. Bir odaya dokun ve katıl; oda kodu gerekmez.",
-     "• Hızlı maç seni tek dokunuşla uygun bir odaya sokar.",
-     "• Oda kurarken Herkese açık (varsayılan) ya da Yalnız kodla seçebilirsin.",
-     "• Açık odada beklerken oyunda kal: uygulamadan çıkarsan oda listeden düşer. Oda 20 dakika açık kalır.",
-     "• Çok Oyunculu 1 Aralık 2026 Salı 23:00'e (TSİ) kadar herkese ücretsiz, oda kurmak dahil. Sonrasında oda kurmak abonelikle; odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsiz.",
-     "Sefer",
-     "• 2× hız seçeneği.",
-     "• Zafer ve yenilgi paneli: nasıl kazanılır, nasıl kaybedilir ve şu an nerede olduğun.",
-     "• Üst çubukta ilerleme göstergesi ve takvim durduğunda nedenini söyleyen gösterge.",
-     "Kayıt yuvaları",
-     "• Harekât ve Sefer için 3'er kayıt yuvası: Yeni oyun'da Harekât ya da Sefer'e dokununca sağda yuva paneli açılır. Mevcut kaydın 1. yuvada aynen durur.",
-     "Güncelleme şimdilik yalnız Android'de; iOS sürümü ayrıca gelecek. Açık odaları görmek için oyunu Google Play'den 2.3.1'e güncelle. Sahada görüşmek üzere!"
-    ],
-    "en": [
-     "Android 2.3.1 is out! Finding an opponent in Multiplayer is now much easier, Statecraft gets new indicators, and you can keep several saves in the Campaign and Statecraft.",
-     "Multiplayer: open rooms and Quick match",
-     "• The lobby lists open rooms: the map, the side you'll play, speed and duration at a glance. Tap a room to join; no room code needed.",
-     "• Quick match puts you in a suitable room with one tap.",
-     "• When creating a room, choose Public (default) or Code only.",
-     "• Stay in the game while waiting in an open room: if you leave the app, the room drops off the list. A room stays open for 20 minutes.",
-     "• Multiplayer is free for everyone until Tuesday, 1 December 2026 at 20:00 UTC, room creation included. After that, creating a room needs a subscription; joining a room (from the list, with Quick match or with a code) is always free.",
-     "Statecraft",
-     "• A 2× speed option.",
-     "• A Victory and defeat panel: how to win, how to lose and where you stand right now.",
-     "• A progress indicator on the top bar, and an indicator that tells you why the calendar has stopped.",
-     "Save slots",
-     "• 3 save slots each for the Campaign and Statecraft: in New game, tap Campaign or Statecraft and the slot panel opens on the right. Your existing save stays in slot 1, unchanged.",
-     "This update is Android-only for now; the iOS version will follow separately. Update to 2.3.1 on Google Play to see open rooms. See you on the battlefield!"
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    },
-    {
-     "metin": {
-      "tr": "Detaylar",
-      "en": "Details",
-      "es": "Detalles",
-      "pt_BR": "Detalhes",
-      "de": "Details",
-      "fr": "Détails",
-      "id": "Detail",
-      "ja": "詳細",
-      "ko": "자세히",
-      "zh_CN": "详情",
-      "zh_TW": "詳情",
-      "ru": "Подробнее"
-     },
-     "baglanti": "detay",
-     "stil": "ikincil"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-11-30-surum-2-3-1-c57291.jpg",
-   "eklendi": "2026-11-29T21:51:34.028643Z"
   }
  ],
  "guncellemeler": [
