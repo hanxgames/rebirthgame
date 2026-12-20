@@ -13,7 +13,7 @@
       kopyala: "Bağlantıyı kopyala", kopyalandi: "Bağlantı kopyalandı", kapat: "Kapat", hazir: "Görsel hazırlanıyor…",
       ipucuMobil: "Paylaş'a dokun; Instagram, TikTok, YouTube ya da başka bir uygulamayı seç. Görsel hikâye ve gönderi için hazır.",
       ipucuMasa: "Görseli indir; Instagram, TikTok ya da YouTube'da hikâye veya gönderi olarak paylaş. Bağlantıyı da yanına ekleyebilirsin.",
-      baglanti: "Bağlantıyla paylaş", diger: "Diğer uygulamalar", tamami: "Haberin tamamı", ucretsiz: "Google Play'de ücretsiz",
+      baglanti: "Bağlantıyla paylaş", diger: "Diğer uygulamalar", tamami: "Haberin tamamı", ucretsiz: "Google Play ve App Store'da ücretsiz",
       metin: "Metni kopyala", metinTamam: "Kopyalandı", metinHata: "Kopyalanamadı",
       rdB: "Reddit gönderisi", rdBaslik: "Başlığı kopyala", rdMetin: "Gönderi metnini kopyala", rdAc: "r/ReBirthSocial'da aç",
       rdIpucu: "Başlığı ve metni kopyala, Reddit'te Metin gönderisine yapıştır; görseli de ekleyebilirsin. Metin Reddit biçimindedir (başlıklar, maddeler, bağlantı).",
@@ -24,7 +24,7 @@
       kopyala: "Copy link", kopyalandi: "Link copied", kapat: "Close", hazir: "Preparing the image…",
       ipucuMobil: "Tap Share and pick Instagram, TikTok, YouTube or any other app. The image is ready for stories and posts.",
       ipucuMasa: "Download the image and share it as a story or post on Instagram, TikTok or YouTube. You can add the link too.",
-      baglanti: "Share the link", diger: "More apps", tamami: "Read more at", ucretsiz: "Free on Google Play",
+      baglanti: "Share the link", diger: "More apps", tamami: "Read more at", ucretsiz: "Free on Google Play & App Store",
       metin: "Copy text", metinTamam: "Copied", metinHata: "Couldn't copy",
       rdB: "Reddit post", rdBaslik: "Copy title", rdMetin: "Copy post text", rdAc: "Open r/ReBirthSocial",
       rdIpucu: "Copy the title and text, then paste them into a Reddit text post; you can attach the image too. The text is Reddit-formatted (headings, lists, link).",
@@ -35,7 +35,7 @@
       kopyala: "Copiar enlace", kopyalandi: "Enlace copiado", kapat: "Cerrar", hazir: "Preparando la imagen…",
       ipucuMobil: "Toca Compartir y elige Instagram, TikTok, YouTube u otra app. La imagen está lista para historias y publicaciones.",
       ipucuMasa: "Descarga la imagen y compártela como historia o publicación en Instagram, TikTok o YouTube. También puedes añadir el enlace.",
-      baglanti: "Compartir enlace", diger: "Más apps", tamami: "Más en", ucretsiz: "Gratis en Google Play",
+      baglanti: "Compartir enlace", diger: "Más apps", tamami: "Más en", ucretsiz: "Gratis en Google Play y App Store",
       metin: "Copiar texto", metinTamam: "Copiado", metinHata: "No se pudo copiar",
       dosya: { hikaye: "historia", gonderi: "publicacion" }
     },
@@ -44,7 +44,7 @@
       kopyala: "Copiar link", kopyalandi: "Link copiado", kapat: "Fechar", hazir: "Preparando a imagem…",
       ipucuMobil: "Toque em Compartilhar e escolha Instagram, TikTok, YouTube ou outro app. A imagem está pronta para stories e posts.",
       ipucuMasa: "Baixe a imagem e compartilhe como story ou post no Instagram, TikTok ou YouTube. Você também pode adicionar o link.",
-      baglanti: "Compartilhar link", diger: "Mais apps", tamami: "Leia mais em", ucretsiz: "Grátis no Google Play",
+      baglanti: "Compartilhar link", diger: "Mais apps", tamami: "Leia mais em", ucretsiz: "Grátis no Google Play e na App Store",
       metin: "Copiar texto", metinTamam: "Copiado", metinHata: "Não foi possível copiar",
       dosya: { hikaye: "story", gonderi: "post" }
     },
@@ -53,7 +53,7 @@
       kopyala: "Link kopieren", kopyalandi: "Link kopiert", kapat: "Schließen", hazir: "Bild wird vorbereitet…",
       ipucuMobil: "Tippe auf Teilen und wähle Instagram, TikTok, YouTube oder eine andere App. Das Bild passt für Storys und Posts.",
       ipucuMasa: "Lade das Bild herunter und teile es als Story oder Post auf Instagram, TikTok oder YouTube. Den Link kannst du dazuschreiben.",
-      baglanti: "Link teilen", diger: "Weitere Apps", tamami: "Mehr unter", ucretsiz: "Kostenlos bei Google Play",
+      baglanti: "Link teilen", diger: "Weitere Apps", tamami: "Mehr unter", ucretsiz: "Kostenlos bei Google Play & im App Store",
       metin: "Text kopieren", metinTamam: "Kopiert", metinHata: "Kopieren fehlgeschlagen",
       dosya: { hikaye: "story", gonderi: "post" }
     },
@@ -62,7 +62,7 @@
       kopyala: "Copier le lien", kopyalandi: "Lien copié", kapat: "Fermer", hazir: "Préparation de l'image…",
       ipucuMobil: "Touchez Partager et choisissez Instagram, TikTok, YouTube ou une autre app. L'image est prête pour les stories et les publications.",
       ipucuMasa: "Téléchargez l'image et partagez-la en story ou en publication sur Instagram, TikTok ou YouTube. Vous pouvez aussi ajouter le lien.",
-      baglanti: "Partager le lien", diger: "Autres apps", tamami: "À lire sur", ucretsiz: "Gratuit sur Google Play",
+      baglanti: "Partager le lien", diger: "Autres apps", tamami: "À lire sur", ucretsiz: "Gratuit sur Google Play et l'App Store",
       metin: "Copier le texte", metinTamam: "Copié", metinHata: "Copie impossible",
       dosya: { hikaye: "story", gonderi: "publication" }
     },
@@ -71,7 +71,7 @@
       kopyala: "Salin tautan", kopyalandi: "Tautan disalin", kapat: "Tutup", hazir: "Menyiapkan gambar…",
       ipucuMobil: "Ketuk Bagikan lalu pilih Instagram, TikTok, YouTube, atau aplikasi lain. Gambar siap untuk story dan postingan.",
       ipucuMasa: "Unduh gambarnya lalu bagikan sebagai story atau postingan di Instagram, TikTok, atau YouTube. Kamu juga bisa menambahkan tautannya.",
-      baglanti: "Bagikan tautan", diger: "Aplikasi lain", tamami: "Selengkapnya di", ucretsiz: "Gratis di Google Play",
+      baglanti: "Bagikan tautan", diger: "Aplikasi lain", tamami: "Selengkapnya di", ucretsiz: "Gratis di Google Play & App Store",
       metin: "Salin teks", metinTamam: "Disalin", metinHata: "Gagal menyalin",
       dosya: { hikaye: "story", gonderi: "postingan" }
     },
@@ -80,7 +80,7 @@
       kopyala: "リンクをコピー", kopyalandi: "リンクをコピーしました", kapat: "閉じる", hazir: "画像を準備中…",
       ipucuMobil: "「シェア」をタップして、Instagram、TikTok、YouTubeなどのアプリを選んでください。画像はストーリーにも投稿にも使えます。",
       ipucuMasa: "画像をダウンロードして、Instagram、TikTok、YouTubeでストーリーや投稿としてシェアしましょう。リンクも添えられます。",
-      baglanti: "リンクでシェア", diger: "その他のアプリ", tamami: "続きはこちら", ucretsiz: "Google Playで無料配信中",
+      baglanti: "リンクでシェア", diger: "その他のアプリ", tamami: "続きはこちら", ucretsiz: "Google Play・App Storeで無料配信中",
       metin: "テキストをコピー", metinTamam: "コピーしました", metinHata: "コピーできませんでした",
       dosya: { hikaye: "story", gonderi: "post" }
     },
@@ -89,7 +89,7 @@
       kopyala: "링크 복사", kopyalandi: "링크가 복사되었습니다", kapat: "닫기", hazir: "이미지 준비 중…",
       ipucuMobil: "공유를 누르고 Instagram, TikTok, YouTube 등 원하는 앱을 선택하세요. 이미지는 스토리와 게시물에 맞게 준비되어 있습니다.",
       ipucuMasa: "이미지를 다운로드해 Instagram, TikTok, YouTube에 스토리나 게시물로 공유하세요. 링크도 함께 넣을 수 있습니다.",
-      baglanti: "링크로 공유", diger: "다른 앱", tamami: "자세히 보기", ucretsiz: "Google Play에서 무료",
+      baglanti: "링크로 공유", diger: "다른 앱", tamami: "자세히 보기", ucretsiz: "Google Play·App Store에서 무료",
       metin: "텍스트 복사", metinTamam: "복사됨", metinHata: "복사하지 못했습니다",
       dosya: { hikaye: "story", gonderi: "post" }
     },
@@ -98,7 +98,7 @@
       kopyala: "复制链接", kopyalandi: "链接已复制", kapat: "关闭", hazir: "正在生成图片…",
       ipucuMobil: "点击“分享”，选择 Instagram、TikTok、YouTube 或其他应用。图片已适配故事和帖子。",
       ipucuMasa: "下载图片，在 Instagram、TikTok 或 YouTube 上以故事或帖子形式分享，也可以附上链接。",
-      baglanti: "分享链接", diger: "更多应用", tamami: "完整内容", ucretsiz: "Google Play 免费下载",
+      baglanti: "分享链接", diger: "更多应用", tamami: "完整内容", ucretsiz: "Google Play 和 App Store 免费下载",
       metin: "复制文字", metinTamam: "已复制", metinHata: "复制失败",
       dosya: { hikaye: "story", gonderi: "post" }
     },
@@ -107,7 +107,7 @@
       kopyala: "複製連結", kopyalandi: "已複製連結", kapat: "關閉", hazir: "正在產生圖片…",
       ipucuMobil: "點選「分享」，選擇 Instagram、TikTok、YouTube 或其他 App。圖片已適用於限時動態與貼文。",
       ipucuMasa: "下載圖片，在 Instagram、TikTok 或 YouTube 以限時動態或貼文分享，也可以附上連結。",
-      baglanti: "分享連結", diger: "更多 App", tamami: "完整內容", ucretsiz: "Google Play 免費下載",
+      baglanti: "分享連結", diger: "更多 App", tamami: "完整內容", ucretsiz: "Google Play 與 App Store 免費下載",
       metin: "複製文字", metinTamam: "已複製", metinHata: "複製失敗",
       dosya: { hikaye: "story", gonderi: "post" }
     }

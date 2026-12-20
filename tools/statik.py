@@ -534,7 +534,7 @@ def rehber_paylas(r, d, dil, url):
          "pencere": "Rehberi paylaş" if dil == "tr" else "Share this guide"}
     js = json.dumps(k, ensure_ascii=False).replace("</", "<\\/")
     return ('<script type="application/json" id="rehber-veri">%s</script>\n'
-            '<script src="js/paylas.js?v=6"></script>\n<script src="js/rehber.js?v=1"></script>') % js
+            '<script src="js/paylas.js?v=7"></script>\n<script src="js/rehber.js?v=1"></script>') % js
 
 
 def rehber_sayfalari():
