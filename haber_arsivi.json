@@ -1,6 +1,158 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-20-guncelleme-2-3-7": {
+   "id": "2026-12-20-guncelleme-2-3-7",
+   "tarih": "2026-12-20",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.7",
+   "baslik": {
+    "tr": "Sürüm 2.3.7: daha akıcı oyun ve denge güncellemesi",
+    "en": "Version 2.3.7: smoother play and a balance update",
+    "es": "Versión 2.3.7: juego más fluido y ajuste de equilibrio",
+    "pt_BR": "Versão 2.3.7: jogo mais fluido e ajuste de balanceamento",
+    "de": "Version 2.3.7: flüssigeres Spiel und Balance-Update",
+    "fr": "Version 2.3.7 : jeu plus fluide et rééquilibrage",
+    "id": "Versi 2.3.7: permainan lebih lancar dan pembaruan keseimbangan",
+    "ja": "バージョン2.3.7：より快適なプレイとバランス調整",
+    "ko": "버전 2.3.7: 더 부드러운 플레이와 밸런스 업데이트",
+    "zh_CN": "版本 2.3.7：更流畅的游戏与平衡调整",
+    "zh_TW": "版本 2.3.7：更流暢的遊戲與平衡調整",
+    "ru": "Версия 2.3.7: плавнее игра и обновление баланса"
+   },
+   "ozet": {
+    "tr": "Zayıf cihazlarda daha akıcı oyun; Ayarlar'da yeni Performans kipi. Isınma yönetimi: cihaz ısındığında kare hızı dengede kalır.",
+    "en": "Smoother gameplay on low-end devices, plus a new Performance mode in Settings. Heat management keeps the frame rate steady when your device warms up.",
+    "es": "Más fluidez en dispositivos modestos y nuevo Modo rendimiento en Ajustes. Gestión térmica: la tasa de fotogramas se mantiene estable cuando el dispositivo se calienta.",
+    "pt_BR": "Jogo mais fluido em aparelhos mais fracos e novo Modo desempenho nas Configurações. Gerenciamento térmico mantém a taxa de quadros estável quando o aparelho esquenta.",
+    "de": "Flüssigeres Spiel auf schwächeren Geräten, neuer Leistungsmodus in den Einstellungen. Wärmemanagement hält die Bildrate stabil, wenn das Gerät warm wird.",
+    "fr": "Plus fluide sur appareils modestes, nouveau Mode performance dans les Paramètres. Gestion thermique : la fréquence d'images reste stable quand l'appareil chauffe.",
+    "id": "Permainan lebih lancar di perangkat kelas bawah, plus Mode performa baru di Pengaturan. Manajemen panas menjaga frame rate tetap stabil saat perangkat menghangat.",
+    "ja": "低スペック端末でより快適に。設定に新しい「パフォーマンスモード」を追加。 発熱管理：端末が熱くなってもフレームレートを安定維持。",
+    "ko": "저사양 기기에서 더 부드러운 플레이, 설정에 새 \"성능 모드\" 추가. 발열 관리: 기기가 뜨거워져도 프레임 속도를 안정적으로 유지합니다.",
+    "zh_CN": "低配设备运行更流畅，设置中新增“性能模式”。 发热管理：设备发热时保持帧率稳定。",
+    "zh_TW": "低階裝置執行更流暢，設定中新增「效能模式」。 發熱管理：裝置發熱時維持幀率穩定。",
+    "ru": "Плавнее на слабых устройствах; новый «Режим производительности» в Настройках. Управление нагревом: частота кадров стабильна, даже когда устройство греется."
+   },
+   "metin": {
+    "tr": [
+     "• Zayıf cihazlarda daha akıcı oyun; Ayarlar'da yeni Performans kipi.",
+     "• Isınma yönetimi: cihaz ısındığında kare hızı dengede kalır.",
+     "• Harita dokularında iyileştirme; Sefer'de Taarruz ekranı açılırken takılma giderildi.",
+     "• Denge güncellemesi: yeni \"Çok Zor\" düzeyi, Normal biraz daha zorlu.",
+     "• Ana menüde Discord düğmesi: resmî topluluğumuza katılın.",
+     "• \"Kara Kolera: İkinci Dalga\" 23 Aralık'ta başlıyor, herkese ücretsiz."
+    ],
+    "en": [
+     "• Smoother gameplay on low-end devices, plus a new Performance mode in Settings.",
+     "• Heat management keeps the frame rate steady when your device warms up.",
+     "• Improved map textures; no more stutter when opening the Assault screen in Statecraft.",
+     "• Balance update: new \"Very Hard\" difficulty, Normal is a bit tougher.",
+     "• Discord button on the main menu: join our official community.",
+     "• \"Black Cholera: Second Wave\" starts December 23, free for everyone."
+    ],
+    "es": [
+     "• Más fluidez en dispositivos modestos y nuevo Modo rendimiento en Ajustes.",
+     "• Gestión térmica: la tasa de fotogramas se mantiene estable cuando el dispositivo se calienta.",
+     "• Texturas de mapa mejoradas; sin tirones al abrir Asalto en Estadista.",
+     "• Ajuste de equilibrio: nueva dificultad «Muy difícil», Normal es algo más exigente.",
+     "• Botón de Discord en el menú principal: únete a nuestra comunidad oficial.",
+     "• «Cólera Negro: Segunda Ola» empieza el 23 de diciembre, gratis para todos."
+    ],
+    "pt_BR": [
+     "• Jogo mais fluido em aparelhos mais fracos e novo Modo desempenho nas Configurações.",
+     "• Gerenciamento térmico mantém a taxa de quadros estável quando o aparelho esquenta.",
+     "• Texturas do mapa melhoradas; sem travadas ao abrir a tela de Ofensiva em Estadista.",
+     "• Balanceamento: nova dificuldade \"Muito difícil\", Normal ficou um pouco mais desafiador.",
+     "• Botão do Discord no menu principal: entre na nossa comunidade oficial.",
+     "• \"Cólera Negra: Segunda Onda\" começa em 23 de dezembro, grátis para todos."
+    ],
+    "de": [
+     "• Flüssigeres Spiel auf schwächeren Geräten, neuer Leistungsmodus in den Einstellungen.",
+     "• Wärmemanagement hält die Bildrate stabil, wenn das Gerät warm wird.",
+     "• Bessere Kartentexturen; kein Ruckeln mehr beim Öffnen des Angriff-Bildschirms in Staatskunst.",
+     "• Balance-Update: neuer Schwierigkeitsgrad „Sehr schwer“, Normal ist etwas fordernder.",
+     "• Discord-Button im Hauptmenü: Tritt unserer offiziellen Community bei.",
+     "• „Schwarze Cholera: Zweite Welle“ startet am 23. Dezember, kostenlos für alle."
+    ],
+    "fr": [
+     "• Plus fluide sur appareils modestes, nouveau Mode performance dans les Paramètres.",
+     "• Gestion thermique : la fréquence d'images reste stable quand l'appareil chauffe.",
+     "• Textures de carte améliorées ; plus de saccade à l'ouverture d'Assaut dans Gouverner.",
+     "• Équilibrage : nouvelle difficulté « Très difficile », Normal un peu plus exigeant.",
+     "• Bouton Discord dans le menu principal : rejoignez notre communauté officielle.",
+     "• « Choléra noir : Seconde Vague » commence le 23 décembre, gratuit pour tous."
+    ],
+    "id": [
+     "• Permainan lebih lancar di perangkat kelas bawah, plus Mode performa baru di Pengaturan.",
+     "• Manajemen panas menjaga frame rate tetap stabil saat perangkat menghangat.",
+     "• Tekstur peta lebih baik; tidak ada lagi tersendat saat membuka layar Serbu di Negarawan.",
+     "• Pembaruan keseimbangan: tingkat \"Sangat Sulit\" baru, Normal sedikit lebih menantang.",
+     "• Tombol Discord di menu utama: gabung komunitas resmi kami.",
+     "• \"Kolera Hitam: Gelombang Kedua\" dimulai 23 Desember, gratis untuk semua."
+    ],
+    "ja": [
+     "• 低スペック端末でより快適に。設定に新しい「パフォーマンスモード」を追加。",
+     "• 発熱管理：端末が熱くなってもフレームレートを安定維持。",
+     "• マップのテクスチャを改善。国家経営の攻撃画面を開く際のカクつきを解消。",
+     "• バランス調整：新難易度「とても難しい」追加、普通は少し手ごわく。",
+     "• メインメニューにDiscordボタン：公式コミュニティに参加しよう。",
+     "• 「黒コレラ:第二波」は12月23日開始、全員無料。"
+    ],
+    "ko": [
+     "• 저사양 기기에서 더 부드러운 플레이, 설정에 새 \"성능 모드\" 추가.",
+     "• 발열 관리: 기기가 뜨거워져도 프레임 속도를 안정적으로 유지합니다.",
+     "• 지도 텍스처 개선, 국가 경영의 공격 화면을 열 때 끊김 해결.",
+     "• 밸런스 업데이트: 새 난이도 \"매우 어려움\", 보통 난이도가 조금 더 어려워졌습니다.",
+     "• 메인 메뉴에 Discord 버튼: 공식 커뮤니티에 참여하세요.",
+     "• \"흑콜레라: 제2파\"가 12월 23일 시작, 모두 무료."
+    ],
+    "zh_CN": [
+     "• 低配设备运行更流畅，设置中新增“性能模式”。",
+     "• 发热管理：设备发热时保持帧率稳定。",
+     "• 地图纹理优化；修复治国中打开突击界面时的卡顿。",
+     "• 平衡调整：新增“非常困难”难度，普通难度略有提升。",
+     "• 主菜单新增 Discord 按钮：加入我们的官方社区。",
+     "• “黑霍乱：第二波”12月23日开启，所有人免费。"
+    ],
+    "zh_TW": [
+     "• 低階裝置執行更流暢，設定中新增「效能模式」。",
+     "• 發熱管理：裝置發熱時維持幀率穩定。",
+     "• 地圖材質優化；修正治國中開啟突擊畫面時的卡頓。",
+     "• 平衡調整：新增「非常困難」難度，普通難度略有提升。",
+     "• 主選單新增 Discord 按鈕：加入我們的官方社群。",
+     "• 「黑霍亂：第二波」12月23日開啟，所有人免費。"
+    ],
+    "ru": [
+     "• Плавнее на слабых устройствах; новый «Режим производительности» в Настройках.",
+     "• Управление нагревом: частота кадров стабильна, даже когда устройство греется.",
+     "• Улучшены текстуры карты; нет подтормаживания при открытии экрана «Штурм» в режиме «Держава».",
+     "• Баланс: новая сложность «Очень сложная», «Обычная» стала немного труднее.",
+     "• Кнопка Discord в главном меню: вступайте в наше официальное сообщество.",
+     "• «Чёрная холера: Вторая волна» стартует 23 декабря, бесплатно для всех."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.7"
+   ],
+   "gorsel": "assets/img/haber/2026-12-20-guncelleme-2-3-7-847241.jpg",
+   "eklendi": "2026-12-20T12:11:35.844322Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-19-discord-sunucusu": {
    "id": "2026-12-19-discord-sunucusu",
    "tarih": "2026-12-19",

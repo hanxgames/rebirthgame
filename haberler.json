@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-19T17:02:26Z",
+ "guncelleme": "2026-12-20T12:11:35Z",
  "haberler": [
   {
    "id": "2026-12-19-discord-sunucusu",
@@ -529,6 +529,157 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-20-guncelleme-2-3-7",
+   "tarih": "2026-12-20",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.7",
+   "baslik": {
+    "tr": "Sürüm 2.3.7: daha akıcı oyun ve denge güncellemesi",
+    "en": "Version 2.3.7: smoother play and a balance update",
+    "es": "Versión 2.3.7: juego más fluido y ajuste de equilibrio",
+    "pt_BR": "Versão 2.3.7: jogo mais fluido e ajuste de balanceamento",
+    "de": "Version 2.3.7: flüssigeres Spiel und Balance-Update",
+    "fr": "Version 2.3.7 : jeu plus fluide et rééquilibrage",
+    "id": "Versi 2.3.7: permainan lebih lancar dan pembaruan keseimbangan",
+    "ja": "バージョン2.3.7：より快適なプレイとバランス調整",
+    "ko": "버전 2.3.7: 더 부드러운 플레이와 밸런스 업데이트",
+    "zh_CN": "版本 2.3.7：更流畅的游戏与平衡调整",
+    "zh_TW": "版本 2.3.7：更流暢的遊戲與平衡調整",
+    "ru": "Версия 2.3.7: плавнее игра и обновление баланса"
+   },
+   "ozet": {
+    "tr": "Zayıf cihazlarda daha akıcı oyun; Ayarlar'da yeni Performans kipi. Isınma yönetimi: cihaz ısındığında kare hızı dengede kalır.",
+    "en": "Smoother gameplay on low-end devices, plus a new Performance mode in Settings. Heat management keeps the frame rate steady when your device warms up.",
+    "es": "Más fluidez en dispositivos modestos y nuevo Modo rendimiento en Ajustes. Gestión térmica: la tasa de fotogramas se mantiene estable cuando el dispositivo se calienta.",
+    "pt_BR": "Jogo mais fluido em aparelhos mais fracos e novo Modo desempenho nas Configurações. Gerenciamento térmico mantém a taxa de quadros estável quando o aparelho esquenta.",
+    "de": "Flüssigeres Spiel auf schwächeren Geräten, neuer Leistungsmodus in den Einstellungen. Wärmemanagement hält die Bildrate stabil, wenn das Gerät warm wird.",
+    "fr": "Plus fluide sur appareils modestes, nouveau Mode performance dans les Paramètres. Gestion thermique : la fréquence d'images reste stable quand l'appareil chauffe.",
+    "id": "Permainan lebih lancar di perangkat kelas bawah, plus Mode performa baru di Pengaturan. Manajemen panas menjaga frame rate tetap stabil saat perangkat menghangat.",
+    "ja": "低スペック端末でより快適に。設定に新しい「パフォーマンスモード」を追加。 発熱管理：端末が熱くなってもフレームレートを安定維持。",
+    "ko": "저사양 기기에서 더 부드러운 플레이, 설정에 새 \"성능 모드\" 추가. 발열 관리: 기기가 뜨거워져도 프레임 속도를 안정적으로 유지합니다.",
+    "zh_CN": "低配设备运行更流畅，设置中新增“性能模式”。 发热管理：设备发热时保持帧率稳定。",
+    "zh_TW": "低階裝置執行更流暢，設定中新增「效能模式」。 發熱管理：裝置發熱時維持幀率穩定。",
+    "ru": "Плавнее на слабых устройствах; новый «Режим производительности» в Настройках. Управление нагревом: частота кадров стабильна, даже когда устройство греется."
+   },
+   "metin": {
+    "tr": [
+     "• Zayıf cihazlarda daha akıcı oyun; Ayarlar'da yeni Performans kipi.",
+     "• Isınma yönetimi: cihaz ısındığında kare hızı dengede kalır.",
+     "• Harita dokularında iyileştirme; Sefer'de Taarruz ekranı açılırken takılma giderildi.",
+     "• Denge güncellemesi: yeni \"Çok Zor\" düzeyi, Normal biraz daha zorlu.",
+     "• Ana menüde Discord düğmesi: resmî topluluğumuza katılın.",
+     "• \"Kara Kolera: İkinci Dalga\" 23 Aralık'ta başlıyor, herkese ücretsiz."
+    ],
+    "en": [
+     "• Smoother gameplay on low-end devices, plus a new Performance mode in Settings.",
+     "• Heat management keeps the frame rate steady when your device warms up.",
+     "• Improved map textures; no more stutter when opening the Assault screen in Statecraft.",
+     "• Balance update: new \"Very Hard\" difficulty, Normal is a bit tougher.",
+     "• Discord button on the main menu: join our official community.",
+     "• \"Black Cholera: Second Wave\" starts December 23, free for everyone."
+    ],
+    "es": [
+     "• Más fluidez en dispositivos modestos y nuevo Modo rendimiento en Ajustes.",
+     "• Gestión térmica: la tasa de fotogramas se mantiene estable cuando el dispositivo se calienta.",
+     "• Texturas de mapa mejoradas; sin tirones al abrir Asalto en Estadista.",
+     "• Ajuste de equilibrio: nueva dificultad «Muy difícil», Normal es algo más exigente.",
+     "• Botón de Discord en el menú principal: únete a nuestra comunidad oficial.",
+     "• «Cólera Negro: Segunda Ola» empieza el 23 de diciembre, gratis para todos."
+    ],
+    "pt_BR": [
+     "• Jogo mais fluido em aparelhos mais fracos e novo Modo desempenho nas Configurações.",
+     "• Gerenciamento térmico mantém a taxa de quadros estável quando o aparelho esquenta.",
+     "• Texturas do mapa melhoradas; sem travadas ao abrir a tela de Ofensiva em Estadista.",
+     "• Balanceamento: nova dificuldade \"Muito difícil\", Normal ficou um pouco mais desafiador.",
+     "• Botão do Discord no menu principal: entre na nossa comunidade oficial.",
+     "• \"Cólera Negra: Segunda Onda\" começa em 23 de dezembro, grátis para todos."
+    ],
+    "de": [
+     "• Flüssigeres Spiel auf schwächeren Geräten, neuer Leistungsmodus in den Einstellungen.",
+     "• Wärmemanagement hält die Bildrate stabil, wenn das Gerät warm wird.",
+     "• Bessere Kartentexturen; kein Ruckeln mehr beim Öffnen des Angriff-Bildschirms in Staatskunst.",
+     "• Balance-Update: neuer Schwierigkeitsgrad „Sehr schwer“, Normal ist etwas fordernder.",
+     "• Discord-Button im Hauptmenü: Tritt unserer offiziellen Community bei.",
+     "• „Schwarze Cholera: Zweite Welle“ startet am 23. Dezember, kostenlos für alle."
+    ],
+    "fr": [
+     "• Plus fluide sur appareils modestes, nouveau Mode performance dans les Paramètres.",
+     "• Gestion thermique : la fréquence d'images reste stable quand l'appareil chauffe.",
+     "• Textures de carte améliorées ; plus de saccade à l'ouverture d'Assaut dans Gouverner.",
+     "• Équilibrage : nouvelle difficulté « Très difficile », Normal un peu plus exigeant.",
+     "• Bouton Discord dans le menu principal : rejoignez notre communauté officielle.",
+     "• « Choléra noir : Seconde Vague » commence le 23 décembre, gratuit pour tous."
+    ],
+    "id": [
+     "• Permainan lebih lancar di perangkat kelas bawah, plus Mode performa baru di Pengaturan.",
+     "• Manajemen panas menjaga frame rate tetap stabil saat perangkat menghangat.",
+     "• Tekstur peta lebih baik; tidak ada lagi tersendat saat membuka layar Serbu di Negarawan.",
+     "• Pembaruan keseimbangan: tingkat \"Sangat Sulit\" baru, Normal sedikit lebih menantang.",
+     "• Tombol Discord di menu utama: gabung komunitas resmi kami.",
+     "• \"Kolera Hitam: Gelombang Kedua\" dimulai 23 Desember, gratis untuk semua."
+    ],
+    "ja": [
+     "• 低スペック端末でより快適に。設定に新しい「パフォーマンスモード」を追加。",
+     "• 発熱管理：端末が熱くなってもフレームレートを安定維持。",
+     "• マップのテクスチャを改善。国家経営の攻撃画面を開く際のカクつきを解消。",
+     "• バランス調整：新難易度「とても難しい」追加、普通は少し手ごわく。",
+     "• メインメニューにDiscordボタン：公式コミュニティに参加しよう。",
+     "• 「黒コレラ:第二波」は12月23日開始、全員無料。"
+    ],
+    "ko": [
+     "• 저사양 기기에서 더 부드러운 플레이, 설정에 새 \"성능 모드\" 추가.",
+     "• 발열 관리: 기기가 뜨거워져도 프레임 속도를 안정적으로 유지합니다.",
+     "• 지도 텍스처 개선, 국가 경영의 공격 화면을 열 때 끊김 해결.",
+     "• 밸런스 업데이트: 새 난이도 \"매우 어려움\", 보통 난이도가 조금 더 어려워졌습니다.",
+     "• 메인 메뉴에 Discord 버튼: 공식 커뮤니티에 참여하세요.",
+     "• \"흑콜레라: 제2파\"가 12월 23일 시작, 모두 무료."
+    ],
+    "zh_CN": [
+     "• 低配设备运行更流畅，设置中新增“性能模式”。",
+     "• 发热管理：设备发热时保持帧率稳定。",
+     "• 地图纹理优化；修复治国中打开突击界面时的卡顿。",
+     "• 平衡调整：新增“非常困难”难度，普通难度略有提升。",
+     "• 主菜单新增 Discord 按钮：加入我们的官方社区。",
+     "• “黑霍乱：第二波”12月23日开启，所有人免费。"
+    ],
+    "zh_TW": [
+     "• 低階裝置執行更流暢，設定中新增「效能模式」。",
+     "• 發熱管理：裝置發熱時維持幀率穩定。",
+     "• 地圖材質優化；修正治國中開啟突擊畫面時的卡頓。",
+     "• 平衡調整：新增「非常困難」難度，普通難度略有提升。",
+     "• 主選單新增 Discord 按鈕：加入我們的官方社群。",
+     "• 「黑霍亂：第二波」12月23日開啟，所有人免費。"
+    ],
+    "ru": [
+     "• Плавнее на слабых устройствах; новый «Режим производительности» в Настройках.",
+     "• Управление нагревом: частота кадров стабильна, даже когда устройство греется.",
+     "• Улучшены текстуры карты; нет подтормаживания при открытии экрана «Штурм» в режиме «Держава».",
+     "• Баланс: новая сложность «Очень сложная», «Обычная» стала немного труднее.",
+     "• Кнопка Discord в главном меню: вступайте в наше официальное сообщество.",
+     "• «Чёрная холера: Вторая волна» стартует 23 декабря, бесплатно для всех."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.7"
+   ],
+   "gorsel": "assets/img/haber/2026-12-20-guncelleme-2-3-7-847241.jpg",
+   "eklendi": "2026-12-20T12:11:35.844322Z"
+  },
+  {
    "id": "2026-12-07-guncelleme-2-3-4",
    "tarih": "2026-12-07",
    "etiket": {
@@ -889,72 +1040,6 @@
    ],
    "gorsel": "assets/img/haber/2026-11-12-surum-2-2-7-5e0956.jpg",
    "eklendi": "2026-11-12T18:30:10.200141Z"
-  },
-  {
-   "id": "2026-11-11-surum-2-2-6",
-   "tarih": "2026-11-11",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新"
-   },
-   "surum": "2.2.6",
-   "baslik": {
-    "tr": "Sürüm 2.2.6: kukla devletler ve Dünya Uzlaşı Asamblesi",
-    "en": "Version 2.2.6: Puppet states and the World Concord Assembly",
-    "es": "Versión 2.2.6: estados títere y la Asamblea Mundial de la Concordia",
-    "pt_BR": "Versão 2.2.6: estados fantoches e a Assembleia Mundial da Concórdia",
-    "de": "Version 2.2.6: Marionettenstaaten und die Weltversammlung der Eintracht",
-    "fr": "Version 2.2.6 : États fantoches et Assemblée mondiale de la Concorde",
-    "id": "Versi 2.2.6: negara boneka dan Majelis Kerukunan Dunia",
-    "ja": "バージョン2.2.6：傀儡国家と世界協和総会",
-    "ko": "버전 2.2.6: 괴뢰국과 세계 화합 총회",
-    "zh_CN": "2.2.6版：傀儡国与世界协和大会",
-    "zh_TW": "2.2.6版：傀儡國與世界協和大會"
-   },
-   "ozet": {
-    "tr": "Sefer'de fethedilen topraklar askerî, sivil ya da özerk yönetiliyor, kukla devletler kurulabiliyor; Dünya Uzlaşı Asamblesi büyük krizlerde toplanıyor.",
-    "en": "In Statecraft, conquered lands get military, civil or autonomous rule, puppet states can be set up, and the World Concord Assembly meets in major crises.",
-    "es": "En Estadista, las tierras conquistadas tienen gobierno militar, civil o autónomo, puedes crear estados títere y la Asamblea Mundial de la Concordia se reúne en las grandes crisis.",
-    "pt_BR": "No Estadista, terras conquistadas têm governo militar, civil ou autônomo, é possível criar estados fantoches e a Assembleia Mundial da Concórdia se reúne nas grandes crises.",
-    "de": "In Staatskunst erhalten eroberte Gebiete Militär-, Zivil- oder Selbstverwaltung, Marionettenstaaten lassen sich errichten und die Weltversammlung der Eintracht tagt in großen Krisen.",
-    "fr": "Dans Gouverner, les terres conquises ont une administration militaire, civile ou autonome, on peut créer des États fantoches et l'Assemblée mondiale de la Concorde se réunit lors des grandes crises.",
-    "id": "Di Negarawan, wilayah taklukan bisa diperintah secara militer, sipil, atau otonom, negara boneka bisa dibentuk, dan Majelis Kerukunan Dunia bersidang saat krisis besar.",
-    "ja": "国家経営で征服地を軍政・民政・自治で統治し、傀儡国家を樹立できるように。大きな危機には世界協和総会が開かれます。",
-    "ko": "국가 경영에서 점령지를 군정·민정·자치로 다스리고 괴뢰국을 세울 수 있습니다. 큰 위기에는 세계 화합 총회가 열립니다.",
-    "zh_CN": "治国中，征服的领土可实行军政、民政或自治管理，还能建立傀儡国；重大危机时世界协和大会将召开。",
-    "zh_TW": "治國中，征服的領土可實行軍政、民政或自治管理，還能建立傀儡國；重大危機時世界協和大會將召開。"
-   },
-   "metin": {
-    "tr": [
-     "2.2.6 Google Play'de yayında! Bu sürüm Sefer'e (Beta) işgal yönetimi, kukla devletler ve küresel bir meclis getiriyor.",
-     "• İşgal yönetimi: fethettiğin bölgeyi askerî, sivil ya da özerk yönet; her biri direnişi, uyumu, geliri ve itibarı farklı etkiler. Yeniden inşa, ekonomiyi canlandırma ve kaynak işletmesi projeleri.",
-     "• Kukla devletler: barış masasında ya da ilhak ettiğin ülkeyi yeniden kurarak kukla hükümet, himaye ya da bağlı ortaklık. Haraç, ortak oy ve savaşlar; ama bağımsızlık baskısı birikirse isyan.",
-     "• Dünya Uzlaşı Asamblesi: kıta ülkeleri ve dört uzak güç büyük krizlerde toplanır. Küresel ateşkes, yaptırım ve ambargo, barış gücü ve yeniden inşa fonu kararları; olağanüstü oturum çağırıp oy toplayabilirsin.",
-     "• Ayrıca: dört yeni rehber ipucu, askerî kılavuzda üç yeni sayfa, beş yeni başarım; Sefer'in 37 başarımı artık Play Games'te. Yeni Türkçe ve İngilizce seslendirmeler, daha akıllı yapay zekâ (ticaret, savunma sanayii, kukla yönetimi), aylık raporda dış ticaret satırı."
-    ],
-    "en": [
-     "2.2.6 is out now on Google Play! This update brings occupation rule, puppet states and a global assembly to Statecraft (Beta).",
-     "• Occupation rule: govern conquered regions under military, civil or autonomous rule; each affects resistance, integration, income and prestige differently. Reconstruction, economic revival and resource projects.",
-     "• Puppet states: at the peace table, or by re-establishing a country you annexed, set up a puppet government, a protectorate or a client state. Tribute, shared votes and wars; but if independence pressure builds up, rebellion.",
-     "• World Concord Assembly: the continent's nations and four distant powers meet in major crises. Global ceasefires, sanctions and embargoes, peacekeepers and reconstruction funds; you can call an emergency session and lobby for votes.",
-     "• Also: four new guide tips, three new military handbook pages, five new achievements; all 37 Statecraft achievements are now on Play Games. New English and Turkish voice lines, smarter AI (trade, defense industry, puppet management) and a foreign trade line in the monthly report."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios"
-   ],
-   "gorsel": "assets/img/haber/2026-11-11-surum-2-2-6-7f0809.jpg",
-   "eklendi": "2026-11-11T05:24:56.672560Z"
   }
  ]
 }
