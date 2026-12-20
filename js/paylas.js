@@ -15,6 +15,8 @@
       ipucuMasa: "Görseli indir; Instagram, TikTok ya da YouTube'da hikâye veya gönderi olarak paylaş. Bağlantıyı da yanına ekleyebilirsin.",
       baglanti: "Bağlantıyla paylaş", diger: "Diğer uygulamalar", tamami: "Haberin tamamı", ucretsiz: "Google Play'de ücretsiz",
       metin: "Metni kopyala", metinTamam: "Kopyalandı", metinHata: "Kopyalanamadı",
+      rdB: "Reddit gönderisi", rdBaslik: "Başlığı kopyala", rdMetin: "Gönderi metnini kopyala", rdAc: "r/ReBirthSocial'da aç",
+      rdIpucu: "Başlığı ve metni kopyala, Reddit'te Metin gönderisine yapıştır; görseli de ekleyebilirsin. Metin Reddit biçimindedir (başlıklar, maddeler, bağlantı).",
       dosya: { hikaye: "hikaye", gonderi: "gonderi" }
     },
     en: {
@@ -24,6 +26,8 @@
       ipucuMasa: "Download the image and share it as a story or post on Instagram, TikTok or YouTube. You can add the link too.",
       baglanti: "Share the link", diger: "More apps", tamami: "Read more at", ucretsiz: "Free on Google Play",
       metin: "Copy text", metinTamam: "Copied", metinHata: "Couldn't copy",
+      rdB: "Reddit post", rdBaslik: "Copy title", rdMetin: "Copy post text", rdAc: "Open r/ReBirthSocial",
+      rdIpucu: "Copy the title and text, then paste them into a Reddit text post; you can attach the image too. The text is Reddit-formatted (headings, lists, link).",
       dosya: { hikaye: "story", gonderi: "post" }
     },
     es: {
@@ -379,6 +383,25 @@
       satir.appendChild(dg);
     }
     bag.appendChild(satir); kutu.appendChild(bag);
+    if (k.reddit) {   // rehberler: Reddit metin gönderisi (Markdown; tools/statik.py üretir)
+      var te = function (a) { return t[a] || Y.en[a]; };
+      var rd = el("div", "pay-links");
+      rd.appendChild(el("span", "pay-links__t", te("rdB")));
+      var rs = el("div", "pay-links__row");
+      [["rdBaslik", function () { return baslik; }], ["rdMetin", function () { return metin(k.reddit, dil); }]].forEach(function (x) {
+        var d = el("button", "pay-link", te(x[0])); d.type = "button";
+        d.addEventListener("click", function () {
+          panoya(x[1]()).then(function () { d.textContent = t.metinTamam; }, function () { d.textContent = t.metinHata; })
+            .then(function () { setTimeout(function () { d.textContent = te(x[0]); }, 1800); });
+        });
+        rs.appendChild(d);
+      });
+      var ra = el("a", "pay-link", te("rdAc"));
+      ra.href = "https://www.reddit.com/r/ReBirthSocial/submit?type=TEXT&title=" + e(baslik); ra.target = "_blank"; ra.rel = "noopener";
+      rs.appendChild(ra);
+      rd.appendChild(rs); rd.appendChild(el("p", "pay-ipucu", te("rdIpucu")));
+      kutu.appendChild(rd);
+    }
     ov.appendChild(kutu); document.body.appendChild(ov);
     document.documentElement.classList.add("pay-acik");
 

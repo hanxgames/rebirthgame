@@ -496,6 +496,47 @@ def haber_sayfalari(akis=None):
     return degisen, sitemap
 
 
+REDDIT_SON = {"tr": ("Rehberin tamamı (görsellerle)", "ReBirth Google Play ve App Store'da ücretsiz."),
+              "en": ("Full guide with images", "ReBirth is free on Google Play and the App Store.")}
+
+
+def reddit_metni(d, dil, url):
+    """Reddit metin gönderisi (Markdown): özet, bölüm başlıkları, maddeler, sonda sitedeki rehberin bağlantısı"""
+    out = ["*%s*" % d["ozet"]]
+    for b in d["bolumler"]:
+        out.append("## %s" % b["h"])
+        ul = []
+        for x in b["metin"]:
+            if re.match(r"^•\s*", x):
+                ul.append("- " + re.sub(r"^•\s*", "", x))
+                continue
+            if ul:
+                out.append("\n".join(ul))
+                ul = []
+            out.append(x)
+        if ul:
+            out.append("\n".join(ul))
+    son = REDDIT_SON[dil]
+    out.append("---")
+    out.append("**%s:** %s  \n%s" % (son[0], url, son[1]))
+    return "\n\n".join(out)
+
+
+def rehber_paylas(r, d, dil, url):
+    """paylaşım penceresinin kaydı (js/rehber.js → js/paylas.js), sayfaya JSON olarak gömülür"""
+    satirlar = []
+    for b in d["bolumler"]:
+        satirlar.append(b["h"])
+        satirlar.extend(b["metin"])
+    k = {"id": "rehber-" + r["kimlik"], "tarih": r["tarih"], "gorsel": r["gorsel"], "url": url,
+         "etiket": {dil: MET[dil]["rehber"]}, "baslik": {dil: d["baslik"]}, "ozet": {dil: d["ozet"]},
+         "metin": {dil: satirlar}, "reddit": {dil: reddit_metni(d, dil, url)},
+         "pencere": "Rehberi paylaş" if dil == "tr" else "Share this guide"}
+    js = json.dumps(k, ensure_ascii=False).replace("</", "<\\/")
+    return ('<script type="application/json" id="rehber-veri">%s</script>\n'
+            '<script src="js/paylas.js?v=6"></script>\n<script src="js/rehber.js?v=1"></script>') % js
+
+
 def rehber_sayfalari():
     veri = json.loads(oku(REHBER))["rehberler"]
     sitemap, degisen = [], []
@@ -508,6 +549,7 @@ def rehber_sayfalari():
             url = SITE + "/" + yol
             parcalar = ['<img class="art-img" src="%s" alt="%s" width="1280" height="720">' % (e(r["gorsel"]), e(d["baslik"])),
                         '<p class="art-lead">%s</p>' % e(d["ozet"]),
+                        '<div class="news-acts" id="rehber-paylas"></div>',
                         '<nav class="art-toc" aria-label="%s"><b>%s</b><ol>' % (e(m["icindekiler"]), e(m["icindekiler"]))]
             for i, b in enumerate(d["bolumler"], 1):
                 parcalar.append('<li><a href="/%s#b%d">%s</a></li>' % (yol, i, e(b["h"])))
@@ -519,6 +561,7 @@ def rehber_sayfalari():
             parcalar.append("<h2>%s</h2>" % e(m["diger_rehber"]))
             parcalar.append(kart_listesi([("%s/%s/" % (Y["rehber"], x[dil]["adres"]), x[dil]["baslik"], x[dil]["ozet"], x["gorsel"], None, None)
                                           for x in digerleri], dil))
+            parcalar.append(rehber_paylas(r, d, dil, url))
             ld = makale_ld("Article", dil, url, d["baslik"], d["ozet"], r["gorsel"], r["tarih"])
             s = sayfa(dil, yol, alt, "rehber", d["baslik"], d["ozet"], r["gorsel"], ld,
                       "%s · %s" % (e(m["rehber"]), e(tarih_metni(r["tarih"], dil))), d["baslik"], e(m["rehberler"]) + " · ReBirth",
