@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-20T12:11:35Z",
+ "guncelleme": "2026-12-20T22:36:00Z",
  "haberler": [
   {
    "id": "2026-12-19-discord-sunucusu",
@@ -674,7 +674,7 @@
    },
    "platform": [
     "android",
-    "ios>=2.3.7"
+    "ios"
    ],
    "gorsel": "assets/img/haber/2026-12-20-guncelleme-2-3-7-847241.jpg",
    "eklendi": "2026-12-20T12:11:35.844322Z"
