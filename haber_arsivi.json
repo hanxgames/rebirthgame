@@ -1,6 +1,134 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-21-guncelleme-2-3-8": {
+   "id": "2026-12-21-guncelleme-2-3-8",
+   "tarih": "2026-12-21",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление"
+   },
+   "surum": "2.3.8",
+   "baslik": {
+    "tr": "Sürüm 2.3.8: Arapça ve Lehçe, yeni başarımlar",
+    "en": "Version 2.3.8: Arabic and Polish, new achievements",
+    "es": "Versión 2.3.8: árabe y polaco, nuevos logros",
+    "pt_BR": "Versão 2.3.8: árabe e polonês, novas conquistas",
+    "de": "Version 2.3.8: Arabisch und Polnisch, neue Erfolge",
+    "fr": "Version 2.3.8 : arabe et polonais, nouveaux succès",
+    "id": "Versi 2.3.8: bahasa Arab dan Polandia, pencapaian baru",
+    "ja": "バージョン2.3.8：アラビア語とポーランド語、新しい実績",
+    "ko": "버전 2.3.8: 아랍어와 폴란드어, 새 업적",
+    "zh_CN": "版本 2.3.8：阿拉伯语与波兰语，新增成就",
+    "zh_TW": "版本 2.3.8：阿拉伯語與波蘭語，新增成就",
+    "ru": "Версия 2.3.8: арабский и польский, новые достижения"
+   },
+   "ozet": {
+    "tr": "İki yeni dil: Arapça ve Lehçe. ReBirth artık 14 dilde. 9 yeni Google Play Games başarımı: Çok Zor'da zafer, S derecesi, Gölge Cephesi, Çok Oyunculu ve daha fazlası.",
+    "en": "Two new languages: Arabic and Polish. ReBirth is now in 14 languages. 9 new Google Play Games achievements: win on Very Hard, earn an S rank, triumph in Shadow Front, Multiplayer and more.",
+    "es": "Dos idiomas nuevos: árabe y polaco. ReBirth ya está en 14 idiomas. 9 logros nuevos de Google Play Games: gana en «Muy difícil», consigue rango S, triunfa en Frente Sombra, Multijugador y más.",
+    "pt_BR": "Dois novos idiomas: árabe e polonês. ReBirth agora está em 14 idiomas. 9 novas conquistas do Google Play Games: vença no Muito difícil, ganhe nota S, triunfe na Frente Sombria, no Multijogador e mais.",
+    "de": "Zwei neue Sprachen: Arabisch und Polnisch. ReBirth gibt es jetzt in 14 Sprachen. 9 neue Google Play Games-Erfolge: Sieg auf „Sehr schwer“, S-Rang, Schattenfront, Mehrspieler und mehr.",
+    "fr": "Deux nouvelles langues : arabe et polonais. ReBirth est désormais disponible en 14 langues. 9 nouveaux succès Google Play Games : victoire en Très difficile, rang S, Front de l'Ombre, Multijoueur et plus.",
+    "id": "Dua bahasa baru: Arab dan Polandia. ReBirth kini tersedia dalam 14 bahasa. 9 pencapaian Google Play Games baru: menang di Sangat Sulit, raih peringkat S, berjaya di Front Bayangan, Multipemain, dan lainnya.",
+    "ja": "新言語:アラビア語とポーランド語を追加。ReBirthは14言語に対応しました。 Google Play Gamesの実績を9つ追加:「とても難しい」での勝利、Sランク、影の戦線、マルチプレイなど。",
+    "ko": "새 언어 2종: 아랍어와 폴란드어. ReBirth가 이제 14개 언어를 지원합니다. Google Play 게임즈 업적 9개 추가: '매우 어려움' 승리, S 등급, 그림자 전선, 멀티플레이 등.",
+    "zh_CN": "新增两种语言：阿拉伯语和波兰语。ReBirth 现已支持 14 种语言。 新增 9 个 Google Play 游戏成就：在“非常困难”中获胜、获得 S 评级、暗影阵线、多人对战等。",
+    "zh_TW": "新增兩種語言：阿拉伯語和波蘭語。ReBirth 現已支援 14 種語言。 新增 9 個 Google Play 遊戲成就：在「非常困難」中獲勝、獲得 S 評級、暗影陣線、多人對戰等。",
+    "ru": "Два новых языка: арабский и польский. ReBirth теперь доступна на 14 языках. 9 новых достижений Google Play Игр: победа на сложности «Очень сложная», ранг S, «Теневой фронт», мультиплеер и другие."
+   },
+   "metin": {
+    "tr": [
+     "• İki yeni dil: Arapça ve Lehçe. ReBirth artık 14 dilde.",
+     "• 9 yeni Google Play Games başarımı: Çok Zor'da zafer, S derecesi, Gölge Cephesi, Çok Oyunculu ve daha fazlası.",
+     "• Karar koruması: Sefer'de kendiliğinden açılan karar kartlarında yanlış dokunuşla seçim yapılmaz. Süresini Ayarlar'dan seçin.",
+     "• \"Kara Kolera: İkinci Dalga\" 23 Aralık'ta başlıyor, herkese ücretsiz."
+    ],
+    "en": [
+     "• Two new languages: Arabic and Polish. ReBirth is now in 14 languages.",
+     "• 9 new Google Play Games achievements: win on Very Hard, earn an S rank, triumph in Shadow Front, Multiplayer and more.",
+     "• Decision guard: pop-up decision cards in Statecraft can no longer be tapped by accident. Choose its length in Settings.",
+     "• \"Black Cholera: Second Wave\" starts December 23, free for everyone."
+    ],
+    "es": [
+     "• Dos idiomas nuevos: árabe y polaco. ReBirth ya está en 14 idiomas.",
+     "• 9 logros nuevos de Google Play Games: gana en «Muy difícil», consigue rango S, triunfa en Frente Sombra, Multijugador y más.",
+     "• Protección de decisiones: las cartas de decisión que aparecen en Estadista ya no se pulsan por error. Elige su duración en Ajustes.",
+     "• «Cólera Negro: Segunda Ola» comienza el 23 de diciembre, gratis para todos."
+    ],
+    "pt_BR": [
+     "• Dois novos idiomas: árabe e polonês. ReBirth agora está em 14 idiomas.",
+     "• 9 novas conquistas do Google Play Games: vença no Muito difícil, ganhe nota S, triunfe na Frente Sombria, no Multijogador e mais.",
+     "• Proteção de decisões: cartas de decisão que surgem no Estadista não são mais tocadas por engano. Escolha a duração em Configurações.",
+     "• \"Cólera Negra: Segunda Onda\" começa em 23 de dezembro, grátis para todos."
+    ],
+    "de": [
+     "• Zwei neue Sprachen: Arabisch und Polnisch. ReBirth gibt es jetzt in 14 Sprachen.",
+     "• 9 neue Google Play Games-Erfolge: Sieg auf „Sehr schwer“, S-Rang, Schattenfront, Mehrspieler und mehr.",
+     "• Entscheidungsschutz: Aufpoppende Entscheidungskarten in Staatskunst lassen sich nicht mehr versehentlich antippen. Dauer in den Einstellungen wählbar.",
+     "• „Schwarze Cholera: Zweite Welle“ startet am 23. Dezember, kostenlos für alle."
+    ],
+    "fr": [
+     "• Deux nouvelles langues : arabe et polonais. ReBirth est désormais disponible en 14 langues.",
+     "• 9 nouveaux succès Google Play Games : victoire en Très difficile, rang S, Front de l'Ombre, Multijoueur et plus.",
+     "• Protection des choix : les cartes de décision qui s'ouvrent dans Gouverner ne peuvent plus être touchées par erreur. Durée réglable dans les Paramètres.",
+     "• « Choléra noir : Seconde Vague » commence le 23 décembre, gratuit pour tous."
+    ],
+    "id": [
+     "• Dua bahasa baru: Arab dan Polandia. ReBirth kini tersedia dalam 14 bahasa.",
+     "• 9 pencapaian Google Play Games baru: menang di Sangat Sulit, raih peringkat S, berjaya di Front Bayangan, Multipemain, dan lainnya.",
+     "• Perlindungan keputusan: kartu keputusan yang muncul di Negarawan tidak lagi tersentuh tanpa sengaja. Atur durasinya di Pengaturan.",
+     "• \"Kolera Hitam: Gelombang Kedua\" dimulai 23 Desember, gratis untuk semua."
+    ],
+    "ja": [
+     "• 新言語:アラビア語とポーランド語を追加。ReBirthは14言語に対応しました。",
+     "• Google Play Gamesの実績を9つ追加:「とても難しい」での勝利、Sランク、影の戦線、マルチプレイなど。",
+     "• 決定ガード:国家経営で自動的に開く決定カードを誤タップしなくなりました。長さは設定で選べます。",
+     "• 「黒コレラ:第二波」は12月23日開始、全員無料。"
+    ],
+    "ko": [
+     "• 새 언어 2종: 아랍어와 폴란드어. ReBirth가 이제 14개 언어를 지원합니다.",
+     "• Google Play 게임즈 업적 9개 추가: '매우 어려움' 승리, S 등급, 그림자 전선, 멀티플레이 등.",
+     "• 결정 보호: 국가 경영에서 저절로 열리는 결정 카드를 실수로 누르지 않습니다. 시간은 설정에서 고를 수 있습니다.",
+     "• \"흑콜레라: 제2파\"가 12월 23일 시작, 모두 무료."
+    ],
+    "zh_CN": [
+     "• 新增两种语言：阿拉伯语和波兰语。ReBirth 现已支持 14 种语言。",
+     "• 新增 9 个 Google Play 游戏成就：在“非常困难”中获胜、获得 S 评级、暗影阵线、多人对战等。",
+     "• 决策保护：治国中自动弹出的决策卡不会再被误触。可在设置中选择时长。",
+     "• “黑霍乱：第二波”12月23日开启，所有人免费。"
+    ],
+    "zh_TW": [
+     "• 新增兩種語言：阿拉伯語和波蘭語。ReBirth 現已支援 14 種語言。",
+     "• 新增 9 個 Google Play 遊戲成就：在「非常困難」中獲勝、獲得 S 評級、暗影陣線、多人對戰等。",
+     "• 決策保護：治國中自動彈出的決策卡不會再被誤觸。可在設定中選擇時長。",
+     "• 「黑霍亂：第二波」12月23日開啟，所有人免費。"
+    ],
+    "ru": [
+     "• Два новых языка: арабский и польский. ReBirth теперь доступна на 14 языках.",
+     "• 9 новых достижений Google Play Игр: победа на сложности «Очень сложная», ранг S, «Теневой фронт», мультиплеер и другие.",
+     "• Защита решений: всплывающие карточки решений в режиме «Держава» больше не нажимаются случайно. Длительность — в настройках.",
+     "• «Чёрная холера: Вторая волна» стартует 23 декабря, бесплатно для всех."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.8"
+   ],
+   "gorsel": "assets/img/haber/2026-12-21-guncelleme-2-3-8-1ba425.jpg",
+   "eklendi": "2026-12-21T18:08:01.193751Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-20-guncelleme-2-3-7": {
    "id": "2026-12-20-guncelleme-2-3-7",
    "tarih": "2026-12-20",
