@@ -1095,7 +1095,7 @@
      {
       "h": "Kuşatma ve birlik yerleştirme",
       "metin": [
-       "Savunma ekranında birliği seçip bir mevziye dokun ya da sürükleyip bırak. Mevziler Kule, Sur, Savunma hattı ve Merkez'dir; Otomatik yerleştir birlikleri senin yerine dağıtır. Başlat ile hücum başlar; ×1/×2 hız ve Duraklat elinin altındadır.",
+       "Savunma ekranında birliği seçip bir mevziye dokun ya da sürükleyip bırak. Mevziler Kule, Sur, Savunma hattı ve Merkez'dir; Otomatik yerleştir birlikleri senin yerine dağıtır. Başlat ile hücum başlar. Çatışma surda geçer ve oyun kamerayı oraya kendisi götürmez: boş zeminde sürükleyerek kamerayı saldırının geldiği sura kaydır, iki parmakla uzaklaş. ×1/×2 hız ve Duraklat elinin altındadır.",
        "• Toplan! kısa bir süre için hızlı ateş açtırır.",
        "• El bombası, İşaret fişeği ve Mayın sınırlıdır; Hendeği yak ile Ateş Hendeği tutuşur.",
        "• Birlikler: Karantina Piyadesi, Keskin Nişancı Timi, Alev Timi, Zırhlı Araç, Sıhhiye Timi ve Gönüllü Milis.",
@@ -1197,7 +1197,7 @@
      {
       "h": "The siege and placing units",
       "metin": [
-       "On the defense screen, select a unit and tap a position, or drag and drop it. Positions are Tower, Rampart, Defense line and Center; Auto-deploy places your units for you. Start begins the wave; ×1/×2 speed and Pause are at hand.",
+       "On the defense screen, select a unit and tap a position, or drag and drop it. Positions are Tower, Rampart, Defense line and Center; Auto-deploy places your units for you. Start begins the wave. The fighting happens at the walls and the game does not move the camera there for you: drag on empty ground to bring the attacked wall into view, and pinch to zoom out. ×1/×2 speed and Pause are at hand.",
        "• Rally! orders rapid fire for a short time.",
        "• Grenades, Flares and Mines are limited; Light the trench sets the Fire Trench ablaze.",
        "• Units: Quarantine Infantry, Sniper Team, Flamethrower Team, Armored Vehicle, Medic Team and Volunteer Militia.",
