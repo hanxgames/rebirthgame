@@ -1,8 +1,221 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-22T19:38:32Z",
+ "guncelleme": "2026-12-22T22:23:28Z",
  "haberler": [
+  {
+   "id": "2026-12-23-videolu-rehberler",
+   "tarih": "2026-12-23",
+   "etiket": {
+    "tr": "Rehber",
+    "en": "Guides",
+    "es": "Guías",
+    "pt_BR": "Guias",
+    "de": "Anleitungen",
+    "fr": "Guides",
+    "id": "Panduan",
+    "ja": "ガイド",
+    "ko": "가이드",
+    "zh_CN": "攻略",
+    "zh_TW": "攻略",
+    "ru": "Гайды",
+    "ar": "دليل",
+    "pl": "Poradniki"
+   },
+   "baslik": {
+    "tr": "Videolu rehberler yayında!",
+    "en": "Video guides are here!",
+    "es": "¡Ya están aquí las guías en vídeo!",
+    "pt_BR": "Os guias em vídeo chegaram!",
+    "de": "Die Video-Anleitungen sind da!",
+    "fr": "Les guides vidéo sont arrivés !",
+    "id": "Panduan video sudah hadir!",
+    "ja": "動画ガイド公開！",
+    "ko": "동영상 가이드가 나왔습니다!",
+    "zh_CN": "视频攻略上线！",
+    "zh_TW": "影片攻略上線！",
+    "ru": "Видеогайды уже на сайте!",
+    "ar": "أدلة الفيديو متاحة الآن!",
+    "pl": "Poradniki wideo już są!"
+   },
+   "ozet": {
+    "tr": "Rehberlerimize kısa videolar ekledik: ilk 5 dakikada yapılacak 3 şey, yavaş çalışan oyunu hızlandıran ayar ve Kara Kolera'da ilk geceyi atlatmak. Her biri 30 saniye!",
+    "en": "We've added short videos to our guides: 3 things to do in your first 5 minutes, the setting that helps a slow game, and surviving your first night in Black Cholera. 30 seconds each!",
+    "es": "Añadimos vídeos cortos a nuestras guías: 3 cosas que hacer en los primeros 5 minutos, el ajuste que ayuda si el juego va lento y cómo sobrevivir a la primera noche en Cólera Negro. ¡30 segundos cada uno!",
+    "pt_BR": "Adicionamos vídeos curtos aos nossos guias: 3 coisas para fazer nos primeiros 5 minutos, o ajuste que ajuda quando o jogo está lento e como sobreviver à primeira noite na Cólera Negra. 30 segundos cada!",
+    "de": "Unsere Anleitungen haben jetzt kurze Videos: 3 Dinge für deine ersten 5 Minuten, die Einstellung gegen Ruckeln und wie du die erste Nacht in Schwarze Cholera überstehst. Je 30 Sekunden!",
+    "fr": "Nos guides ont maintenant de courtes vidéos : 3 choses à faire dans les 5 premières minutes, le réglage à activer si le jeu est lent et comment survivre à la première nuit dans Choléra noir. 30 secondes chacune !",
+    "id": "Kami menambahkan video singkat ke panduan: 3 hal yang perlu dilakukan di 5 menit pertama, pengaturan untuk game yang lambat, dan cara bertahan di malam pertama Kolera Hitam. Masing-masing 30 detik!",
+    "ja": "ガイドに短い動画を追加しました：最初の5分でやるべき3つのこと、動作が重いときの設定、黒コレラの最初の夜の乗り切り方。どれも30秒です！",
+    "ko": "가이드에 짧은 동영상을 추가했습니다: 첫 5분에 할 일 3가지, 게임이 느릴 때 켜는 설정, 흑콜레라 첫날 밤 버티기. 각각 30초입니다!",
+    "zh_CN": "攻略中新增了短视频：开局5分钟要做的3件事、游戏运行缓慢时该打开的设置，以及如何撑过黑霍乱的第一夜。每个只要30秒！",
+    "zh_TW": "攻略中新增了短影片：開局5分鐘要做的3件事、遊戲執行緩慢時該開啟的設定，以及如何撐過黑霍亂的第一夜。每部只要30秒！",
+    "ru": "Мы добавили в гайды короткие видео: 3 дела на первые 5 минут, настройка для медленной игры и как пережить первую ночь в «Чёрной холере». Каждое по 30 секунд!",
+    "ar": "أضفنا مقاطع قصيرة إلى الأدلة: 3 أشياء تفعلها في أول 5 دقائق، والإعداد المفيد عندما تكون اللعبة بطيئة، وكيف تنجو من الليلة الأولى في الكوليرا السوداء. كل مقطع 30 ثانية!",
+    "pl": "Dodaliśmy do poradników krótkie filmy: 3 rzeczy na pierwsze 5 minut, ustawienie, które pomaga, gdy gra działa wolno, i jak przetrwać pierwszą noc w Czarnej Cholerze. Każdy trwa 30 sekund!"
+   },
+   "metin": {
+    "tr": [
+     "Sitemizdeki rehberlere kısa videolar ekledik. Her biri yaklaşık 30 saniye; izle, öğren, oyuna dön!",
+     "• İlk 5 dakikada yapılacak 3 şey: harekâtına doğru başla.",
+     "• Oyun yavaşsa bu ayarı aç: Performans kipi nerede ve nasıl açılır?",
+     "• Kara Kolera'da ilk gece: 5 adımda kampını kur ve sabahı gör.",
+     "Hangi konuda video görmek istersin? Topluluk sayfamızda bize yaz!",
+     "Rehberler: https://rebirthgame.tr/tr/rehber/"
+    ],
+    "en": [
+     "We've added short videos to the guides on our website. Each one is about 30 seconds: watch, learn and get back to the game!",
+     "• 3 things to do in your first 5 minutes: get your campaign off to a good start.",
+     "• Game running slow? Where to find Performance mode and how to turn it on.",
+     "• Your first night in Black Cholera: set up camp and make it to morning in 5 steps.",
+     "What should the next video be about? Tell us on our Community page!",
+     "Guides: https://rebirthgame.tr/en/guide/"
+    ],
+    "es": [
+     "Añadimos vídeos cortos a las guías de nuestra web. Cada uno dura unos 30 segundos: ¡mira, aprende y vuelve al juego!",
+     "• 3 cosas que hacer en los primeros 5 minutos: empieza bien tu campaña.",
+     "• ¿El juego va lento? Dónde está el Modo rendimiento y cómo activarlo.",
+     "• Tu primera noche en Cólera Negro: monta el campamento y llega al amanecer en 5 pasos.",
+     "¿De qué debería tratar el próximo vídeo? ¡Cuéntanoslo en la página de la Comunidad!",
+     "Guías: https://rebirthgame.tr/en/guide/"
+    ],
+    "pt_BR": [
+     "Adicionamos vídeos curtos aos guias do nosso site. Cada um tem cerca de 30 segundos: assista, aprenda e volte ao jogo!",
+     "• 3 coisas para fazer nos primeiros 5 minutos: comece bem a sua campanha.",
+     "• Jogo lento? Onde fica o Modo desempenho e como ativá-lo.",
+     "• Sua primeira noite na Cólera Negra: monte o acampamento e chegue ao amanhecer em 5 passos.",
+     "Sobre o que deve ser o próximo vídeo? Conte para a gente na página da Comunidade!",
+     "Guias: https://rebirthgame.tr/en/guide/"
+    ],
+    "de": [
+     "Die Anleitungen auf unserer Website haben jetzt kurze Videos. Jedes dauert etwa 30 Sekunden: ansehen, lernen, weiterspielen!",
+     "• 3 Dinge für deine ersten 5 Minuten: So startest du gut in deinen Einsatz.",
+     "• Läuft das Spiel langsam? Wo du den Leistungsmodus findest und einschaltest.",
+     "• Deine erste Nacht in Schwarze Cholera: In 5 Schritten Lager aufbauen und bis zum Morgen durchhalten.",
+     "Worum soll es im nächsten Video gehen? Schreib es uns auf der Community-Seite!",
+     "Anleitungen: https://rebirthgame.tr/en/guide/"
+    ],
+    "fr": [
+     "Nous avons ajouté de courtes vidéos aux guides de notre site. Environ 30 secondes chacune : regardez, apprenez et retournez jouer !",
+     "• 3 choses à faire dans les 5 premières minutes : prenez un bon départ dans votre campagne.",
+     "• Le jeu est lent ? Où trouver le Mode performance et comment l'activer.",
+     "• Votre première nuit dans Choléra noir : installez le camp et tenez jusqu'au matin en 5 étapes.",
+     "Quel sujet pour la prochaine vidéo ? Dites-le-nous sur la page Communauté !",
+     "Guides : https://rebirthgame.tr/en/guide/"
+    ],
+    "id": [
+     "Kami menambahkan video singkat ke panduan di situs kami. Masing-masing sekitar 30 detik: tonton, pelajari, lalu kembali bermain!",
+     "• 3 hal yang perlu dilakukan di 5 menit pertama: mulai operasimu dengan baik.",
+     "• Game terasa lambat? Di mana Mode performa dan cara mengaktifkannya.",
+     "• Malam pertamamu di Kolera Hitam: dirikan kamp dan bertahan sampai pagi dalam 5 langkah.",
+     "Video berikutnya sebaiknya tentang apa? Beri tahu kami di halaman Komunitas!",
+     "Panduan: https://rebirthgame.tr/en/guide/"
+    ],
+    "ja": [
+     "公式サイトのガイドに短い動画を追加しました。どれも約30秒。見て、覚えて、すぐゲームへ！",
+     "• 最初の5分でやるべき3つのこと：作戦を順調に始めよう。",
+     "• 動作が重いときは：パフォーマンスモードの場所とオンにする方法。",
+     "• 黒コレラの最初の夜：5つの手順でキャンプを設営し、朝を迎えよう。",
+     "次はどんな動画が見たいですか？コミュニティページで教えてください！",
+     "ガイド：https://rebirthgame.tr/en/guide/"
+    ],
+    "ko": [
+     "웹사이트 가이드에 짧은 동영상을 추가했습니다. 각각 약 30초입니다. 보고, 배우고, 다시 게임으로!",
+     "• 첫 5분에 할 일 3가지: 작전을 순조롭게 시작하세요.",
+     "• 게임이 느린가요? 성능 모드의 위치와 켜는 방법.",
+     "• 흑콜레라의 첫날 밤: 5단계로 캠프를 세우고 아침까지 버티세요.",
+     "다음 동영상은 어떤 주제가 좋을까요? 커뮤니티 페이지에서 알려 주세요!",
+     "가이드: https://rebirthgame.tr/en/guide/"
+    ],
+    "zh_CN": [
+     "官网攻略新增了短视频，每个约30秒。看完学会，马上回到游戏！",
+     "• 开局5分钟要做的3件事：为战役开个好头。",
+     "• 游戏运行缓慢？性能模式在哪里、如何打开。",
+     "• 黑霍乱的第一夜：5步建好营地，坚持到天亮。",
+     "下一个视频想看什么？到社区页面告诉我们吧！",
+     "攻略：https://rebirthgame.tr/en/guide/"
+    ],
+    "zh_TW": [
+     "官網攻略新增了短影片，每部約30秒。看完學會，馬上回到遊戲！",
+     "• 開局5分鐘要做的3件事：為戰役開個好頭。",
+     "• 遊戲執行緩慢？效能模式在哪裡、如何開啟。",
+     "• 黑霍亂的第一夜：5步建好營地，堅持到天亮。",
+     "下一部影片想看什麼？到社群頁面告訴我們吧！",
+     "攻略：https://rebirthgame.tr/en/guide/"
+    ],
+    "ru": [
+     "Мы добавили короткие видео в гайды на нашем сайте. Каждое длится около 30 секунд: посмотрите, запомните и возвращайтесь в игру!",
+     "• 3 дела на первые 5 минут: удачно начните свою кампанию.",
+     "• Игра тормозит? Где найти Режим производительности и как его включить.",
+     "• Первая ночь в «Чёрной холере»: разбейте лагерь и доживите до утра за 5 шагов.",
+     "О чём снять следующее видео? Напишите нам на странице сообщества!",
+     "Гайды: https://rebirthgame.tr/en/guide/"
+    ],
+    "ar": [
+     "أضفنا مقاطع فيديو قصيرة إلى الأدلة في موقعنا. مدة كل مقطع نحو 30 ثانية: شاهد وتعلّم ثم عد إلى اللعبة!",
+     "• 3 أشياء تفعلها في أول 5 دقائق: ابدأ حملتك بداية جيدة.",
+     "• هل اللعبة بطيئة؟ أين تجد وضع الأداء وكيف تشغّله.",
+     "• ليلتك الأولى في الكوليرا السوداء: أقم المخيم واصمد حتى الصباح في 5 خطوات.",
+     "ما موضوع الفيديو القادم الذي تريده؟ أخبرنا في صفحة المجتمع!",
+     "الأدلة: https://rebirthgame.tr/en/guide/"
+    ],
+    "pl": [
+     "Dodaliśmy krótkie filmy do poradników na naszej stronie. Każdy trwa około 30 sekund: obejrzyj, naucz się i wracaj do gry!",
+     "• 3 rzeczy na pierwsze 5 minut: dobrze zacznij swoją kampanię.",
+     "• Gra działa wolno? Gdzie znaleźć Tryb wydajności i jak go włączyć.",
+     "• Pierwsza noc w Czarnej Cholerze: rozbij obóz i dotrwaj do rana w 5 krokach.",
+     "O czym ma być następny film? Napisz nam na stronie społeczności!",
+     "Poradniki: https://rebirthgame.tr/en/guide/"
+    ]
+   },
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Başlangıç videoları",
+      "en": "Beginner videos",
+      "es": "Vídeos para empezar",
+      "pt_BR": "Vídeos para iniciantes",
+      "de": "Videos für den Einstieg",
+      "fr": "Vidéos pour débuter",
+      "id": "Video untuk pemula",
+      "ja": "初心者向け動画",
+      "ko": "초보자 동영상",
+      "zh_CN": "新手视频",
+      "zh_TW": "新手影片",
+      "ru": "Видео для новичков",
+      "ar": "فيديوهات للمبتدئين",
+      "pl": "Filmy dla początkujących"
+     },
+     "baglanti": "https://rebirthgame.tr/rehberler.html#baslangic-b4",
+     "simge": "play",
+     "stil": "ana"
+    },
+    {
+     "metin": {
+      "tr": "Kara Kolera videosu",
+      "en": "Black Cholera video",
+      "es": "Vídeo de Cólera Negro",
+      "pt_BR": "Vídeo da Cólera Negra",
+      "de": "Video: Schwarze Cholera",
+      "fr": "Vidéo Choléra noir",
+      "id": "Video Kolera Hitam",
+      "ja": "黒コレラの動画",
+      "ko": "흑콜레라 동영상",
+      "zh_CN": "黑霍乱视频",
+      "zh_TW": "黑霍亂影片",
+      "ru": "Видео: Чёрная холера",
+      "ar": "فيديو الكوليرا السوداء",
+      "pl": "Film: Czarna Cholera"
+     },
+     "baglanti": "https://rebirthgame.tr/rehberler.html#kara-kolera-b4",
+     "simge": "play",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-23-videolu-rehberler-afa8f9.jpg",
+   "eklendi": "2026-12-22T22:22:31.808233Z"
+  },
   {
    "id": "2026-12-19-discord-sunucusu",
    "tarih": "2026-12-19",
@@ -412,119 +625,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-07-yeni-seslendirmeler-709094.jpg",
    "eklendi": "2026-12-06T20:34:03.552670Z"
-  },
-  {
-   "id": "2026-12-03-topluluk-haritasi",
-   "tarih": "2026-12-03",
-   "etiket": {
-    "tr": "Yeni",
-    "en": "New",
-    "es": "Nuevo",
-    "pt_BR": "Novo",
-    "de": "Neu",
-    "fr": "Nouveau",
-    "id": "Baru",
-    "ja": "新着",
-    "ko": "신규",
-    "zh_CN": "新",
-    "zh_TW": "新",
-    "ru": "Новое"
-   },
-   "surum": "2.3.2",
-   "baslik": {
-    "tr": "Topluluk Haritası geldi: senaryonu yayınla, başkalarınınkini oyna!",
-    "en": "Community Maps are here: publish your scenario, play everyone else's!",
-    "es": "Llegan los Mapas de la comunidad: ¡publica tu escenario y juega los de otros!",
-    "pt_BR": "Chegaram os Mapas da comunidade: publique seu cenário e jogue os dos outros!",
-    "de": "Community-Karten sind da: Veröffentliche dein Szenario, spiele die der anderen!",
-    "fr": "Les Cartes de la communauté arrivent : publiez votre scénario, jouez ceux des autres !",
-    "id": "Peta Komunitas hadir: terbitkan skenariomu, mainkan milik orang lain!",
-    "ja": "コミュニティマップ登場：自作シナリオを公開して、みんなのシナリオを遊ぼう！",
-    "ko": "커뮤니티 맵 등장: 내 시나리오를 공개하고 다른 사람의 시나리오를 플레이하세요!",
-    "zh_CN": "社区地图来了：发布你的剧本，畅玩大家的作品！",
-    "zh_TW": "社群地圖來了：發布你的情境，暢玩大家的作品！",
-    "ru": "Карты сообщества уже здесь: публикуйте свои сценарии и играйте в чужие!"
-   },
-   "ozet": {
-    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
-    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
-    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
-    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
-    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
-    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
-    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
-    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
-    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
-    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
-    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
-    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
-   },
-   "metin": {
-    "tr": [
-     "Yeni Topluluk Haritası ile Senaryo Atölyesi'nde kurduğun senaryoları bütün oyuncularla paylaşabilirsin.",
-     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
-     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
-     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
-     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
-     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
-     "Senaryonu kur, yayınla ve topluluğun en sevdiği harita sen ol!"
-    ],
-    "en": [
-     "With the new Community Maps you can share the scenarios you build in the Scenario Workshop with every player.",
-     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
-     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
-     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
-     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
-     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
-     "Build your scenario, publish it and become the community's favourite map!"
-    ]
-   },
-   "platform": [
-    "android",
-    "ios"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    },
-    {
-     "metin": {
-      "tr": "Detaylar",
-      "en": "Details",
-      "es": "Detalles",
-      "pt_BR": "Detalhes",
-      "de": "Details",
-      "fr": "Détails",
-      "id": "Detail",
-      "ja": "詳細",
-      "ko": "자세히",
-      "zh_CN": "详情",
-      "zh_TW": "詳情",
-      "ru": "Подробнее"
-     },
-     "baglanti": "detay",
-     "stil": "ikincil"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-03-topluluk-haritasi-9a2b83.jpg",
-   "eklendi": "2026-12-03T18:28:37.405706Z"
   }
  ],
  "guncellemeler": [

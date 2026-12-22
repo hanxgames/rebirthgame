@@ -12,7 +12,11 @@
   (function () {
     var k = "en";
     try { k = window.RBDil ? RBDil.sec() : (navigator.language || "en"); } catch (e) { /* İngilizce */ }
-    location.replace(String(k).slice(0, 2) === "tr" ? "/tr/rehber/" : "/en/guide/");
+    var tr = String(k).slice(0, 2) === "tr";
+    // #<rehber>[-b<bölüm>]: doğrudan o rehberin bölümüne (haber kartının düğmeleri)
+    var REHBER = { "baslangic": ["baslangic", "beginners-guide"], "kara-kolera": ["kara-kolera", "black-cholera"] };
+    var m = /^#([a-z-]+?)(?:-(b\d+))?$/.exec(location.hash), r = m && REHBER.hasOwnProperty(m[1]) ? REHBER[m[1]] : null;
+    location.replace((tr ? "/tr/rehber/" : "/en/guide/") + (r ? r[tr ? 0 : 1] + "/" + (m[2] ? "#" + m[2] : "") : ""));
   })();
 </script>
 </head>
