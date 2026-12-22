@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-22T02:16:02Z",
+ "guncelleme": "2026-12-22T19:38:32Z",
  "haberler": [
   {
    "id": "2026-12-19-discord-sunucusu",
@@ -529,6 +529,151 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-22-guncelleme-2-3-9",
+   "tarih": "2026-12-22",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.3.9",
+   "baslik": {
+    "tr": "Sürüm 2.3.9: daha akıcı harita, lider adı",
+    "en": "Version 2.3.9: smoother map, leader name",
+    "es": "Versión 2.3.9: mapa más fluido, nombre de líder",
+    "pt_BR": "Versão 2.3.9: mapa mais fluido, nome de líder",
+    "de": "Version 2.3.9: flüssigere Karte, Anführername",
+    "fr": "Version 2.3.9 : carte plus fluide, nom de dirigeant",
+    "id": "Versi 2.3.9: peta lebih lancar, nama pemimpin",
+    "ja": "バージョン2.3.9：より滑らかなマップ、リーダー名",
+    "ko": "버전 2.3.9: 더 부드러운 지도, 지도자 이름",
+    "zh_CN": "版本 2.3.9：地图更流畅，领袖名称",
+    "zh_TW": "版本 2.3.9：地圖更流暢，領袖名稱",
+    "ru": "Версия 2.3.9: более плавная карта, имя лидера",
+    "ar": "الإصدار 2.3.9: خريطة أكثر سلاسة واسم القائد",
+    "pl": "Wersja 2.3.9: płynniejsza mapa, imię przywódcy"
+   },
+   "ozet": {
+    "en": "Smoother on entry-level phones: the map is drawn much more efficiently, with the same look. Black Cholera included. The very first launch is shorter.",
+    "tr": "Giriş seviyesi telefonlarda daha akıcı: harita aynı görüntüyle çok daha verimli çiziliyor. Kara Kolera dahil. İlk açılış daha kısa.",
+    "de": "Flüssiger auf Einsteiger-Handys: Die Karte wird bei gleicher Optik deutlich effizienter gezeichnet, auch in Schwarze Cholera. Der allererste Start ist kürzer.",
+    "es": "Más fluido en móviles básicos: el mapa se dibuja de forma mucho más eficiente con el mismo aspecto, también en Cólera Negro. El primer inicio es más corto.",
+    "pt_BR": "Mais fluido em celulares básicos: o mapa é desenhado com muito mais eficiência e o mesmo visual, inclusive em Cólera Negra. A primeira abertura ficou mais curta.",
+    "fr": "Plus fluide sur les téléphones d'entrée de gamme : la carte est dessinée bien plus efficacement, avec le même rendu, y compris dans Choléra noir. Le tout premier lancement est plus court.",
+    "id": "Lebih lancar di ponsel kelas pemula: peta digambar jauh lebih efisien dengan tampilan yang sama, termasuk di Kolera Hitam. Peluncuran pertama lebih singkat.",
+    "ja": "エントリー機でより滑らかに:見た目はそのままに、マップの描画を大幅に効率化しました(黒コレラも対象)。 初回起動の時間を短縮しました。",
+    "ko": "보급형 휴대폰에서 더 부드럽게: 같은 화면을 유지하면서 지도를 훨씬 효율적으로 그립니다. 흑콜레라도 포함됩니다. 첫 실행 시간이 짧아졌습니다.",
+    "ru": "Плавнее на бюджетных телефонах: карта рисуется гораздо эффективнее при том же виде, в том числе в «Чёрной холере». Самый первый запуск стал короче.",
+    "zh_CN": "入门级手机更流畅：在画面不变的前提下，地图绘制效率大幅提升，黑霍乱模式同样适用。 首次启动时间更短。",
+    "zh_TW": "入門級手機更流暢：在畫面不變的前提下，地圖繪製效率大幅提升，黑霍亂模式同樣適用。 首次啟動時間更短。",
+    "ar": "أداء أكثر سلاسة على الهواتف الاقتصادية: تُرسم الخريطة بكفاءة أعلى بكثير وبالمظهر نفسه، بما في ذلك الكوليرا السوداء. أصبح التشغيل الأول أقصر.",
+    "pl": "Płynniej na podstawowych telefonach: mapa jest rysowana znacznie wydajniej przy tym samym wyglądzie, także w Czarnej Cholerze. Pierwsze uruchomienie trwa krócej."
+   },
+   "metin": {
+    "en": [
+     "• Smoother on entry-level phones: the map is drawn much more efficiently, with the same look. Black Cholera included.",
+     "• The very first launch is shorter.",
+     "• Statecraft fix: you can now give orders to your units in the country view.",
+     "• New: set your leader name in Settings and the game will address you by it."
+    ],
+    "tr": [
+     "• Giriş seviyesi telefonlarda daha akıcı: harita aynı görüntüyle çok daha verimli çiziliyor. Kara Kolera dahil.",
+     "• İlk açılış daha kısa.",
+     "• Sefer düzeltmesi: ülke görünümünde birliklerinize artık emir verebilirsiniz.",
+     "• Yeni: Ayarlar'dan lider adınızı yazın, oyun size bu adla seslensin."
+    ],
+    "de": [
+     "• Flüssiger auf Einsteiger-Handys: Die Karte wird bei gleicher Optik deutlich effizienter gezeichnet, auch in Schwarze Cholera.",
+     "• Der allererste Start ist kürzer.",
+     "• Staatskunst: In der Landesansicht können Sie Ihren Einheiten jetzt Befehle geben.",
+     "• Neu: Legen Sie in den Einstellungen Ihren Anführernamen fest; das Spiel spricht Sie damit an."
+    ],
+    "es": [
+     "• Más fluido en móviles básicos: el mapa se dibuja de forma mucho más eficiente con el mismo aspecto, también en Cólera Negro.",
+     "• El primer inicio es más corto.",
+     "• Estadista: ya puedes dar órdenes a tus unidades en la vista de país.",
+     "• Nuevo: elige tu nombre de líder en Ajustes y el juego se dirigirá a ti con él."
+    ],
+    "pt_BR": [
+     "• Mais fluido em celulares básicos: o mapa é desenhado com muito mais eficiência e o mesmo visual, inclusive em Cólera Negra.",
+     "• A primeira abertura ficou mais curta.",
+     "• Estadista: agora você pode dar ordens às suas unidades na visão do país.",
+     "• Novo: defina seu nome de líder em Configurações e o jogo chamará você por ele."
+    ],
+    "fr": [
+     "• Plus fluide sur les téléphones d'entrée de gamme : la carte est dessinée bien plus efficacement, avec le même rendu, y compris dans Choléra noir.",
+     "• Le tout premier lancement est plus court.",
+     "• Gouverner : vous pouvez désormais donner des ordres à vos unités dans la vue du pays.",
+     "• Nouveau : choisissez votre nom de dirigeant dans les Paramètres."
+    ],
+    "id": [
+     "• Lebih lancar di ponsel kelas pemula: peta digambar jauh lebih efisien dengan tampilan yang sama, termasuk di Kolera Hitam.",
+     "• Peluncuran pertama lebih singkat.",
+     "• Negarawan: kini Anda bisa memberi perintah kepada unit di tampilan negara.",
+     "• Baru: atur nama pemimpin Anda di Pengaturan dan permainan akan menyapa Anda dengan nama itu."
+    ],
+    "ja": [
+     "• エントリー機でより滑らかに:見た目はそのままに、マップの描画を大幅に効率化しました(黒コレラも対象)。",
+     "• 初回起動の時間を短縮しました。",
+     "• 国家経営:国の画面で部隊に命令を出せるようになりました。",
+     "• 新機能:設定でリーダー名を入力すると、ゲーム内でその名前で呼ばれます。"
+    ],
+    "ko": [
+     "• 보급형 휴대폰에서 더 부드럽게: 같은 화면을 유지하면서 지도를 훨씬 효율적으로 그립니다. 흑콜레라도 포함됩니다.",
+     "• 첫 실행 시간이 짧아졌습니다.",
+     "• 국가 경영: 이제 국가 화면에서 부대에 명령을 내릴 수 있습니다.",
+     "• 신규: 설정에서 지도자 이름을 입력하면 게임이 그 이름으로 부릅니다."
+    ],
+    "ru": [
+     "• Плавнее на бюджетных телефонах: карта рисуется гораздо эффективнее при том же виде, в том числе в «Чёрной холере».",
+     "• Самый первый запуск стал короче.",
+     "• «Держава»: теперь отрядам можно отдавать приказы в режиме просмотра страны.",
+     "• Новое: укажите имя лидера в настройках, и игра будет обращаться к вам по нему."
+    ],
+    "zh_CN": [
+     "• 入门级手机更流畅：在画面不变的前提下，地图绘制效率大幅提升，黑霍乱模式同样适用。",
+     "• 首次启动时间更短。",
+     "• 治国：现在可以在国家视图中向部队下达命令。",
+     "• 新增：在设置中填写领袖姓名，游戏将以此称呼您。"
+    ],
+    "zh_TW": [
+     "• 入門級手機更流暢：在畫面不變的前提下，地圖繪製效率大幅提升，黑霍亂模式同樣適用。",
+     "• 首次啟動時間更短。",
+     "• 治國：現在可以在國家檢視中向部隊下達命令。",
+     "• 新增：在設定中填寫領袖姓名，遊戲將以此稱呼您。"
+    ],
+    "ar": [
+     "• أداء أكثر سلاسة على الهواتف الاقتصادية: تُرسم الخريطة بكفاءة أعلى بكثير وبالمظهر نفسه، بما في ذلك الكوليرا السوداء.",
+     "• أصبح التشغيل الأول أقصر.",
+     "• فن الحكم: يمكنك الآن إصدار الأوامر لوحداتك في عرض الدولة.",
+     "• جديد: اكتب اسم القائد في الإعدادات لتخاطبك اللعبة به."
+    ],
+    "pl": [
+     "• Płynniej na podstawowych telefonach: mapa jest rysowana znacznie wydajniej przy tym samym wyglądzie, także w Czarnej Cholerze.",
+     "• Pierwsze uruchomienie trwa krócej.",
+     "• Rządy: w widoku kraju możesz teraz wydawać rozkazy jednostkom.",
+     "• Nowość: ustaw imię przywódcy w Ustawieniach, a gra będzie się tak do ciebie zwracać."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.3.9"
+   ],
+   "gorsel": "assets/img/haber/2026-12-22-guncelleme-2-3-9-634897.jpg",
+   "eklendi": "2026-12-22T19:38:32.440314Z"
+  },
+  {
    "id": "2026-12-21-guncelleme-2-3-8",
    "tarih": "2026-12-21",
    "etiket": {
@@ -988,114 +1133,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-04-guncelleme-2-3-3-9a2b83.jpg",
    "eklendi": "2026-12-03T21:30:34.257984Z"
-  },
-  {
-   "id": "2026-11-30-guncelleme-2-3-1",
-   "tarih": "2026-11-30",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "surum": "2.3.1",
-   "baslik": {
-    "tr": "Sürüm 2.3.1: açık odalar, Hızlı maç ve kayıt yuvaları",
-    "en": "Version 2.3.1: open rooms, Quick match and save slots",
-    "es": "Versión 2.3.1: salas abiertas, partida rápida y ranuras de guardado",
-    "pt_BR": "Versão 2.3.1: salas abertas, partida rápida e espaços de salvamento",
-    "de": "Version 2.3.1: Offene Räume, Schnelles Spiel und Speicherplätze",
-    "fr": "Version 2.3.1 : salons ouverts, partie rapide et emplacements de sauvegarde",
-    "id": "Versi 2.3.1: Ruang terbuka, Pertandingan cepat, dan slot simpanan",
-    "ja": "バージョン2.3.1：オープンルーム、クイックマッチ、セーブスロット",
-    "ko": "버전 2.3.1: 공개 방, 빠른 대전, 저장 슬롯",
-    "zh_CN": "版本 2.3.1：公开房间、快速匹配和存档栏位",
-    "zh_TW": "版本 2.3.1：公開房間、快速配對和存檔欄位",
-    "ru": "Версия 2.3.1: открытые комнаты, быстрый матч и слоты сохранений"
-   },
-   "ozet": {
-    "tr": "Çok Oyunculu'da artık oda kodu olmadan rakip bul: açık odalar listelenir, Hızlı maç seni tek dokunuşla maça sokar. 1 Aralık Salı 23:00'e (TSİ) kadar Çok Oyunculu herkese ücretsiz!",
-    "en": "Find an opponent in Multiplayer without a room code: open rooms are listed and Quick match puts you in a game with one tap. Multiplayer is free for everyone until Tuesday, 1 December at 20:00 UTC!",
-    "es": "Encuentra rival en el multijugador sin código de sala: las salas abiertas aparecen en una lista y la partida rápida te mete en una con un toque. ¡Multijugador gratis para todos hasta el martes 1 de diciembre a las 20:00 UTC!",
-    "pt_BR": "Encontre um rival no multijogador sem código de sala: as salas abertas aparecem numa lista e a partida rápida te coloca num jogo com um toque. Multijogador grátis para todos até terça, 1º de dezembro, às 20:00 UTC!",
-    "de": "Finde im Mehrspieler einen Gegner ohne Raumcode: Offene Räume werden aufgelistet, und Schnelles Spiel bringt dich mit einem Tipp ins Match. Mehrspieler ist bis Dienstag, 1. Dezember, 20:00 UTC für alle kostenlos!",
-    "fr": "Trouvez un adversaire en multijoueur sans code de salon : les salons ouverts sont listés et la partie rapide vous lance d'un seul geste. Multijoueur gratuit pour tous jusqu'au mardi 1er décembre à 20 h UTC !",
-    "id": "Cari lawan di Multipemain tanpa kode ruang: Ruang terbuka ditampilkan dalam daftar dan Pertandingan cepat memasukkanmu ke laga dengan satu ketukan. Multipemain gratis untuk semua sampai Selasa, 1 Desember pukul 20.00 UTC!",
-    "ja": "マルチプレイでルームコードなしで対戦相手を探そう：オープンルームが一覧表示され、クイックマッチならワンタップで対戦開始。12月1日（火）20:00 UTCまでマルチプレイは全員無料！",
-    "ko": "이제 멀티플레이에서 방 코드 없이 상대를 찾으세요. 공개 방이 목록으로 표시되고, 빠른 대전은 한 번의 터치로 경기에 들어갑니다. 12월 1일(화) 20:00 UTC까지 멀티플레이 모두 무료!",
-    "zh_CN": "多人游戏无需房间码也能找到对手：公开房间会列出，快速匹配一键开战。多人游戏在 12 月 1 日（周二）20:00 UTC 前对所有人免费！",
-    "zh_TW": "多人遊戲不需房間碼也能找到對手：公開房間會列出，快速配對一鍵開戰。多人遊戲在 12 月 1 日（週二）20:00 UTC 前對所有人免費！",
-    "ru": "В мультиплеере теперь можно найти соперника без кода комнаты: открытые комнаты показаны списком, а быстрый матч запускает игру одним касанием. Мультиплеер бесплатен для всех до вторника, 1 декабря, 20:00 UTC!"
-   },
-   "metin": {
-    "tr": [
-     "2.3.1 Google Play'de yayında! Çok Oyunculu'da rakip bulmak artık çok daha kolay, Sefer'e yeni göstergeler geldi ve Harekât ile Sefer'de birden çok kayıt tutabiliyorsun.",
-     "Çok Oyunculu: açık odalar ve Hızlı maç",
-     "• Lobide açık odalar listelenir: harita, oynayacağın taraf, hız ve süre bir bakışta görünür. Bir odaya dokun ve katıl; oda kodu gerekmez.",
-     "• Hızlı maç seni tek dokunuşla uygun bir odaya sokar.",
-     "• Oda kurarken Herkese açık (varsayılan) ya da Yalnız kodla seçebilirsin.",
-     "• Açık odada beklerken oyunda kal: uygulamadan çıkarsan oda listeden düşer. Oda 20 dakika açık kalır.",
-     "• Çok Oyunculu 1 Aralık 2026 Salı 23:00'e (TSİ) kadar herkese ücretsiz, oda kurmak dahil. Sonrasında oda kurmak abonelikle; odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsiz.",
-     "Sefer",
-     "• 2× hız seçeneği.",
-     "• Zafer ve yenilgi paneli: nasıl kazanılır, nasıl kaybedilir ve şu an nerede olduğun.",
-     "• Üst çubukta ilerleme göstergesi ve takvim durduğunda nedenini söyleyen gösterge.",
-     "Kayıt yuvaları",
-     "• Harekât ve Sefer için 3'er kayıt yuvası: Yeni oyun'da Harekât ya da Sefer'e dokununca sağda yuva paneli açılır. Mevcut kaydın 1. yuvada aynen durur.",
-     "Güncelleme şimdilik yalnız Android'de; iOS sürümü ayrıca gelecek. Açık odaları görmek için oyunu Google Play'den 2.3.1'e güncelle. Sahada görüşmek üzere!"
-    ],
-    "en": [
-     "2.3.1 is out now on Google Play! Finding an opponent in Multiplayer is now much easier, Statecraft gets new indicators, and you can keep several saves in the Campaign and Statecraft.",
-     "Multiplayer: open rooms and Quick match",
-     "• The lobby lists open rooms: the map, the side you'll play, speed and duration at a glance. Tap a room to join; no room code needed.",
-     "• Quick match puts you in a suitable room with one tap.",
-     "• When creating a room, choose Public (default) or Code only.",
-     "• Stay in the game while waiting in an open room: if you leave the app, the room drops off the list. A room stays open for 20 minutes.",
-     "• Multiplayer is free for everyone until Tuesday, 1 December 2026 at 20:00 UTC, room creation included. After that, creating a room needs a subscription; joining a room (from the list, with Quick match or with a code) is always free.",
-     "Statecraft",
-     "• A 2× speed option.",
-     "• A Victory and defeat panel: how to win, how to lose and where you stand right now.",
-     "• A progress indicator on the top bar, and an indicator that tells you why the calendar has stopped.",
-     "Save slots",
-     "• 3 save slots each for the Campaign and Statecraft: in New game, tap Campaign or Statecraft and the slot panel opens on the right. Your existing save stays in slot 1, unchanged.",
-     "This update is Android-only for now; the iOS version will follow separately. Update to 2.3.1 on Google Play to see open rooms. See you on the battlefield!"
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-11-30-guncelleme-2-3-1-c57291.jpg",
-   "eklendi": "2026-11-30T07:11:54.245140Z"
   }
  ]
 }
