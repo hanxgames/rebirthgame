@@ -251,3 +251,10 @@ a:hover { color: var(--accent-h); }
 .art .news-cta { grid-template-columns: auto 1fr; }
 .art .news-cta__btns { grid-column: 1 / -1; justify-content: flex-start; }
 @media (max-width: 860px) { .art .news-cta { grid-template-columns: 1fr; } .art .news-cta__btns { justify-content: center; } }
+
+/* rehberde bölüm videosu (tools/statik.py rehber_video): dikey Shorts, telefonda taşmaz; kapak sitenin görseli, oynatıcı dokununca (js/rehber.js) */
+.rehber-video { margin: 18px 0 26px; max-width: min(340px, 100%); }
+.news-video--dikey { aspect-ratio: 9 / 16; width: 100%; }
+.news-video--dikey img { object-fit: cover; }
+.rehber-video figcaption { margin-top: 8px; font-size: .9rem; color: var(--muted, inherit); }
+.rehber-video figcaption a { white-space: nowrap; }

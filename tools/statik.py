@@ -320,7 +320,7 @@ def sayfa(dil, yol, alt_yol, tur, baslik, aciklama, gorsel, ld, kicker, h1, meta
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">%(ld)s</script>
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/doc.css?v=12">
+<link rel="stylesheet" href="css/doc.css?v=13">
 <link rel="stylesheet" href="css/dil.css?v=1">
 </head>
 <body class="art">
@@ -525,6 +525,34 @@ def reddit_metni(d, dil, url):
     return "\n\n".join(out)
 
 
+YT_KIMLIK = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+
+def rehber_video(b, r, dil):
+    """bölümün isteğe bağlı dikey videosu (rehberler.json bolum["video"] = {"id": YouTube kimliği, "baslik", "kapak"?, "yuklendi"?}).
+    Kimlik yoksa/geçersizse hiçbir şey çizilmez. Sayfa açılışında YouTube'a istek gitmez: kapak sitenin kendi görselidir,
+    oynatıcı (youtube-nocookie) yalnız dokununca js/rehber.js ile yüklenir. Döner: (html, VideoObject) ya da ("", None)"""
+    v = b.get("video") or {}
+    vid = str(v.get("id") or "")
+    if not YT_KIMLIK.match(vid):
+        return "", None
+    baslik = v.get("baslik") or b["h"]
+    kapak = v.get("kapak") or r["gorsel"]
+    oynat = "Videoyu oynat" if dil == "tr" else "Play video"
+    izle = "YouTube'da izle" if dil == "tr" else "Watch on YouTube"
+    html = ('<figure class="rehber-video"><button type="button" class="news-video news-video--dikey" data-yt="%s" aria-label="%s: %s">'
+            '<img src="%s" alt="" width="540" height="960" loading="lazy"><span class="news-play"></span>'
+            '<span class="news-video__etiket">%s</span></button>'
+            '<figcaption>%s · <a href="https://www.youtube.com/shorts/%s" target="_blank" rel="noopener">%s</a></figcaption></figure>'
+            % (vid, e(oynat), e(baslik), e(kapak), e(oynat), e(baslik), vid, e(izle)))
+    ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": baslik[:100],
+          "description": v.get("aciklama") or baslik, "thumbnailUrl": [SITE + "/" + kapak],
+          "uploadDate": v.get("yuklendi") or r.get("guncellendi") or r["tarih"], "inLanguage": dil,
+          "embedUrl": "https://www.youtube-nocookie.com/embed/" + vid, "url": "https://www.youtube.com/shorts/" + vid,
+          "publisher": YAYINCI}
+    return html, ld
+
+
 def rehber_paylas(r, d, dil, url):
     """paylaşım penceresinin kaydı (js/rehber.js → js/paylas.js), sayfaya JSON olarak gömülür"""
     satirlar = []
@@ -537,7 +565,7 @@ def rehber_paylas(r, d, dil, url):
          "pencere": "Rehberi paylaş" if dil == "tr" else "Share this guide"}
     js = json.dumps(k, ensure_ascii=False).replace("</", "<\\/")
     return ('<script type="application/json" id="rehber-veri">%s</script>\n'
-            '<script src="js/paylas.js?v=7"></script>\n<script src="js/rehber.js?v=1"></script>') % js
+            '<script src="js/paylas.js?v=7"></script>\n<script src="js/rehber.js?v=2"></script>') % js
 
 
 def rehber_sayfalari():
@@ -557,8 +585,12 @@ def rehber_sayfalari():
             for i, b in enumerate(d["bolumler"], 1):
                 parcalar.append('<li><a href="/%s#b%d">%s</a></li>' % (yol, i, e(b["h"])))
             parcalar.append("</ol></nav>")
+            videolar = []
             for i, b in enumerate(d["bolumler"], 1):
-                parcalar.append('<h2 id="b%d">%s</h2>\n%s' % (i, e(b["h"]), govde(b["metin"])))
+                vh, vld = rehber_video(b, r, dil)
+                parcalar.append('<h2 id="b%d">%s</h2>\n%s%s' % (i, e(b["h"]), govde(b["metin"]), vh))
+                if vld:
+                    videolar.append(vld)
             parcalar.append(cta(dil, "rehber_" + r["kimlik"]))
             digerleri = [x for x in veri if x["kimlik"] != r["kimlik"]]
             parcalar.append("<h2>%s</h2>" % e(m["diger_rehber"]))
@@ -567,6 +599,8 @@ def rehber_sayfalari():
             parcalar.append(rehber_paylas(r, d, dil, url))
             guncel = r.get("guncellendi")
             ld = makale_ld("Article", dil, url, d["baslik"], d["ozet"], r["gorsel"], r["tarih"], guncel)
+            if videolar:
+                ld = [ld] + videolar
             ust = "%s · %s" % (e(m["rehber"]), e(tarih_metni(r["tarih"], dil)))
             if guncel and guncel > r["tarih"]:
                 ust += " · %s %s" % (e(m["guncellendi"]), e(tarih_metni(guncel, dil)))
