@@ -394,6 +394,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/weekly-event/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/tr/rehber/kara-kolera/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/kara-kolera/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/black-cholera/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/tr/rehber/sefer/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/sefer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/statecraft/"/>
@@ -437,6 +442,11 @@
     <loc>https://rebirthgame.tr/en/guide/weekly-event/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/weekly-event/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/haftalik-etkinlik/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/guide/black-cholera/</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/guide/black-cholera/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/kara-kolera/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/guide/statecraft/</loc><changefreq>weekly</changefreq><priority>0.8</priority>

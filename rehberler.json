@@ -155,7 +155,7 @@
        "• Kendi senaryolarını kurduğun Sandbox ve oyuncuların senaryolarını oynayıp puanladığın Topluluk Haritası.",
        "• Her hafta herkesin aynı koşullarda yarıştığı Haftalık Etkinlik.",
        "• Bir rakiple canlı 1v1 oynadığın Çok Oyunculu (Android ve iOS).",
-       "• Kara Kolera etkinliği: \"İkinci Dalga\" 23 Aralık 21:00'de (Türkiye saati) başlıyor, herkese ücretsiz."
+       "• Kara Kolera etkinliği: \"İkinci Dalga\" 23 Aralık 21:00'de (Türkiye saati) başlıyor, herkese ücretsiz. Rehber: https://rebirthgame.tr/tr/rehber/kara-kolera/"
       ]
      }
     ]
@@ -310,7 +310,7 @@
        "• Sandbox, where you build your own scenarios, and Community Maps, where you play and rate other players' scenarios.",
        "• The Weekly Event, where everyone competes under the same conditions each week.",
        "• Multiplayer, a live 1v1 match against another player (Android and iOS).",
-       "• The Black Cholera event: \"The Second Wave\" starts on December 23 at 21:00 (Turkey time), free for everyone."
+       "• The Black Cholera event: \"The Second Wave\" starts on December 23 at 21:00 (Turkey time), free for everyone. Guide: https://rebirthgame.tr/en/guide/black-cholera/"
       ]
      }
     ]
@@ -1052,6 +1052,215 @@
     ]
    },
    "guncellendi": "2026-12-22"
+  },
+  {
+   "kimlik": "kara-kolera",
+   "tarih": "2026-12-22",
+   "gorsel": "assets/img/rehber/kara-kolera.jpg",
+   "tr": {
+    "adres": "kara-kolera",
+    "baslik": "Kara Kolera: İkinci Dalga rehberi: kamp, kuşatma, laboratuvar",
+    "ozet": "Kara Kolera'nın kış sezonu İkinci Dalga için tam rehber: kampını nereye kuracağın, bir ayın akışı, kuşatma ve birlik yerleştirme, laboratuvar, konvoy, helikopter sandığı, zorluklar ve ipuçları.",
+    "bolumler": [
+     {
+      "h": "Kara Kolera: İkinci Dalga nedir?",
+      "metin": [
+       "Kara Kolera, ReBirth'ün kış etkinliğidir. İlk Dalga'dan üç ay sonra salgının bastırıldığı ilan edildi; ama ilk tipide Arden kampı düştü ve soğukta değişen Ayaz suşu geri döndü. Bu kez karantina kampını sen kurarsın, kış boyunca tedaviyi bulur, dört şehre ulaştırır ve Son Gece'de kampı ayakta tutarsın.",
+       "İkinci Dalga 23 Aralık 21:00'de (Türkiye saati) başlıyor ve herkese ücretsiz. Ana menüdeki Kara Kolera afişine dokun, zorluğu seç ve Kampa gir. Kaydın varsa Devam et ile kaldığın aydan sürersin."
+      ]
+     },
+     {
+      "h": "Kampını kur",
+      "metin": [
+       "İlk iş karantina kampının yerini seçmektir; kamp dışındaki bütün yerleşimler enfektedir. Haritada bir yerleşime dokun: kartında rolünü, artılarını ve eksilerini, kapı sayısını, yol günlerini, kampta kimin başladığını ve baştan bilinen maddeyi görürsün. Kampı kur ile onayla ya da Önerilen ve Rastgele seçeneklerini kullan.",
+       "• Arden: ovadaki eski kamp. Revir ve Su Arıtma hazır, fazladan bir ipucu; ama duvar yıpranmış başlar.",
+       "• Morvan: hastane ve tıp fakültesi. Her ay fazladan ipucu, baştan bilinen iki madde ve kampta bir patolog; ama tüketim yüksektir, kamp kolerası da yüksek başlar.",
+       "• Isket: kimya fabrikası. Yapılar daha ucuz, duvar onarımı daha güçlü ve gelen sürünün gücünü tam bilirsin; ama Su Arıtma olmadan kamp kolerası her ay artar.",
+       "• Velhan: tepedeki maden kasabası. Zombiler daha yavaş, kulelerin menzili ve duvar panelleri daha güçlü; ama konvoy pususu riski artar ve sandıktan daha az erzak çıkar.",
+       "• Karsa: göl iskelesi. Sandıkta fazladan bir eşya ve daha çok erzak; ama zombiler daha hızlı, duvar panelleri daha zayıftır.",
+       "Kamp dışında kalan dört yerleşim enfekte şehirlerdir: tedaviyi onlara ulaştırman gerekir."
+      ]
+     },
+     {
+      "h": "Bir ay nasıl geçer?",
+      "metin": [
+       "Zaman akmaz: her ay bir turdur, hız ve duraklatma yoktur.",
+       "• Sabah: helikopter sandığı gelir, ipuçları ve sürü tahmini düşer; bazen bir karar ya da yankı kartı açılır.",
+       "• Hazırlık: yapı, birlik, duvar onarımı, laboratuvar, konvoy ve politikalar yalnız bu evrede yapılır.",
+       "• Sürüyü karşıla'ya dokununca (o ay sürü yoksa Ayı tamamla) ay oynar: sürü ayın ortasında kapıya dayanır ve kuşatma üç hücumla geçer: İlk hücum, Gece baskını, Son hücum.",
+       "• Her hücumda Savunmayı bizzat yönet ya da Ekiplere bırak seçersin. Ekipler hücumu anında sonuçlandırır ama isabetleri daha düşüktür.",
+       "• Ay, kampın durumunu özetleyen raporla biter ve yeni ay başlar."
+      ]
+     },
+     {
+      "h": "Kuşatma ve birlik yerleştirme",
+      "metin": [
+       "Savunma ekranında birliği seçip bir mevziye dokun ya da sürükleyip bırak. Mevziler Kule, Sur, Savunma hattı ve Merkez'dir; Otomatik yerleştir birlikleri senin yerine dağıtır. Başlat ile hücum başlar; ×1/×2 hız ve Duraklat elinin altındadır.",
+       "• Toplan! kısa bir süre için hızlı ateş açtırır.",
+       "• El bombası, İşaret fişeği ve Mayın sınırlıdır; Hendeği yak ile Ateş Hendeği tutuşur.",
+       "• Birlikler: Karantina Piyadesi, Keskin Nişancı Timi, Alev Timi, Zırhlı Araç, Sıhhiye Timi ve Gönüllü Milis.",
+       "• Kışa özgü yapılar: Isınma Ocakları, Ateş Hendeği ve Mayın Hattı. Sur mevzilerinde atış iskeleleri vardır.",
+       "Ayaz suşu yeni düşmanlar getirir:",
+       "• Buzlu (2. aydan): kurşuna dayanıklı, ateşe karşı zayıf.",
+       "• Çığırtkan (3. aydan): geride durur ve yakınındaki zombileri hızlandırır.",
+       "• Tırmanıcı (4. aydan): sağlam panellere tırmanır, iskeledeki askerleri ısırabilir.",
+       "• Kara Dev: kara bölgeye dönmüş şehirlerden gelen dalgalara katılır.",
+       "Tipi gecelerinde menzil ve isabet düşer; işaret fişeği, yanan hendek ve kule projektörünün ışığında düşmez."
+      ]
+     },
+     {
+      "h": "Laboratuvar",
+      "metin": [
+       "Laboratuvarın Tüp, Defter, Ekip ve Konvoy sekmeleri vardır. Tedaviyi bulmak için dört maddelik bir numune hazırlarsın; maddelerin sırası da önemlidir. Karıştır ve mühürle ile numuneyi kapat; sonuçta ● doğru maddeyi doğru yerde, ○ doğru maddeyi yanlış yerde gösterir. Formül her oyunda başkadır.",
+       "Laboratuvar kuşatmayla bağlıdır: başarısız bir numunedeki, formülde olmayan her madde, numunenin denendiği şehrin sürüsüne bir mutasyon kazandırır (Aşındırıcı, Kalın Deri, Buz Kabuğu, Çevik, Çığlık, Tutunan) ve bu mutasyon o şehrin dalgalarıyla kampa gelir. Sonucu iyi olan bir numune ise o şehirde enfeksiyonu azaltır.",
+       "Kararların da yankısı vardır: bir karar kartında seçtiğin şey aylar sonra YANKI kartı olarak geri döner. Zincir ekranı hangi hamlenin neye yol açtığını gösterir."
+      ]
+     },
+     {
+      "h": "Konvoy ve şehirlerin kaderi",
+      "metin": [
+       "Her ay bir konvoy gönderebilirsin: Hedef şehir ve Bilim insanı seç, istersen numuneyi de götür. Ekip şehirde kursun ile şehre Barikat, Kurtarma Noktası ya da Yol Karakolu, tedaviden sonra Dağıtım Merkezi kurdurursun. Konvoyu gönder'e dokununca yola çıkar.",
+       "• Uzun süre konvoy gitmeyen şehir Kara bölge olur ve oradan gelen dalgalar sertleşir.",
+       "• Kurtarma Noktası kurulan ve konvoyla yeterince ziyaret edilen şehir Sığınak olur.",
+       "• Aynı yolu sık kullanmak pusu riskini artırır; Yol Karakolu bu riski azaltır."
+      ]
+     },
+     {
+      "h": "Helikopter ve erzak sandığı",
+      "metin": [
+       "Her ay helikopter gelir: Takviye geldi kartında Sandığı aç'a dokun. Sandıkta erzak, bir eşya (Konserve, Mühimmat, Antibiyotik, Laboratuvar parçaları ya da Telsiz bataryaları) ve gazete kupürleri bulunur. Kupürlerden biri ipucu saklayabilir; her sandıktan yalnız bir not iğneleyebilirsin, iyi seç.",
+       "Bazı kararların yankısı helikopteri geciktirebilir ya da fazladan sandık getirebilir. Tedaviyi bulduktan sonra Pist Aydınlatması ve Yakıt kuruluysa helikopterle şehirlere doz bırakabilirsin."
+      ]
+     },
+     {
+      "h": "Zorluk, yıldızlar ve nişan",
+      "metin": [
+       "Üç zorluk vardır: Normal, Zor ve Kâbus (Zor'u kazananlara önerilir). Zorluk arttıkça sürüler güçlenir, sandıktan daha az erzak çıkar ve tipi geceleri sıklaşır.",
+       "Üç yıldız: dört şehri kurtarıp Son Gece'yi atlatmak, tedaviyi 7 ay içinde bulmak ve hiçbir şehrin kara bölgeye dönmemesi.",
+       "Kazandığında zorluğa göre Bronz, Gümüş ya da Altın Ayaz Nişanı alırsın; üç yıldızla nişan yıldızlı çerçeve kazanır. Nişan ana menüde kalıcı olarak durur."
+      ]
+     },
+     {
+      "h": "Kazanmak ve kaybetmek",
+      "metin": [
+       "Üçüncü şehri kurtardıktan sonraki ay Son Gece gelir: Kapılara! ile kampın en zor savunmasına girersin. Son Gece'yi kaybetmek oyunu bitirmez, bir sonraki ay yeniden gelir. Dört şehri kurtarıp Son Gece'yi atlatırsan kazanırsın.",
+       "Kamp nüfusu 250'nin altına düşerse, kamp kolerası %100'e ulaşırsa ya da moral 20 gün boyunca çok düşük kalırsa kaybedersin."
+      ]
+     },
+     {
+      "h": "İpuçları",
+      "metin": [
+       "• Isınma Ocakları'nı erken kur: kış tüketimi onlarsız artar.",
+       "• Her hazırlıkta duvarı onar: yarılan bir hücum moral, kamp kolerası ve can kaybı getirir.",
+       "• Numuneyi hangi şehirde denediğini düşün: başarısız denemeler o şehrin sürüsünü güçlendirir.",
+       "• Buzlu'ya ateşle, geride duran Çığırtkan'a keskin nişancıyla karşılık ver; Dikenli Tel ve Hendek tırmanmayı yavaşlatır.",
+       "• Hiçbir şehri uzun süre konvoysuz bırakma ve tipi gecelerinde ışık kaynaklarını kullan."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "adres": "black-cholera",
+    "baslik": "Black Cholera: The Second Wave guide: camp, siege, laboratory",
+    "ozet": "A complete guide to The Second Wave, Black Cholera's winter season: where to build your camp, how a month plays, the siege and placing units, the laboratory, convoys, the helicopter crate, difficulties and tips.",
+    "bolumler": [
+     {
+      "h": "What is Black Cholera: The Second Wave?",
+      "metin": [
+       "Black Cholera is ReBirth's winter event. Three months after the First Wave the outbreak was declared suppressed, but the first blizzard brought down Arden camp and the cold-mutated Frost strain returned. This time you build the quarantine camp yourself, find the cure over the winter, deliver it to four cities and hold the camp on the Last Night.",
+       "The Second Wave starts on December 23 at 21:00 (Turkey time) and is free for everyone. Tap the Black Cholera banner on the main menu, pick a difficulty and tap Enter the camp. If you have a save, Continue picks up from your month."
+      ]
+     },
+     {
+      "h": "Build your camp",
+      "metin": [
+       "Your first job is choosing where the quarantine camp goes; every settlement outside the camp is infected. Tap a settlement on the map: its card shows its role, pros and cons, number of gates, road days, who starts in camp and the ingredient known from the start. Confirm with Set up camp, or use the Recommended and Random options.",
+       "• Arden: the former camp on the plains. Infirmary and Water Purification are already built and you get an extra clue, but the wall starts worn.",
+       "• Morvan: a hospital and medical school. An extra clue every month, two known ingredients and a pathologist in camp, but consumption is high and camp cholera starts high.",
+       "• Isket: a chemical plant. Cheaper buildings, stronger wall repairs and you know the exact strength of each horde, but without Water Purification camp cholera rises every month.",
+       "• Velhan: a mining town on a hill. Zombies are slower, tower range and wall panels are stronger, but convoy ambushes become likelier and crates bring fewer supplies.",
+       "• Karsa: a lake pier. An extra crate item and more supplies, but zombies are faster and wall panels weaker.",
+       "The four settlements outside your camp are the infected cities: you have to get the cure to them."
+      ]
+     },
+     {
+      "h": "How a month plays",
+      "metin": [
+       "Time doesn't flow: each month is one turn, with no speed control and no pause.",
+       "• Morning: the helicopter crate arrives, clues and a horde forecast come in, and sometimes a decision or echo card opens.",
+       "• Preparation: building, units, wall repairs, the laboratory, the convoy and policies all happen only in this phase.",
+       "• Tap Face the horde (or End the month when no horde is coming) and the month plays out: the horde reaches the gate mid-month and the siege comes in three waves: First wave, Night raid and Final wave.",
+       "• For each wave choose Command the defense yourself or Leave it to the squads. The squads resolve the wave instantly, but with lower accuracy.",
+       "• The month ends with a report on your camp, then the next month begins."
+      ]
+     },
+     {
+      "h": "The siege and placing units",
+      "metin": [
+       "On the defense screen, select a unit and tap a position, or drag and drop it. Positions are Tower, Rampart, Defense line and Center; Auto-deploy places your units for you. Start begins the wave; ×1/×2 speed and Pause are at hand.",
+       "• Rally! orders rapid fire for a short time.",
+       "• Grenades, Flares and Mines are limited; Light the trench sets the Fire Trench ablaze.",
+       "• Units: Quarantine Infantry, Sniper Team, Flamethrower Team, Armored Vehicle, Medic Team and Volunteer Militia.",
+       "• Winter buildings: Warming Fires, Fire Trench and Minefield. Rampart positions have firing scaffolds.",
+       "The Frost strain brings new enemies:",
+       "• Frostbitten (from month 2): resists bullets but is weak to fire.",
+       "• Screamer (from month 3): hangs back and speeds up nearby zombies.",
+       "• Climber (from month 4): climbs intact panels and can bite soldiers on the scaffold.",
+       "• Black Giant: joins waves coming from cities that have become dead zones.",
+       "Blizzard nights cut range and accuracy, except in the light of flares, a burning trench or a tower floodlight."
+      ]
+     },
+     {
+      "h": "The laboratory",
+      "metin": [
+       "The laboratory has Tube, Notebook, Team and Convoy tabs. To find the cure you build a four-ingredient sample, and the order of the ingredients matters too. Seal it with Mix and seal; the result shows ● for a right ingredient in the right spot and ○ for a right ingredient in the wrong spot. The formula is different in every game.",
+       "The lab is tied to the siege: every ingredient in a failed sample that isn't in the formula gives the horde of the city where it was tested a mutation (Corrosive, Thick Hide, Ice Crust, Agile, Scream or Clinging), and that mutation comes to your camp with that city's waves. A sample with a good result lowers infection in that city.",
+       "Decisions echo too: what you choose on a decision card can come back months later as an ECHO card. The chain screen shows which move led to what."
+      ]
+     },
+     {
+      "h": "Convoys and the fate of cities",
+      "metin": [
+       "You can send one convoy a month: pick a Destination city and a Scientist, and carry your sample if you like. With Crew builds in the city the crew sets up a Barricade, Rescue Point or Road Outpost, and after the cure a Distribution Center. Tap Send the convoy to set off.",
+       "• A city no convoy visits for too long becomes a Dead zone, and the waves from it get harder.",
+       "• A city with a Rescue Point and enough convoy visits becomes a Haven.",
+       "• Using the same road often raises the ambush risk; a Road Outpost lowers it."
+      ]
+     },
+     {
+      "h": "The helicopter and the supply crate",
+      "metin": [
+       "The helicopter comes every month: tap Open the crate on the Resupply arrived card. Inside are supplies, one item (Canned food, Ammunition, Antibiotics, Lab parts or Radio batteries) and newspaper clippings. One clipping may hide a clue; you can pin only one note per crate, so choose well.",
+       "Some decisions can delay the helicopter or bring an extra crate. Once you have the cure and Runway Lights and Fuel are built, the helicopter can drop doses on the cities."
+      ]
+     },
+     {
+      "h": "Difficulty, stars and the medal",
+      "metin": [
+       "There are three difficulties: Normal, Hard and Nightmare (recommended for players who have beaten Hard). Higher difficulty means stronger hordes, fewer supplies in crates and more frequent blizzard nights.",
+       "Three stars: save the four cities and survive the Last Night, find the cure within 7 months, and let no city become a dead zone.",
+       "A win earns the Bronze, Silver or Gold Frost Medal depending on difficulty; with three stars the medal gets a starred frame. It stays on your main menu for good."
+      ]
+     },
+     {
+      "h": "Winning and losing",
+      "metin": [
+       "The month after you save the third city, the Last Night arrives: tap To the gates! for the camp's hardest defense. Losing the Last Night doesn't end the game; it comes back the next month. Save all four cities and survive the Last Night to win.",
+       "You lose if the camp population drops below 250, camp cholera reaches 100%, or morale stays very low for 20 days."
+      ]
+     },
+     {
+      "h": "Tips",
+      "metin": [
+       "• Build Warming Fires early: winter consumption rises without them.",
+       "• Repair the wall in every preparation: a breached wave costs morale, camp cholera and lives.",
+       "• Think about which city you test a sample in: failed tests strengthen that city's horde.",
+       "• Answer Frostbitten with fire and the hanging-back Screamer with snipers; Barbed Wire and Trench slows climbers down.",
+       "• Don't leave any city without a convoy for long, and use light sources on blizzard nights."
+      ]
+     }
+    ]
+   }
   },
   {
    "kimlik": "sefer",
