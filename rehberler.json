@@ -44,7 +44,13 @@
        "• Bütçeyi tek seferde harcama: harcamayı aylara yay, yoksa enflasyon yükselir.",
        "• Her ay sonundaki brifingi ve gazeteyi oku: hangi kararın neyi değiştirdiğini en hızlı oradan öğrenirsin.",
        "Eğitim harekâtı bittikten sonraki yeni harekâtlarda karargâhını sen seçersin ve Gölge Cephesi gizli bir ilde doğar (aşağıda)."
-      ]
+      ],
+      "video": {
+       "id": "I6JYeYh2NOE",
+       "baslik": "ReBirth: İlk 5 dakikada yapılacak 3 şey",
+       "kapak": "assets/img/rehber/video-ilk5-tr.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "İlk adım: karargâhını seç",
@@ -137,7 +143,13 @@
       "metin": [
        "Telefonunda oyun takılıyorsa Ayarlar'daki Performans kipini aç: görüntüyü sadeleştirir ve oyunu 30 FPS'te daha akıcı çalıştırır. İstediğin zaman aynı yerden kapatabilirsin; yavaş cihazlarda oyun bunu bir kez kendisi de önerir.",
        "Oyunu güncel tut: son sürümler giriş seviyesi telefonlarda haritayı aynı görüntüyle çok daha verimli çiziyor."
-      ]
+      ],
+      "video": {
+       "id": "iIVD8MYjJl4",
+       "baslik": "Oyun yavaşsa bu ayarı aç: Performans kipi",
+       "kapak": "assets/img/rehber/video-performans-tr.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "Lider adın",
@@ -199,7 +211,13 @@
        "• Don't spend the budget all at once: spread spending over the months, or inflation climbs.",
        "• Read the briefing and the newspaper at the end of each month: it is the fastest way to learn what each decision changed.",
        "After the training campaign, in every new campaign you choose your headquarters and the Shadow Front is born in a hidden district (see below)."
-      ]
+      ],
+      "video": {
+       "id": "nSbyGEqaeIQ",
+       "baslik": "ReBirth: 3 things to do in your first 5 minutes",
+       "kapak": "assets/img/rehber/video-ilk5-en.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "First step: choose your headquarters",
@@ -292,7 +310,13 @@
       "metin": [
        "If the game stutters on your phone, turn on Performance mode in Settings: it simplifies the graphics and runs the game more smoothly at 30 FPS. You can turn it off in the same place at any time; on slow devices the game also suggests it once.",
        "Keep the game updated: recent versions draw the map far more efficiently on entry-level phones, with the same look."
-      ]
+      ],
+      "video": {
+       "id": "I2pntkRPKJM",
+       "baslik": "Game running slow? Turn on Performance mode",
+       "kapak": "assets/img/rehber/video-performans-en.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "Your leader name",
@@ -315,7 +339,7 @@
      }
     ]
    },
-   "guncellendi": "2026-12-22"
+   "guncellendi": "2026-12-23"
   },
   {
    "kimlik": "harekat",
