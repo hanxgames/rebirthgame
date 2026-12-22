@@ -356,6 +356,7 @@ def sayfa(dil, yol, alt_yol, tur, baslik, aciklama, gorsel, ld, kicker, h1, meta
     <a href="privacy.html?lang=%(dil)s">%(m_gizlilik)s</a>
     <a href="%(play)sfooter_%(tur)s" target="_blank" rel="noopener">Google Play</a>
     <a href="https://apps.apple.com/app/id6821863283" target="_blank" rel="noopener">App Store</a>
+    <a href="https://gameassets.tr/" target="_blank" rel="noopener" lang="en">Game Assets</a>
   </nav>
 </div></footer>
 
