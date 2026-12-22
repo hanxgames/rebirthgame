@@ -1130,7 +1130,13 @@
        "• Tırmanıcı (4. aydan): sağlam panellere tırmanır, iskeledeki askerleri ısırabilir.",
        "• Kara Dev: kara bölgeye dönmüş şehirlerden gelen dalgalara katılır.",
        "Tipi gecelerinde menzil ve isabet düşer; işaret fişeği, yanan hendek ve kule projektörünün ışığında düşmez."
-      ]
+      ],
+      "video": {
+       "id": "CIlLusmI_nU",
+       "baslik": "Kara Kolera: İlk geceyi atlat (5 adım)",
+       "kapak": "assets/img/rehber/video-kolera-tr.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "Laboratuvar",
@@ -1232,7 +1238,13 @@
        "• Climber (from month 4): climbs intact panels and can bite soldiers on the scaffold.",
        "• Black Giant: joins waves coming from cities that have become dead zones.",
        "Blizzard nights cut range and accuracy, except in the light of flares, a burning trench or a tower floodlight."
-      ]
+      ],
+      "video": {
+       "id": "_rtAxlfkJwQ",
+       "baslik": "Black Cholera: survive your first night (5 steps)",
+       "kapak": "assets/img/rehber/video-kolera-en.jpg",
+       "yuklendi": "2026-12-23"
+      }
      },
      {
       "h": "The laboratory",
@@ -1284,7 +1296,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-23"
   },
   {
    "kimlik": "sefer",
