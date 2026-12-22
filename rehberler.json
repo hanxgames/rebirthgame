@@ -133,9 +133,29 @@
       ]
      },
      {
+      "h": "Oyun yavaş çalışıyorsa",
+      "metin": [
+       "Telefonunda oyun takılıyorsa Ayarlar'daki Performans kipini aç: görüntüyü sadeleştirir ve oyunu 30 FPS'te daha akıcı çalıştırır. İstediğin zaman aynı yerden kapatabilirsin; yavaş cihazlarda oyun bunu bir kez kendisi de önerir.",
+       "Oyunu güncel tut: son sürümler giriş seviyesi telefonlarda haritayı aynı görüntüyle çok daha verimli çiziyor."
+      ]
+     },
+     {
+      "h": "Lider adın",
+      "metin": [
+       "Ayarlar'daki Lider adın satırına adını yaz; oyun sana bu adla seslenir. Ad yalnız bu cihazda saklanır, boş bırakırsan kullanılmaz. Bu ayar 2.3.9 ile geldi (iOS'ta bu sürüm çıkınca)."
+      ]
+     },
+     {
       "h": "Harekâttan sonra",
       "metin": [
-       "Zaferden sonra aynı haritada barış döneminde devam edebilirsin. Ana menüde seni daha fazlası bekliyor: Kriz Masası'nın yedi görevi, isyanı yönettiğin Gölge Cephesi modu, ülke yönetimi modu Sefer ve kendi senaryolarını kurduğun Sandbox."
+       "Zaferden sonra aynı haritada barış döneminde devam edebilirsin. Ana menüde seni daha fazlası bekliyor:",
+       "• Kriz Masası'nın yedi görevi.",
+       "• İsyanı yönettiğin Gölge Cephesi modu.",
+       "• Ülke yönetimi modu Sefer.",
+       "• Kendi senaryolarını kurduğun Sandbox ve oyuncuların senaryolarını oynayıp puanladığın Topluluk Haritası.",
+       "• Her hafta herkesin aynı koşullarda yarıştığı Haftalık Etkinlik.",
+       "• Bir rakiple canlı 1v1 oynadığın Çok Oyunculu (Android ve iOS).",
+       "• Kara Kolera etkinliği: \"İkinci Dalga\" 23 Aralık 21:00'de (Türkiye saati) başlıyor, herkese ücretsiz."
       ]
      }
     ]
@@ -268,13 +288,34 @@
       ]
      },
      {
+      "h": "If the game runs slowly",
+      "metin": [
+       "If the game stutters on your phone, turn on Performance mode in Settings: it simplifies the graphics and runs the game more smoothly at 30 FPS. You can turn it off in the same place at any time; on slow devices the game also suggests it once.",
+       "Keep the game updated: recent versions draw the map far more efficiently on entry-level phones, with the same look."
+      ]
+     },
+     {
+      "h": "Your leader name",
+      "metin": [
+       "Type your name in Your leader name in Settings and the game will address you by it. The name is stored only on this device; leave it empty and no name is used. This setting arrived in 2.3.9 (on iOS once that version is out)."
+      ]
+     },
+     {
       "h": "After the campaign",
       "metin": [
-       "After victory you can keep playing the same map in peacetime. More waits on the main menu: the seven missions of the Crisis Desk, the Shadow Front mode where you lead the insurgency, the country-ruling mode Statecraft, and Sandbox, where you build your own scenarios."
+       "After victory you can keep playing the same map in peacetime. More waits on the main menu:",
+       "• The seven missions of the Crisis Desk.",
+       "• The Shadow Front mode, where you lead the insurgency.",
+       "• Statecraft, the country-ruling mode.",
+       "• Sandbox, where you build your own scenarios, and Community Maps, where you play and rate other players' scenarios.",
+       "• The Weekly Event, where everyone competes under the same conditions each week.",
+       "• Multiplayer, a live 1v1 match against another player (Android and iOS).",
+       "• The Black Cholera event: \"The Second Wave\" starts on December 23 at 21:00 (Turkey time), free for everyone."
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   },
   {
    "kimlik": "harekat",
@@ -295,10 +336,11 @@
      {
       "h": "Yeni harekât kurmak",
       "metin": [
-       "Yeni harekât ile harita, senaryo ve doktrin seçersin; Özel harekât ile ayrıca zorluğu (Kolay, Normal, Zor) ayarlarsın.",
+       "Yeni harekât ile harita, senaryo ve doktrin seçersin; Özel harekât ile ayrıca zorluğu (Kolay, Normal, Zor, Çok Zor) ayarlarsın. Çok Zor'da isyan daha hızlı örgütlenir ve gelir daralır; deneyimli koordinatörler içindir.",
        "• Doktrinler: Kalkınmacı Yaklaşım, Güvenlik Öncelikli, Diplomatik Uzlaşı.",
        "• Senaryolar: Standart Harekât, Kuraklık Yılı, Kuşatılmış Başkent, Ateşkesin Ardından, Yalnız Görev. Senaryolar birleştirilebilir; Kuşatma ile Ateşkes aynı oyunda seçilemez.",
-       "Ücretsiz sürümde Tarsel haritası, Standart Harekât ve Kalkınmacı doktrinle tam bir harekât oynanır; diğer haritalar, senaryolar, doktrinler ve Özel harekât Premium ile açılır."
+       "Ücretsiz sürümde Tarsel haritası, Standart Harekât ve Kalkınmacı doktrinle tam bir harekât oynanır; diğer haritalar, senaryolar, doktrinler ve Özel harekât Premium ile açılır.",
+       "Harekât için üç kayıt yuvası vardır. Harekât · Kayıt yuvaları panelinde boş bir yuvada Başlat ile yeni oyun açarsın; bütün yuvalar doluysa yeni oyun seçtiğin yuvanın üstüne yazılır (eski kayıt, yeni oyun kaydedilince silinir)."
       ]
      },
      {
@@ -329,7 +371,7 @@
      {
       "h": "Ordu ve görev modları",
       "metin": [
-       "Kara birlikleri yol ağında, hava birlikleri iller arasında dümdüz hareket eder. Başlıca birlikler: Piyade Bölüğü, Mekanize Birlik (güçlü ama sivil riski yüksek), Jandarma Bölüğü (asayişte çok etkili, yabancı birlik sınırına sayılmaz; Polis Reformu gerekir), Özel Kuvvetler, İstihkâm Bölüğü (inşaatı hızlandırır, tuzak temizler), Yerel Milis (ucuz ama destek düşükse saf değiştirebilir) ve Askerî Akademi'de yetişen Yerel Ordu Taburu.",
+       "Kara birlikleri yol ağında, hava birlikleri iller arasında dümdüz hareket eder. Başlıca birlikler: Piyade Bölüğü, Mekanize Birlik (güçlü ama sivil riski yüksek), Jandarma Bölüğü (asayişte çok etkili, yabancı birlik sınırına sayılmaz; Polis Reformu gerekir), Özel Kuvvetler, İstihkâm Bölüğü (inşaatı hızlandırır, tuzak temizler), Yerel Milis (ucuz ama destek düşükse saf değiştirebilir) ve Askerî Akademi'de yetişen Yerel Ordu Taburu. Beş jandarma bölüğünden sonra her yeni bölüğün aylık bakımı artar; ordu panelinde güncel ek bakımı görürsün.",
        "• Devriye: güvenlik ve istihbarat getirir.",
        "• Taarruz: açığa çıkmış hücrelere saldırır, sivil riski taşır.",
        "• Koruma: bölgeyi ve inşaatı sabotaja karşı korur; çatışmaya girmez ve hücre aramaz."
@@ -384,10 +426,11 @@
      {
       "h": "Setting up a new campaign",
       "metin": [
-       "New campaign lets you pick a map, a scenario and a doctrine; Custom campaign also lets you set the difficulty (Easy, Normal, Hard).",
+       "New campaign lets you pick a map, a scenario and a doctrine; Custom campaign also lets you set the difficulty (Easy, Normal, Hard, Very Hard). On Very Hard the insurgency organizes faster and income shrinks; it is meant for experienced coordinators.",
        "• Doctrines: Development First, Security First, Diplomatic Accord.",
        "• Scenarios: Standard Campaign, Year of Drought, Capital Under Siege, After the Ceasefire, Lone Mission. Scenarios can be combined, but Siege and Ceasefire can't be picked together.",
-       "The free version plays a full campaign on Tarsel with the Standard Campaign and Development First; the other maps, scenarios, doctrines and Custom campaign unlock with Premium."
+       "The free version plays a full campaign on Tarsel with the Standard Campaign and Development First; the other maps, scenarios, doctrines and Custom campaign unlock with Premium.",
+       "Campaigns have three save slots. In the Campaigns · Save slots panel, start a new game in an empty slot; when every slot is full, a new game overwrites the slot you pick (the old save is deleted once the new game is saved)."
       ]
      },
      {
@@ -418,7 +461,7 @@
      {
       "h": "The army and its orders",
       "metin": [
-       "Ground units move along the road network; air units fly straight between districts. The main units: Infantry Company, Mechanized Unit (strong but with high civilian risk), Gendarmerie Company (excellent for public order and outside the foreign troop cap; needs Police Reform), Special Forces, Engineer Company (speeds up construction, clears traps), Local Militia (cheap, but may switch sides when support is low) and the Local Army Battalion trained at the Military Academy.",
+       "Ground units move along the road network; air units fly straight between districts. The main units: Infantry Company, Mechanized Unit (strong but with high civilian risk), Gendarmerie Company (excellent for public order and outside the foreign troop cap; needs Police Reform), Special Forces, Engineer Company (speeds up construction, clears traps), Local Militia (cheap, but may switch sides when support is low) and the Local Army Battalion trained at the Military Academy. After five Gendarmerie companies, each new company costs more upkeep per month; the army panel shows the current extra upkeep.",
        "• Patrol: brings security and intelligence.",
        "• Assault: attacks exposed cells and carries civilian risk.",
        "• Guard: protects the district and construction from sabotage; it doesn't fight or search for cells."
@@ -457,7 +500,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   },
   {
    "kimlik": "cok-oyunculu",
@@ -471,14 +515,14 @@
      {
       "h": "Çok Oyunculu nedir?",
       "metin": [
-       "Android 2.3.0 ile gelen Çok Oyunculu, bir rakiple canlı 1v1 maçtır. Biriniz Misyon'u, diğeriniz Gölge Cephesi'ni (İsyancı) yönetir; aynı haritada, aynı anda. Ana menüdeki mavi küre simgeli Çok Oyunculu düğmesinden girilir; rakibini açık odalardan, Hızlı maçla ya da oda koduyla bulursun.",
-       "Çok Oyunculu şimdilik yalnız Android'de; iOS ve bilgisayar sürümlerinde henüz yok."
+       "2.3.0 ile gelen Çok Oyunculu, bir rakiple canlı 1v1 maçtır. Biriniz Misyon'u, diğeriniz Gölge Cephesi'ni (İsyancı) yönetir; aynı haritada, aynı anda. Ana menüdeki mavi küre simgeli Çok Oyunculu düğmesinden girilir; rakibini açık odalardan, Hızlı maçla ya da oda koduyla bulursun.",
+       "Çok Oyunculu Android'de ve iOS'ta oynanır; bilgisayar sürümünde yok."
       ]
      },
      {
       "h": "Başlamadan önce",
       "metin": [
-       "Oynamak için hesabının Play Games'e bağlı olması gerekir. Misafir hesapla girersen Play Games ile bağlan çıkar; bağlanana kadar Oda kur ve Odaya katıl kullanılamaz."
+       "Oynamak için kalıcı bir hesap gerekir: Android'de Play Games, iOS'ta Game Center. Misafir hesapla girersen Play Games ile bağlan (Android) ya da Game Center ile bağlan (iOS) düğmesi çıkar; bağlanana kadar Oda kur ve Odaya katıl kullanılamaz."
       ]
      },
      {
@@ -526,7 +570,7 @@
      {
       "h": "Erişim: abonelik ve davet",
       "metin": [
-       "Odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsizdir. Oda kurmak için Çok Oyunculu aboneliği (haftalık, aylık ya da 3 aylık; ilk 3 gün ücretsiz deneme, Google Play'den istediğin an iptal) ya da geçerli bir erişim hakkı gerekir.",
+       "Odaya katılmak (listeden, Hızlı maçla ya da kodla) her zaman ücretsizdir. Oda kurmak için Çok Oyunculu aboneliği (haftalık, aylık ya da 3 aylık; mağazada sunulduğunda ilk 3 gün ücretsiz deneme) ya da geçerli bir erişim hakkı gerekir. Aboneliği istediğin an iptal edebilirsin: Android'de Google Play > Abonelikler'den, iOS'ta App Store hesap ayarlarındaki Abonelikler bölümünden; dönemin sonuna dek oynamaya devam edersin.",
        "Arkadaşını davet et ile davet bağlantını paylaşabilirsin: bağlantıyla gelen yeni oyuncu 24 saat erişim kazanır. Tek oyunculu oyunun tamamı abonelik gerektirmez."
       ]
      },
@@ -548,14 +592,14 @@
      {
       "h": "What is Multiplayer?",
       "metin": [
-       "Multiplayer, added in Android 2.3.0, is a live 1v1 match against another player. One of you leads the Mission and the other the Shadow Front (Insurgent), on the same map at the same time. Enter it with the blue globe Multiplayer button on the main menu; find your opponent in open rooms, with Quick match or with a room code.",
-       "For now Multiplayer is Android-only; it is not yet available on iOS or PC."
+       "Multiplayer, added in 2.3.0, is a live 1v1 match against another player. One of you leads the Mission and the other the Shadow Front (Insurgent), on the same map at the same time. Enter it with the blue globe Multiplayer button on the main menu; find your opponent in open rooms, with Quick match or with a room code.",
+       "Multiplayer is available on Android and iOS; it is not in the PC version."
       ]
      },
      {
       "h": "Before you start",
       "metin": [
-       "Your account must be linked to Play Games. If you play as a guest you'll see Connect Play Games; Create room and Join room stay unavailable until you connect."
+       "You need a permanent account: Play Games on Android, Game Center on iOS. If you play as a guest you'll see Connect Play Games (Android) or Connect with Game Center (iOS); Create room and Join room stay unavailable until you connect."
       ]
      },
      {
@@ -603,7 +647,7 @@
      {
       "h": "Access: subscription and invites",
       "metin": [
-       "Joining a room (from the list, with Quick match or with a code) is always free. Creating a room needs a Multiplayer subscription (weekly, monthly or 3 months; 3-day free trial, cancel any time on Google Play) or a valid access pass.",
+       "Joining a room (from the list, with Quick match or with a code) is always free. Creating a room needs a Multiplayer subscription (weekly, monthly or 3 months; a 3-day free trial when the store offers one) or a valid access pass. You can cancel any time: in Google Play > Subscriptions on Android, or under Subscriptions in your App Store account settings on iOS; you keep playing until the end of the period.",
        "Use Invite a friend to share your invite link: a new player who arrives through it gets 24 hours of access. The whole single-player game needs no subscription."
       ]
      },
@@ -616,7 +660,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   },
   {
    "kimlik": "golge-cephesi",
@@ -907,7 +952,7 @@
       "h": "Haftalık Etkinlik nedir?",
       "metin": [
        "Her hafta bir harita ve özel kurallarla gelen yarışmadır. Hafta Pazartesi 00:00'da başlar, Pazar 23:59'da biter (Türkiye saati). Yeni etkinlik için oyunu güncellemen gerekmez.",
-       "Ana menüde Yeni oyun'un üstündeki ayrı renkli düğmeden girilir; düğmede kalan süre ve sıran yazar. Etkin bir hafta yokken düğme görünmez. Haftalık Etkinlik Premium üyelere açıktır; diğer oyuncular kuralları ve ilk 3'ü görebilir."
+       "Ana menüdeki etkinlik afişinden girilir: iki etkinlik birden açıkken solda Haftalık Etkinlik, sağda Kara Kolera afişi yan yana durur. Haftalık afişinde kalan süre ve sıran yazar; etkin bir hafta yokken afiş görünmez. Haftalık Etkinlik Premium üyelere açıktır; diğer oyuncular kuralları ve ilk 3'ü görebilir."
       ]
      },
      {
@@ -919,7 +964,8 @@
      {
       "h": "Haftanın kuralları",
       "metin": [
-       "Kurallar ekranda çip olarak görünür. Örnekler: Durmayan zaman (duraklatma yok), isyanın birden çok ilde başlaması, bütçe ya da yardım çarpanları, kapalı hava gücü, birlik sınırı, felaket şiddeti, isyan hızı, yasaklı girişim ve politikalar. Karargâh kuralı da haftaya göre değişebilir."
+       "Kurallar ekranda çip olarak görünür. Örnekler: Durmayan zaman (duraklatma yok), isyanın birden çok ilde başlaması, bütçe ya da yardım çarpanları, kapalı hava gücü, birlik sınırı, felaket şiddeti, isyan hızı, yasaklı girişim ve politikalar. Karargâh kuralı da haftaya göre değişebilir.",
+       "Haftanın zorluğu Kolay, Normal ya da Zor olur; Haftalık Etkinlik'te Çok Zor kullanılmaz."
       ]
      },
      {
@@ -960,7 +1006,7 @@
       "h": "What is the Weekly Event?",
       "metin": [
        "A competition with a map and special rules every week. The week starts on Monday at 00:00 and ends on Sunday at 23:59 (Turkey time, UTC+3). You don't need to update the game for a new event.",
-       "Enter from the separately coloured button above New game on the main menu; it shows the time left and your rank. The button is hidden when no week is active. The Weekly Event is open to Premium members; other players can see the rules and the top 3."
+       "Enter from the event banner on the main menu: when both events are on, the Weekly Event banner sits on the left and Black Cholera on the right. The Weekly banner shows the time left and your rank; it is hidden when no week is active. The Weekly Event is open to Premium members; other players can see the rules and the top 3."
       ]
      },
      {
@@ -972,7 +1018,8 @@
      {
       "h": "This week's rules",
       "metin": [
-       "Rules show up as chips on screen. Examples: Relentless time (no pausing), the insurgency starting in several districts, budget or aid multipliers, no air power, a unit cap, disaster strength, insurgency speed, banned initiatives and policies. The HQ rule can also change from week to week."
+       "Rules show up as chips on screen. Examples: Relentless time (no pausing), the insurgency starting in several districts, budget or aid multipliers, no air power, a unit cap, disaster strength, insurgency speed, banned initiatives and policies. The HQ rule can also change from week to week.",
+       "The week's difficulty is Easy, Normal or Hard; Very Hard is not used in the Weekly Event."
       ]
      },
      {
@@ -1003,7 +1050,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   },
   {
    "kimlik": "sefer",
@@ -1065,7 +1113,15 @@
      {
       "h": "Ülkene in",
       "metin": [
-       "Ülkeni 3B haritada gör; yatırımları, afetleri ve seçim mitinglerini yerinde izle."
+       "Ülkeni 3B haritada gör; yatırımları, afetleri ve seçim mitinglerini yerinde izle.",
+       "2.3.9'dan beri ülke görünümünde birliklerine emir de verebilirsin (iOS'ta bu sürüm çıkınca)."
+      ]
+     },
+     {
+      "h": "Kayıt yuvaları ve karar koruması",
+      "metin": [
+       "• Sefer'in üç kayıt yuvası var: Sefer · Kayıt yuvaları panelinde boş bir yuvada yeni oyun başlatırsın; bütün yuvalar doluysa yeni oyun seçtiğin yuvanın üstüne yazılır.",
+       "• Karar koruması: kendiliğinden açılan karar kartlarında seçenekler kısa bir süre dokunuşa kapalı kalır, böylece yanlış dokunuşla seçim yapılmaz. Süreyi Ayarlar'daki Karar koruması satırından Kısa, Orta ya da Uzun yaparsın."
       ]
      },
      {
@@ -1136,7 +1192,15 @@
      {
       "h": "Enter your country",
       "metin": [
-       "See your country on the 3D map and watch investments, disasters and election rallies up close."
+       "See your country on the 3D map and watch investments, disasters and election rallies up close.",
+       "Since 2.3.9 you can also give orders to your units in the country view (on iOS once that version is out)."
+      ]
+     },
+     {
+      "h": "Save slots and decision guard",
+      "metin": [
+       "• Statecraft has three save slots: start a new game in an empty slot in the Statecraft · Save slots panel; when every slot is full, a new game overwrites the slot you pick.",
+       "• Decision guard: on decision cards that open by themselves, the options ignore taps for a moment so a stray tap doesn't pick one. Set it to Short, Medium or Long with Decision guard in Settings."
       ]
      },
      {
@@ -1150,7 +1214,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   },
   {
    "kimlik": "sandbox",
@@ -1201,9 +1266,16 @@
       ]
      },
      {
-      "h": "Topluluk senaryoları",
+      "h": "Topluluk Haritası",
       "metin": [
-       "Seçilen senaryoları bu sayfada ve oyunun Haberler bölümünde duyuracağız. İlk senaryo seninki olabilir!"
+       "2.3.3'ten beri Özel oyun açılımındaki Topluluk Haritası satırı oyuncuların senaryolarını bir araya getirir.",
+       "• Yayınla: Senaryomu yayınla ile senaryonu seç, topluluk kurallarını kabul et ve Yayınla'ya dokun. Senaryon HanX Games ekibi inceleyip onaylayınca listeye girer; durumunu (Onay bekliyor, Yayında, Onaylanmadı) Senaryolarım sekmesinde görürsün.",
+       "• Oyna: listeden bir senaryo seç ve Oyna ile tek başına oyna.",
+       "• Puanla: oynadığın senaryoya 1–5 yıldız ver.",
+       "• Sırala ve süz: Öne çıkan, Yeni ve Çok oynanan sekmeleri; harita süzgeci ve yalnız oynayabileceğin senaryoları gösteren Bana açık.",
+       "• Bildir: kurallara aykırı bir senaryoyu Bildir ile HanX Games ekibine ilet; birden çok oyuncu bildirirse senaryo incelemeye alınır.",
+       "Yayınlamak, puan vermek ve bildirmek için kalıcı bir hesap gerekir: Android'de Play Games, iOS'ta Game Center.",
+       "Farkı: Topluluk Haritası'nda senaryon onaydan sonra herkesin listesinde yer alır ve oyuncular onu puanlar. HanX'e gönder ise senaryoyu doğrudan ekibimize yollar; seçtiklerimizi bütün oyunculara etkinlik olarak sunarız."
       ]
      },
      {
@@ -1262,9 +1334,16 @@
       ]
      },
      {
-      "h": "Community scenarios",
+      "h": "Community Maps",
       "metin": [
-       "We'll announce picked scenarios on this page and in the game's News section. The first one could be yours!"
+       "Since 2.3.3 the Community Maps row under Special modes brings players' scenarios together.",
+       "• Publish: tap Publish my scenario, pick your scenario, accept the community rules and tap Publish. It goes on the list once the HanX Games team reviews and approves it; you can see its status (Awaiting approval, Published, Not approved) in the My Scenarios tab.",
+       "• Play: pick a scenario from the list and play it on your own with Play.",
+       "• Rate: give a scenario you played 1–5 stars.",
+       "• Sort and filter: the Featured, New and Most played tabs; a map filter and Available to me, which shows only scenarios you can play.",
+       "• Report: send a scenario that breaks the rules to the HanX Games team with Report; if several players report it, the scenario is put under review.",
+       "Publishing, rating and reporting require a permanent account: Play Games on Android, Game Center on iOS.",
+       "The difference: on Community Maps your scenario appears on everyone's list after approval and players rate it. Send to HanX sends a scenario straight to our team; the ones we pick are offered to every player as events."
       ]
      },
      {
@@ -1277,7 +1356,8 @@
       ]
      }
     ]
-   }
+   },
+   "guncellendi": "2026-12-22"
   }
  ]
 }

@@ -217,14 +217,14 @@ AY = {"tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "
 MET = {
     "tr": {"site": "Site", "haberler": "Haberler", "rehberler": "Rehberler", "topluluk": "Topluluk", "destek": "Destek", "gizlilik": "Gizlilik", "diger": "EN",
            "haber": "Haber", "rehber": "Rehber", "tum_haber": "Tüm haberler", "tum_rehber": "Tüm rehberler", "canli": "Güncel akış ve tepkiler",
-           "diger_haber": "Diğer haberler", "diger_rehber": "Diğer rehberler", "icindekiler": "İçindekiler", "video": "Videoyu izle",
+           "diger_haber": "Diğer haberler", "diger_rehber": "Diğer rehberler", "guncellendi": "Güncellendi", "icindekiler": "İçindekiler", "video": "Videoyu izle",
            "cta_b": "Vilayet seni bekliyor", "cta_a": "Ücretsiz başla · İnternetsiz oyna · 12 dil", "play": "Google Play'den indir",
            "pc": "PC'de oyna", "liste_haber_b": "ReBirth haberleri", "liste_rehber_b": "ReBirth rehberleri",
            "liste_haber_a": "ReBirth: Savaş ve Şehir Kurma'dan duyurular, etkinlikler ve güncelleme notları; en yenisi en üstte.",
            "liste_rehber_a": "ReBirth: Savaş ve Şehir Kurma için başlangıç, mod ve strateji rehberleri.", "guncelleme": "Güncelleme notu"},
     "en": {"site": "Home", "haberler": "News", "rehberler": "Guides", "topluluk": "Community", "destek": "Support", "gizlilik": "Privacy", "diger": "TR",
            "haber": "News", "rehber": "Guide", "tum_haber": "All news", "tum_rehber": "All guides", "canli": "Live feed and reactions",
-           "diger_haber": "More news", "diger_rehber": "More guides", "icindekiler": "Contents", "video": "Watch the video",
+           "diger_haber": "More news", "diger_rehber": "More guides", "guncellendi": "Updated", "icindekiler": "Contents", "video": "Watch the video",
            "cta_b": "The province is waiting", "cta_a": "Free to start · Plays offline · 12 languages", "play": "Get it on Google Play",
            "pc": "Play on PC", "liste_haber_b": "ReBirth news", "liste_rehber_b": "ReBirth guides",
            "liste_haber_a": "Announcements, events and patch notes from ReBirth: Offline War Strategy, newest first.",
@@ -372,11 +372,14 @@ def sayfa(dil, yol, alt_yol, tur, baslik, aciklama, gorsel, ld, kicker, h1, meta
        "kicker": kicker, "h1": e(h1), "meta": meta, "icerik": icerik, "play": PLAY_URL, "tur": tur}
 
 
-def makale_ld(tip, dil, url, baslik, aciklama, gorsel, tarih):
-    return {"@context": "https://schema.org", "@type": tip, "headline": baslik[:110], "description": aciklama,
+def makale_ld(tip, dil, url, baslik, aciklama, gorsel, tarih, guncel=None):
+    ld = {"@context": "https://schema.org", "@type": tip, "headline": baslik[:110], "description": aciklama,
             "image": [SITE + "/" + gorsel], "datePublished": tarih, "inLanguage": dil, "mainEntityOfPage": url,
             "author": {"@type": "Organization", "name": "HanX Games", "url": "https://hanxgames.net/"}, "publisher": YAYINCI,
             "about": {"@type": "VideoGame", "name": "ReBirth", "url": SITE + "/"}}
+    if guncel and guncel > tarih:
+        ld["dateModified"] = guncel   # rehber metni oyunla birlikte güncellenince (rehberler.json "guncellendi")
+    return ld
 
 
 def kart_listesi(ogeler, dil):
@@ -562,9 +565,13 @@ def rehber_sayfalari():
             parcalar.append(kart_listesi([("%s/%s/" % (Y["rehber"], x[dil]["adres"]), x[dil]["baslik"], x[dil]["ozet"], x["gorsel"], None, None)
                                           for x in digerleri], dil))
             parcalar.append(rehber_paylas(r, d, dil, url))
-            ld = makale_ld("Article", dil, url, d["baslik"], d["ozet"], r["gorsel"], r["tarih"])
+            guncel = r.get("guncellendi")
+            ld = makale_ld("Article", dil, url, d["baslik"], d["ozet"], r["gorsel"], r["tarih"], guncel)
+            ust = "%s · %s" % (e(m["rehber"]), e(tarih_metni(r["tarih"], dil)))
+            if guncel and guncel > r["tarih"]:
+                ust += " · %s %s" % (e(m["guncellendi"]), e(tarih_metni(guncel, dil)))
             s = sayfa(dil, yol, alt, "rehber", d["baslik"], d["ozet"], r["gorsel"], ld,
-                      "%s · %s" % (e(m["rehber"]), e(tarih_metni(r["tarih"], dil))), d["baslik"], e(m["rehberler"]) + " · ReBirth",
+                      ust, d["baslik"], e(m["rehberler"]) + " · ReBirth",
                       "\n".join(parcalar))
             if yaz(yol + "index.html", s):
                 degisen.append(yol)
