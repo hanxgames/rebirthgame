@@ -1,5 +1,5 @@
 /* ReBirth tanıtım sitesi — metinler (TR / EN). Anahtarlar index.html'de data-i18n, data-i18n-html, data-i18n-attr ile kullanılır. */
-window.RB_I18N_SURUM = 4; // js/i18n/<dil>.js önbellek sürümü (dil.js); dil dosyaları değişince artır
+window.RB_I18N_SURUM = 5; // js/i18n/<dil>.js önbellek sürümü (dil.js); dil dosyaları değişince artır
 window.RB_I18N = {
   tr: {
     "meta.title": "ReBirth: Savaş ve Şehir Kurma — İnternetsiz 3D Strateji Oyunu",
@@ -143,6 +143,7 @@ window.RB_I18N = {
     "faq.q5": "Bir harekât ne kadar sürer?", "faq.a5": "Tam bir harekât birkaç saat sürer ve kaldığınız yerden devam eder. Kriz Masası görevleri tek bir oturuma sığar.",
     "faq.q6": "Rebel Inc. benzeri mi?", "faq.a6": "Aynı türden: yeniden inşa ile isyanla mücadeleyi birleştirir. ReBirth bunu beş felaket haritası, 3D bir dünya, hava kuvvetleri ve kriz görevleriyle genişletir.",
 
+    "cta.discord": "Discord'a katıl",
     "cta.title": "Vilayet sizi bekliyor",
     "cta.lead": "İndirin, ilk girişimi başlatın ve Tarsel'in yeniden doğuşunu izleyin.",
     "foot.studio": "Bir HanX Games yapımı",
@@ -293,6 +294,7 @@ window.RB_I18N = {
     "faq.q5": "How long is a campaign?", "faq.a5": "A full campaign takes a few hours and picks up where you left off. Crisis Desk missions fit in a single session.",
     "faq.q6": "Is it like Rebel Inc.?", "faq.a6": "Same family: it blends rebuilding with counter-insurgency. ReBirth expands it with five disaster maps, a 3D world, an air force and crisis missions.",
 
+    "cta.discord": "Join our Discord",
     "cta.title": "The province is waiting",
     "cta.lead": "Download, start your first initiative and watch Tarsel rise again.",
     "foot.studio": "A HanX Games production",

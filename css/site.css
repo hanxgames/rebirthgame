@@ -47,6 +47,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn--ghost { border: 1px solid var(--line2); color: var(--text); background: rgba(25,24,23,.35); backdrop-filter: blur(6px); }
 .btn--ghost:hover { border-color: var(--accent); color: var(--accent-h); }
 .sale-badge { font-family: var(--f-caps); font-weight: 800; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; background: var(--bad); color: #fff; line-height: 1.2; }
+.btn--discord { background: #4f5bdc; color: #fff; }
+.btn--discord:hover { background: #5865F2; }
 .btn--lg { padding: 18px 28px; font-size: 16px; }
 .btn--sm { padding: 9px 16px; font-size: 13px; }
 .pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-caps); font-weight: 700; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 4px 10px; border-radius: 99px; font-style: normal; }
@@ -96,6 +98,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .nav__links a:hover::after, .nav__links a.is-active::after { right: 0; }
 .nav__right { display: flex; align-items: center; gap: 12px; }
 .nav__sound { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line2); display: grid; place-items: center; }
+.nav__discord { color: var(--cream2); transition: color .2s, border-color .2s, background .2s; }
+.nav__discord svg { width: 20px; height: 20px; fill: currentColor; }
+.nav__discord:hover, .nav__discord:focus-visible { color: #fff; background: #5865F2; border-color: #5865F2; }
 .eq { display: flex; align-items: flex-end; gap: 2px; height: 14px; }
 .eq i { width: 3px; height: 4px; background: var(--muted); border-radius: 1px; }
 .nav__sound[aria-pressed="true"] { border-color: var(--accent); }
@@ -116,6 +121,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .nav.is-menu::after { opacity: 0; }
   .nav__burger { display: block; }
 }
+/* dizüstü genişliği: 12 bağlantı + simgeler tek satırda kalsın */
+@media (min-width: 1181px) and (max-width: 1459px) { .nav { gap: 14px; } .nav__links { font-size: 13px; letter-spacing: .05em; gap: 12px; white-space: nowrap; } .nav__right { gap: 8px; } .nav__play { white-space: nowrap; padding: 9px 12px; } }
 @media (max-width: 520px) { .nav__play { display: none; } .nav { padding-left: 16px; padding-right: 16px; } }
 /* site sayfaları (Haberler, Rehberler, Topluluk): sayfa içi çapalardan çizgiyle ayrılır, vurgu renginde */
 .nav__links a.nav__ext { color: var(--accent); }

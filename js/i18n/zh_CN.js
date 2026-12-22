@@ -260,6 +260,7 @@ window.RB_I18N["zh_CN"] = {
  "faq.a5": "完整的一场战役需要数小时，并可从上次中断处继续。危机应对室任务一次即可玩完。",
  "faq.q6": "和Rebel Inc.类似吗？",
  "faq.a6": "属于同一类型：将重建与反叛乱融为一体。ReBirth在此基础上加入了五张灾害地图、3D世界、空军和危机任务。",
+ "cta.discord": "加入 Discord",
  "cta.title": "全省都在等你",
  "cta.lead": "立即下载，启动你的第一项举措，见证Tarsel重获新生。",
  "foot.studio": "HanX Games 出品",

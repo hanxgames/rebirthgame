@@ -31,6 +31,7 @@ const GONDERI_DILLERI = [["tr", "Türkçe"], ["en", "English"], ["es", "Español
   ["fr", "Français"], ["id", "Bahasa Indonesia"], ["ru", "Русский"], ["ja", "日本語"], ["ko", "한국어"], ["zh_CN", "简体中文"], ["zh_TW", "繁體中文"]];
 
 const S = {
+  "discord": { tr: "Discord'a katıl", en: "Join our Discord", es: "Únete a nuestro Discord", pt_BR: "Entre no nosso Discord", de: "Discord beitreten", fr: "Rejoindre le Discord", id: "Gabung Discord kami", ja: "Discordに参加", ko: "Discord 참여하기", zh_CN: "加入 Discord", zh_TW: "加入 Discord" },
   "title": { tr: "Topluluk", en: "Community", es: "Comunidad", pt_BR: "Comunidade", de: "Community", fr: "Communauté", id: "Komunitas", ja: "コミュニティ", ko: "커뮤니티", zh_CN: "社区", zh_TW: "社群" },
   "nav.home": { tr: "Site", en: "Home", es: "Inicio", pt_BR: "Início", de: "Startseite", fr: "Accueil", id: "Beranda", ja: "ホーム", ko: "홈", zh_CN: "首页", zh_TW: "首頁" },
   "nav.news": { tr: "Haberler", en: "News", es: "Noticias", pt_BR: "Notícias", de: "News", fr: "Actualités", id: "Berita", ja: "ニュース", ko: "뉴스", zh_CN: "新闻", zh_TW: "新聞" },

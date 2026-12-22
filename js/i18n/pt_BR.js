@@ -260,6 +260,7 @@ window.RB_I18N["pt_BR"] = {
  "faq.a5": "Uma campanha completa leva algumas horas e continua de onde você parou. As missões da Mesa de Crise cabem em uma única sessão.",
  "faq.q6": "É parecido com Rebel Inc.?",
  "faq.a6": "É da mesma família: mistura reconstrução com contrainsurgência. ReBirth vai além com cinco mapas de catástrofes, um mundo 3D, força aérea e missões de crise.",
+ "cta.discord": "Entre no nosso Discord",
  "cta.title": "A província está esperando",
  "cta.lead": "Baixe, lance sua primeira iniciativa e veja Tarsel renascer.",
  "foot.studio": "Uma produção HanX Games",

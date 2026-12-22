@@ -260,6 +260,7 @@ window.RB_I18N["id"] = {
  "faq.a5": "Satu operasi penuh memakan waktu beberapa jam dan bisa dilanjutkan dari titik terakhir kamu bermain. Misi Pusat Krisis cukup dimainkan dalam satu sesi.",
  "faq.q6": "Apakah mirip Rebel Inc.?",
  "faq.a6": "Satu keluarga: memadukan pembangunan kembali dengan kontra-pemberontakan. ReBirth memperluasnya dengan lima peta bencana, dunia 3D, angkatan udara, dan misi krisis.",
+ "cta.discord": "Gabung Discord kami",
  "cta.title": "Provinsi menantimu",
  "cta.lead": "Unduh, mulai program pertamamu, dan saksikan Tarsel bangkit kembali.",
  "foot.studio": "Produksi HanX Games",

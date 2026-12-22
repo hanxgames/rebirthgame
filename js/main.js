@@ -569,7 +569,7 @@
       .from(".hero__sun .sunmark__bars rect", { scaleX: 0, transformOrigin: "50% 50%", duration: 0.5, stagger: 0.08 }, 1.0)
       .from(".hero__slogan", { y: 30, opacity: 0, duration: 0.9 }, 1.0)
       .from(".hero__lead", { y: 20, opacity: 0, duration: 0.8 }, 1.15)
-      .from(".hero__ctas > *", { y: 20, opacity: 0, duration: 0.7, stagger: 0.1, clearProps: "transform" }, 1.3)
+      .from("#hero .hero__ctas > *", { y: 20, opacity: 0, duration: 0.7, stagger: 0.1, clearProps: "transform" }, 1.3)
       .from(".hero__meta", { opacity: 0, duration: 0.8 }, 1.5)
       .from(".ticker", { yPercent: 100, duration: 0.8 }, 1.4);
   }

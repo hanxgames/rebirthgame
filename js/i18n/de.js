@@ -260,6 +260,7 @@ window.RB_I18N["de"] = {
  "faq.a5": "Ein kompletter Einsatz dauert ein paar Stunden, und du machst genau dort weiter, wo du aufgehört hast. Krisenstab-Missionen passen in eine einzige Sitzung.",
  "faq.q6": "Ist es wie Rebel Inc.?",
  "faq.a6": "Aus derselben Familie: Es verbindet Wiederaufbau mit Aufstandsbekämpfung. ReBirth erweitert das um fünf Katastrophenkarten, eine 3D-Welt, eine Luftwaffe und Krisenmissionen.",
+ "cta.discord": "Discord beitreten",
  "cta.title": "Die Provinz wartet",
  "cta.lead": "Lade es herunter, starte dein erstes Projekt und sieh zu, wie Tarsel wieder aufersteht.",
  "foot.studio": "Eine Produktion von HanX Games",
