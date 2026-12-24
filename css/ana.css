@@ -406,7 +406,9 @@ h2, h3, p, figure { margin: 0; }
 .arc-tab:hover { transform: none; background: var(--bg3); }
 .arc-tab.is-on { background: var(--accent); color: var(--ink); }
 .arc-tab.is-on span, .arc-tab.is-on .arc-tab__best { color: var(--ink); }
-.arc-tab b { font-size: 19px; text-transform: none; }
+.arc-tab b { font-size: 19px; text-transform: none; min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+.arc-tab { min-width: 0; grid-template-columns: 40px minmax(0, 1fr); }
+@media (max-width: 480px) { .arc-tab { grid-template-columns: 28px minmax(0, 1fr); column-gap: 8px; padding: 12px 10px; align-items: center; } .arc-tab__ico { width: 28px; height: 28px; font-size: 16px; } .arc-tab b { font-size: 17px; } }
 .paper { transform: none; box-shadow: none; padding: clamp(24px, 4vw, 56px); }
 .paper__mast { font-size: 17px; text-transform: none; font-weight: 600; }
 .paper__name { line-height: 1; }
