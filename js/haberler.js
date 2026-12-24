@@ -95,6 +95,8 @@
       if (!d || typeof d !== "object") return;
       var adres = String(d.baglanti || "");
       if (adres === "" || adres === "detay") { detay = true; return; }
+      // film.html oyun için dile göre yönlendirir; sitede düğme doğrudan sayfanın dilindeki videoya gider
+      if (/^https:\/\/rebirthgame\.tr\/film\.html$/.test(adres) && k.video) adres = (dil() === "tr" ? k.video.tr : k.video.en) || adres;
       if (!IZINLI.test(adres)) return;
       var yazi = typeof d.metin === "string" ? d.metin : metin(d.metin);
       if (!yazi) return;

@@ -38,20 +38,20 @@
     "pl": "ReBirth 2.4.0: zupełnie nowy wygląd"
    },
    "ozet": {
-    "tr": "En büyük görsel güncellememiz: haritalar baştan yapıldı, bütün arayüz yenilendi, Meclis ve Konsey salonları yeniden kuruldu, yeni efektler geldi.",
-    "en": "Our biggest visual update: maps rebuilt, the whole interface redesigned, new Parliament and Council halls, and new effects.",
-    "es": "Nuestra mayor actualización visual: mapas rehechos, interfaz renovada, nuevas salas del Parlamento y del Consejo, y nuevos efectos.",
-    "pt_BR": "Nossa maior atualização visual: mapas refeitos, interface toda renovada, novos salões do Parlamento e do Conselho e novos efeitos.",
-    "de": "Unser größtes Grafik-Update: neu gebaute Karten, komplett neue Oberfläche, neue Säle für Parlament und Rat und neue Effekte.",
-    "fr": "Notre plus grande mise à jour visuelle : cartes refaites, interface repensée, nouvelles salles du Parlement et du Conseil, nouveaux effets.",
-    "id": "Pembaruan visual terbesar kami: peta dibangun ulang, seluruh antarmuka diperbarui, aula Parlemen dan Dewan yang baru, serta efek baru.",
-    "ja": "史上最大のビジュアル更新：マップを一新、インターフェースを全面刷新、議会と評議会のホールも新しくなり、新エフェクトも登場。",
-    "ko": "역대 최대 비주얼 업데이트: 새로 제작한 지도, 전면 개편된 인터페이스, 새로운 의회와 평의회 홀, 새 효과.",
-    "zh_CN": "史上最大视觉更新：地图全面重制，界面焕然一新，全新的议会与理事会大厅，还有全新特效。",
-    "zh_TW": "史上最大視覺更新：地圖全面重製，介面煥然一新，全新的議會與理事會大廳，還有全新特效。",
-    "ru": "Наше крупнейшее визуальное обновление: карты созданы заново, полностью новый интерфейс, новые залы Парламента и Совета, новые эффекты.",
-    "ar": "أكبر تحديث بصري لدينا: خرائط أُعيد بناؤها، وواجهة جديدة بالكامل، وقاعتان جديدتان للبرلمان والمجلس، ومؤثرات جديدة.",
-    "pl": "Nasza największa aktualizacja graficzna: mapy zbudowane od nowa, odnowiony interfejs, nowe sale Parlamentu i Rady oraz nowe efekty."
+    "tr": "En büyük görsel güncellememiz: haritalar baştan yapıldı, bütün arayüz yenilendi, Meclis ve Konsey salonları yeniden kuruldu, yeni efektler geldi. Yeni filmi izle!",
+    "en": "Our biggest visual update: maps rebuilt, the whole interface redesigned, new Parliament and Council halls, and new effects. Watch the new film!",
+    "es": "Nuestra mayor actualización visual: mapas rehechos, interfaz renovada, nuevas salas del Parlamento y del Consejo, y nuevos efectos. ¡Mira el nuevo tráiler!",
+    "pt_BR": "Nossa maior atualização visual: mapas refeitos, interface toda renovada, novos salões do Parlamento e do Conselho e novos efeitos. Assista ao novo filme!",
+    "de": "Unser größtes Grafik-Update: neu gebaute Karten, komplett neue Oberfläche, neue Säle für Parlament und Rat und neue Effekte. Sieh dir den neuen Film an!",
+    "fr": "Notre plus grande mise à jour visuelle : cartes refaites, interface repensée, nouvelles salles du Parlement et du Conseil, nouveaux effets. Regardez le nouveau film !",
+    "id": "Pembaruan visual terbesar kami: peta dibangun ulang, seluruh antarmuka diperbarui, aula Parlemen dan Dewan yang baru, serta efek baru. Tonton film barunya!",
+    "ja": "史上最大のビジュアル更新：マップを一新、インターフェースを全面刷新、議会と評議会のホールも新しくなり、新エフェクトも登場。新しい映像をチェック！",
+    "ko": "역대 최대 비주얼 업데이트: 새로 제작한 지도, 전면 개편된 인터페이스, 새로운 의회와 평의회 홀, 새 효과. 새 영상을 확인하세요!",
+    "zh_CN": "史上最大视觉更新：地图全面重制，界面焕然一新，全新的议会与理事会大厅，还有全新特效。快来观看新影片！",
+    "zh_TW": "史上最大視覺更新：地圖全面重製，介面煥然一新，全新的議會與理事會大廳，還有全新特效。快來觀看新影片！",
+    "ru": "Наше крупнейшее визуальное обновление: карты созданы заново, полностью новый интерфейс, новые залы Парламента и Совета, новые эффекты. Смотрите новый фильм!",
+    "ar": "أكبر تحديث بصري لدينا: خرائط أُعيد بناؤها، وواجهة جديدة بالكامل، وقاعتان جديدتان للبرلمان والمجلس، ومؤثرات جديدة. شاهد الفيلم الجديد!",
+    "pl": "Nasza największa aktualizacja graficzna: mapy zbudowane od nowa, odnowiony interfejs, nowe sale Parlamentu i Rady oraz nowe efekty. Obejrzyj nowy film!"
    },
    "metin": {
     "tr": [
@@ -159,8 +159,178 @@
     "pc"
    ],
    "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-12-24-yepyeni-gorunum-2-4-0-cc0b81.jpg",
+   "gorsel": "assets/img/haber/2026-12-24-yepyeni-gorunum-2-4-0-d82691.jpg",
    "eklendi": "2026-12-24T10:51:19.583524Z",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Filmi izle",
+      "en": "Watch the film",
+      "es": "Ver el tráiler",
+      "pt_BR": "Ver o filme",
+      "de": "Film ansehen",
+      "fr": "Voir le film",
+      "id": "Tonton film",
+      "ja": "映像を見る",
+      "ko": "영상 보기",
+      "zh_CN": "观看影片",
+      "zh_TW": "觀看影片",
+      "ru": "Смотреть фильм",
+      "ar": "شاهد الفيلم",
+      "pl": "Obejrzyj film"
+     },
+     "baglanti": "detay",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "video": {
+    "tr": "https://youtu.be/lbI2z1j_ER4",
+    "en": "https://youtu.be/zxwfF60-wj8",
+    "kapak": "assets/video/haber/2026-12-24-yepyeni-gorunum-2-4-0-kapak-6b2377.jpg"
+   },
+   "tur": "haberler"
+  },
+  "2026-12-24-yeni-film": {
+   "id": "2026-12-24-yeni-film",
+   "tarih": "2026-12-24",
+   "etiket": {
+    "tr": "Film",
+    "en": "Film",
+    "es": "Tráiler",
+    "pt_BR": "Trailer",
+    "de": "Trailer",
+    "fr": "Film",
+    "id": "Trailer",
+    "ja": "映像",
+    "ko": "영상",
+    "zh_CN": "影片",
+    "zh_TW": "影片",
+    "ru": "Трейлер",
+    "ar": "فيلم",
+    "pl": "Zwiastun"
+   },
+   "baslik": {
+    "tr": "Yeni filmimiz yayında: izle, beğen, yorum yaz",
+    "en": "Our new trailer is out: watch, like, comment",
+    "es": "Nuevo tráiler: míralo, dale me gusta y comenta",
+    "pt_BR": "Nosso novo trailer já saiu: assista, curta e comente",
+    "de": "Unser neuer Trailer ist da: ansehen, liken, kommentieren",
+    "fr": "Nouvelle bande-annonce : regardez, aimez, commentez",
+    "id": "Trailer baru: tonton, sukai, komentari",
+    "ja": "新トレーラー公開：見て、高評価、コメントを！",
+    "ko": "새 트레일러 공개: 시청하고 좋아요와 댓글을 남겨 주세요",
+    "zh_CN": "全新预告片上线：观看、点赞、评论",
+    "zh_TW": "全新預告片上線：觀看、按讚、留言",
+    "ru": "Наш новый трейлер вышел: смотрите, ставьте лайк, комментируйте",
+    "ar": "مقطعنا الدعائي الجديد متاح الآن: شاهد وأعجب وعلّق",
+    "pl": "Nasz nowy zwiastun już jest: obejrzyj, polub, skomentuj"
+   },
+   "ozet": {
+    "tr": "ReBirth'ün yeni sinematik filmi YouTube'da! İzle, beğen ve yorumunu yaz: desteğin daha çok oyuncuya ulaşmamızı sağlıyor.",
+    "en": "ReBirth's new cinematic trailer is on YouTube! Watch it, like it and leave a comment: your support helps us reach more players.",
+    "es": "¡El nuevo tráiler de ReBirth está en YouTube! Míralo, dale me gusta y comenta: así nos ayudas a llegar a más jugadores.",
+    "pt_BR": "O novo trailer de ReBirth está no YouTube! Assista, curta e comente: seu apoio nos ajuda a alcançar mais jogadores.",
+    "de": "Der neue ReBirth-Trailer ist auf YouTube! Ansehen, liken, kommentieren: So hilfst du uns, mehr Spieler zu erreichen.",
+    "fr": "La nouvelle bande-annonce de ReBirth est sur YouTube ! Regardez, aimez, commentez : vous nous aidez à toucher plus de joueurs.",
+    "id": "Trailer baru ReBirth ada di YouTube! Tonton, sukai, komentari: bantu kami menjangkau lebih banyak pemain.",
+    "ja": "ReBirthの新しいシネマティックトレーラーをYouTubeで公開！ぜひ視聴して、高評価とコメントをお願いします。皆さんの応援が、より多くのプレイヤーに届く力になります。",
+    "ko": "ReBirth의 새 시네마틱 트레일러가 YouTube에 공개되었습니다! 시청하고 좋아요와 댓글을 남겨 주세요. 여러분의 응원이 더 많은 플레이어를 만나는 힘이 됩니다.",
+    "zh_CN": "ReBirth 全新电影级预告片已在 YouTube 上线！欢迎观看、点赞并留下评论：你的支持能帮助我们触及更多玩家。",
+    "zh_TW": "ReBirth 全新電影級預告片已在 YouTube 上線！歡迎觀看、按讚並留言：你的支持能幫助我們觸及更多玩家。",
+    "ru": "Новый трейлер ReBirth уже на YouTube! Смотрите, ставьте лайк, комментируйте: так вы помогаете нам найти больше игроков.",
+    "ar": "المقطع الدعائي السينمائي الجديد للعبة ReBirth متاح على YouTube! شاهده وأعجب به واترك تعليقًا: دعمك يساعدنا على الوصول إلى المزيد من اللاعبين.",
+    "pl": "Nowy zwiastun ReBirth jest już na YouTube! Obejrzyj, polub i skomentuj: pomagasz nam dotrzeć do większej liczby graczy."
+   },
+   "metin": {
+    "tr": [
+     "ReBirth'ün yeni sinematik filmi YouTube'da! İzle, beğen ve yorumunu yaz: desteğin daha çok oyuncuya ulaşmamızı sağlıyor.",
+     "En sevdiğin sahneyi yorumlara yaz. Desteğin için teşekkürler!"
+    ],
+    "en": [
+     "ReBirth's new cinematic trailer is on YouTube! Watch it, like it and leave a comment: your support helps us reach more players.",
+     "Tell us your favorite scene in the comments. Thank you for your support!"
+    ],
+    "es": [
+     "¡El nuevo tráiler de ReBirth está en YouTube! Míralo, dale me gusta y comenta: así nos ayudas a llegar a más jugadores.",
+     "Cuéntanos tu escena favorita en los comentarios. ¡Gracias por tu apoyo!"
+    ],
+    "pt_BR": [
+     "O novo trailer de ReBirth está no YouTube! Assista, curta e comente: seu apoio nos ajuda a alcançar mais jogadores.",
+     "Conte sua cena favorita nos comentários. Obrigado pelo apoio!"
+    ],
+    "de": [
+     "Der neue ReBirth-Trailer ist auf YouTube! Ansehen, liken, kommentieren: So hilfst du uns, mehr Spieler zu erreichen.",
+     "Schreib uns deine Lieblingsszene in die Kommentare. Danke für deine Unterstützung!"
+    ],
+    "fr": [
+     "La nouvelle bande-annonce de ReBirth est sur YouTube ! Regardez, aimez, commentez : vous nous aidez à toucher plus de joueurs.",
+     "Dites-nous votre scène préférée en commentaire. Merci pour votre soutien !"
+    ],
+    "id": [
+     "Trailer baru ReBirth ada di YouTube! Tonton, sukai, komentari: bantu kami menjangkau lebih banyak pemain.",
+     "Tulis adegan favoritmu di komentar. Terima kasih atas dukunganmu!"
+    ],
+    "ja": [
+     "ReBirthの新しいシネマティックトレーラーをYouTubeで公開！ぜひ視聴して、高評価とコメントをお願いします。皆さんの応援が、より多くのプレイヤーに届く力になります。",
+     "お気に入りのシーンをコメントで教えてください。応援ありがとうございます！"
+    ],
+    "ko": [
+     "ReBirth의 새 시네마틱 트레일러가 YouTube에 공개되었습니다! 시청하고 좋아요와 댓글을 남겨 주세요. 여러분의 응원이 더 많은 플레이어를 만나는 힘이 됩니다.",
+     "가장 마음에 든 장면을 댓글로 알려 주세요. 응원해 주셔서 감사합니다!"
+    ],
+    "zh_CN": [
+     "ReBirth 全新电影级预告片已在 YouTube 上线！欢迎观看、点赞并留下评论：你的支持能帮助我们触及更多玩家。",
+     "在评论里告诉我们你最喜欢的场景。感谢你的支持！"
+    ],
+    "zh_TW": [
+     "ReBirth 全新電影級預告片已在 YouTube 上線！歡迎觀看、按讚並留言：你的支持能幫助我們觸及更多玩家。",
+     "在留言裡告訴我們你最喜歡的場景。感謝你的支持！"
+    ],
+    "ru": [
+     "Новый трейлер ReBirth уже на YouTube! Смотрите, ставьте лайк, комментируйте: так вы помогаете нам найти больше игроков.",
+     "Напишите в комментариях, какая сцена понравилась вам больше всего. Спасибо за поддержку!"
+    ],
+    "ar": [
+     "المقطع الدعائي السينمائي الجديد للعبة ReBirth متاح على YouTube! شاهده وأعجب به واترك تعليقًا: دعمك يساعدنا على الوصول إلى المزيد من اللاعبين.",
+     "أخبرنا في التعليقات بمشهدك المفضل. شكرًا لدعمك!"
+    ],
+    "pl": [
+     "Nowy zwiastun ReBirth jest już na YouTube! Obejrzyj, polub i skomentuj: pomagasz nam dotrzeć do większej liczby graczy.",
+     "Napisz w komentarzu, która scena podobała ci się najbardziej. Dziękujemy za wsparcie!"
+    ]
+   },
+   "video": {
+    "tr": "https://www.youtube.com/watch?v=lbI2z1j_ER4",
+    "en": "https://www.youtube.com/watch?v=zxwfF60-wj8",
+    "kapak": "assets/video/haber/2026-12-24-yeni-film-kapak-6b2377.jpg"
+   },
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "YouTube'da izle",
+      "en": "Watch on YouTube",
+      "es": "Ver en YouTube",
+      "pt_BR": "Assistir no YouTube",
+      "de": "Auf YouTube ansehen",
+      "fr": "Voir sur YouTube",
+      "id": "Tonton di YouTube",
+      "ja": "YouTubeで見る",
+      "ko": "YouTube에서 보기",
+      "zh_CN": "在 YouTube 上观看",
+      "zh_TW": "在 YouTube 上觀看",
+      "ru": "Смотреть на YouTube",
+      "ar": "شاهد على YouTube",
+      "pl": "Obejrzyj na YouTube"
+     },
+     "baglanti": "https://rebirthgame.tr/film.html",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-24-yeni-film-cc0b81.jpg",
+   "eklendi": "2026-12-24T17:00:48.770053Z",
    "tur": "haberler"
   },
   "2026-12-24-guncelleme-2-4-1": {
@@ -1552,7 +1722,6 @@
    "tepki": "kalp",
    "gorsel": "assets/img/haber/2026-12-19-discord-sunucusu-c135cc.jpg",
    "eklendi": "2026-12-19T17:02:26.956951Z",
-   "sabitle": true,
    "tur": "haberler"
   },
   "2026-12-15-yeni-dil-anketi": {

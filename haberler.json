@@ -1,144 +1,148 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-24T14:57:04Z",
+ "guncelleme": "2026-12-24T17:00:49Z",
  "haberler": [
   {
-   "id": "2026-12-19-discord-sunucusu",
-   "tarih": "2026-12-19",
+   "id": "2026-12-24-yeni-film",
+   "tarih": "2026-12-24",
    "etiket": {
-    "tr": "Topluluk",
-    "en": "Community",
-    "es": "Comunidad",
-    "pt_BR": "Comunidade",
-    "de": "Community",
-    "fr": "Communauté",
-    "id": "Komunitas",
-    "ja": "コミュニティ",
-    "ko": "커뮤니티",
-    "zh_CN": "社区",
-    "zh_TW": "社群",
-    "ru": "Сообщество"
+    "tr": "Film",
+    "en": "Film",
+    "es": "Tráiler",
+    "pt_BR": "Trailer",
+    "de": "Trailer",
+    "fr": "Film",
+    "id": "Trailer",
+    "ja": "映像",
+    "ko": "영상",
+    "zh_CN": "影片",
+    "zh_TW": "影片",
+    "ru": "Трейлер",
+    "ar": "فيلم",
+    "pl": "Zwiastun"
    },
    "baslik": {
-    "tr": "ReBirth Discord sunucusu açıldı",
-    "en": "The ReBirth Discord server is open",
-    "es": "¡Abrimos el servidor de Discord de ReBirth!",
-    "pt_BR": "O servidor do ReBirth no Discord está aberto",
-    "de": "Der ReBirth-Discord-Server ist da",
-    "fr": "Le serveur Discord de ReBirth est ouvert",
-    "id": "Server Discord ReBirth sudah dibuka",
-    "ja": "ReBirth公式Discordサーバー開設！",
-    "ko": "ReBirth 디스코드 서버가 열렸습니다",
-    "zh_CN": "ReBirth Discord 服务器正式开放",
-    "zh_TW": "ReBirth Discord 伺服器正式開放",
-    "ru": "Открыт Discord-сервер ReBirth"
+    "tr": "Yeni filmimiz yayında: izle, beğen, yorum yaz",
+    "en": "Our new trailer is out: watch, like, comment",
+    "es": "Nuevo tráiler: míralo, dale me gusta y comenta",
+    "pt_BR": "Nosso novo trailer já saiu: assista, curta e comente",
+    "de": "Unser neuer Trailer ist da: ansehen, liken, kommentieren",
+    "fr": "Nouvelle bande-annonce : regardez, aimez, commentez",
+    "id": "Trailer baru: tonton, sukai, komentari",
+    "ja": "新トレーラー公開：見て、高評価、コメントを！",
+    "ko": "새 트레일러 공개: 시청하고 좋아요와 댓글을 남겨 주세요",
+    "zh_CN": "全新预告片上线：观看、点赞、评论",
+    "zh_TW": "全新預告片上線：觀看、按讚、留言",
+    "ru": "Наш новый трейлер вышел: смотрите, ставьте лайк, комментируйте",
+    "ar": "مقطعنا الدعائي الجديد متاح الآن: شاهد وأعجب وعلّق",
+    "pl": "Nasz nowy zwiastun już jest: obejrzyj, polub, skomentuj"
    },
    "ozet": {
-    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş. Katılmak için dokun!",
-    "en": "Our official Discord server is open! Talk directly with the developers and share your ideas and bug reports. Tap to join!",
-    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores y comparte ideas y errores. ¡Toca para unirte!",
-    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores e envie ideias e bugs. Toque para entrar!",
-    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern und teile Ideen und Fehlerberichte. Tippe zum Beitreten!",
-    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs et partagez vos idées et vos bugs. Touchez pour rejoindre !",
-    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang serta bagikan ide dan laporan bug. Ketuk untuk bergabung!",
-    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したりできます。タップして参加しよう！",
-    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하세요. 눌러서 참여하세요!",
-    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告。点击加入！",
-    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報。點擊加入！",
-    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках. Нажмите, чтобы вступить!"
+    "tr": "ReBirth'ün yeni sinematik filmi YouTube'da! İzle, beğen ve yorumunu yaz: desteğin daha çok oyuncuya ulaşmamızı sağlıyor.",
+    "en": "ReBirth's new cinematic trailer is on YouTube! Watch it, like it and leave a comment: your support helps us reach more players.",
+    "es": "¡El nuevo tráiler de ReBirth está en YouTube! Míralo, dale me gusta y comenta: así nos ayudas a llegar a más jugadores.",
+    "pt_BR": "O novo trailer de ReBirth está no YouTube! Assista, curta e comente: seu apoio nos ajuda a alcançar mais jogadores.",
+    "de": "Der neue ReBirth-Trailer ist auf YouTube! Ansehen, liken, kommentieren: So hilfst du uns, mehr Spieler zu erreichen.",
+    "fr": "La nouvelle bande-annonce de ReBirth est sur YouTube ! Regardez, aimez, commentez : vous nous aidez à toucher plus de joueurs.",
+    "id": "Trailer baru ReBirth ada di YouTube! Tonton, sukai, komentari: bantu kami menjangkau lebih banyak pemain.",
+    "ja": "ReBirthの新しいシネマティックトレーラーをYouTubeで公開！ぜひ視聴して、高評価とコメントをお願いします。皆さんの応援が、より多くのプレイヤーに届く力になります。",
+    "ko": "ReBirth의 새 시네마틱 트레일러가 YouTube에 공개되었습니다! 시청하고 좋아요와 댓글을 남겨 주세요. 여러분의 응원이 더 많은 플레이어를 만나는 힘이 됩니다.",
+    "zh_CN": "ReBirth 全新电影级预告片已在 YouTube 上线！欢迎观看、点赞并留下评论：你的支持能帮助我们触及更多玩家。",
+    "zh_TW": "ReBirth 全新電影級預告片已在 YouTube 上線！歡迎觀看、按讚並留言：你的支持能幫助我們觸及更多玩家。",
+    "ru": "Новый трейлер ReBirth уже на YouTube! Смотрите, ставьте лайк, комментируйте: так вы помогаете нам найти больше игроков.",
+    "ar": "المقطع الدعائي السينمائي الجديد للعبة ReBirth متاح على YouTube! شاهده وأعجب به واترك تعليقًا: دعمك يساعدنا على الوصول إلى المزيد من اللاعبين.",
+    "pl": "Nowy zwiastun ReBirth jest już na YouTube! Obejrzyj, polub i skomentuj: pomagasz nam dotrzeć do większej liczby graczy."
    },
    "metin": {
     "tr": [
-     "ReBirth'ün resmî Discord sunucusu açıldı. Oyuncularımızla bir araya geleceğimiz yeni buluşma noktası burası!",
-     "• Geliştiricilerle doğrudan konuş.",
-     "• Önerilerini ve bulduğun hataları paylaş.",
-     "• Duyuruları ve haberleri ilk sen gör.",
-     "Hemen katıl: https://discord.gg/eDR6Ztxdkh"
+     "ReBirth'ün yeni sinematik filmi YouTube'da! İzle, beğen ve yorumunu yaz: desteğin daha çok oyuncuya ulaşmamızı sağlıyor.",
+     "En sevdiğin sahneyi yorumlara yaz. Desteğin için teşekkürler!"
     ],
     "en": [
-     "The official ReBirth Discord server is open. It's our new place to meet and talk with our players!",
-     "• Talk directly with the developers.",
-     "• Share your ideas and the bugs you find.",
-     "• Be the first to see announcements and news.",
-     "Join now: https://discord.gg/eDR6Ztxdkh"
+     "ReBirth's new cinematic trailer is on YouTube! Watch it, like it and leave a comment: your support helps us reach more players.",
+     "Tell us your favorite scene in the comments. Thank you for your support!"
     ],
     "es": [
-     "Abrimos el servidor oficial de ReBirth en Discord. ¡Es nuestro nuevo punto de encuentro con los jugadores!",
-     "• Habla directamente con los desarrolladores.",
-     "• Comparte tus ideas y los errores que encuentres.",
-     "• Entérate primero de los anuncios y novedades.",
-     "Únete ya: https://discord.gg/eDR6Ztxdkh"
+     "¡El nuevo tráiler de ReBirth está en YouTube! Míralo, dale me gusta y comenta: así nos ayudas a llegar a más jugadores.",
+     "Cuéntanos tu escena favorita en los comentarios. ¡Gracias por tu apoyo!"
     ],
     "pt_BR": [
-     "O servidor oficial do ReBirth no Discord está aberto. É o nosso novo ponto de encontro com os jogadores!",
-     "• Fale direto com os desenvolvedores.",
-     "• Compartilhe suas ideias e os bugs que encontrar.",
-     "• Veja os anúncios e novidades em primeira mão.",
-     "Entre agora: https://discord.gg/eDR6Ztxdkh"
+     "O novo trailer de ReBirth está no YouTube! Assista, curta e comente: seu apoio nos ajuda a alcançar mais jogadores.",
+     "Conte sua cena favorita nos comentários. Obrigado pelo apoio!"
     ],
     "de": [
-     "Der offizielle ReBirth-Discord-Server ist da. Hier treffen wir uns ab jetzt mit unseren Spielern!",
-     "• Sprich direkt mit den Entwicklern.",
-     "• Teile deine Ideen und gefundene Fehler.",
-     "• Erfahre Ankündigungen und Neuigkeiten zuerst.",
-     "Jetzt beitreten: https://discord.gg/eDR6Ztxdkh"
+     "Der neue ReBirth-Trailer ist auf YouTube! Ansehen, liken, kommentieren: So hilfst du uns, mehr Spieler zu erreichen.",
+     "Schreib uns deine Lieblingsszene in die Kommentare. Danke für deine Unterstützung!"
     ],
     "fr": [
-     "Le serveur Discord officiel de ReBirth est ouvert. C'est notre nouveau point de rencontre avec les joueurs !",
-     "• Parlez directement aux développeurs.",
-     "• Partagez vos idées et les bugs que vous trouvez.",
-     "• Découvrez les annonces et les nouveautés en premier.",
-     "Rejoignez-nous : https://discord.gg/eDR6Ztxdkh"
+     "La nouvelle bande-annonce de ReBirth est sur YouTube ! Regardez, aimez, commentez : vous nous aidez à toucher plus de joueurs.",
+     "Dites-nous votre scène préférée en commentaire. Merci pour votre soutien !"
     ],
     "id": [
-     "Server Discord resmi ReBirth sudah dibuka. Inilah tempat baru kami untuk berkumpul bersama para pemain!",
-     "• Ngobrol langsung dengan pengembang.",
-     "• Bagikan ide dan bug yang kamu temukan.",
-     "• Jadi yang pertama melihat pengumuman dan berita.",
-     "Gabung sekarang: https://discord.gg/eDR6Ztxdkh"
+     "Trailer baru ReBirth ada di YouTube! Tonton, sukai, komentari: bantu kami menjangkau lebih banyak pemain.",
+     "Tulis adegan favoritmu di komentar. Terima kasih atas dukunganmu!"
     ],
     "ja": [
-     "ReBirth公式Discordサーバーがオープンしました。プレイヤーの皆さんと交流する新しい場所です！",
-     "• 開発者と直接話せます。",
-     "• アイデアや見つけたバグを共有できます。",
-     "• お知らせやニュースをいち早くチェックできます。",
-     "今すぐ参加：https://discord.gg/eDR6Ztxdkh"
+     "ReBirthの新しいシネマティックトレーラーをYouTubeで公開！ぜひ視聴して、高評価とコメントをお願いします。皆さんの応援が、より多くのプレイヤーに届く力になります。",
+     "お気に入りのシーンをコメントで教えてください。応援ありがとうございます！"
     ],
     "ko": [
-     "ReBirth 공식 디스코드 서버가 열렸습니다. 플레이어 여러분과 만나는 새로운 공간입니다!",
-     "• 개발자와 직접 이야기하세요.",
-     "• 아이디어와 발견한 버그를 공유하세요.",
-     "• 공지와 소식을 가장 먼저 확인하세요.",
-     "지금 참여하기: https://discord.gg/eDR6Ztxdkh"
+     "ReBirth의 새 시네마틱 트레일러가 YouTube에 공개되었습니다! 시청하고 좋아요와 댓글을 남겨 주세요. 여러분의 응원이 더 많은 플레이어를 만나는 힘이 됩니다.",
+     "가장 마음에 든 장면을 댓글로 알려 주세요. 응원해 주셔서 감사합니다!"
     ],
     "zh_CN": [
-     "ReBirth 官方 Discord 服务器已开放，这是我们与玩家交流的新据点！",
-     "• 与开发者直接交流。",
-     "• 分享你的建议和发现的错误。",
-     "• 第一时间获取公告和新闻。",
-     "立即加入：https://discord.gg/eDR6Ztxdkh"
+     "ReBirth 全新电影级预告片已在 YouTube 上线！欢迎观看、点赞并留下评论：你的支持能帮助我们触及更多玩家。",
+     "在评论里告诉我们你最喜欢的场景。感谢你的支持！"
     ],
     "zh_TW": [
-     "ReBirth 官方 Discord 伺服器已開放，這是我們與玩家交流的新據點！",
-     "• 與開發者直接交流。",
-     "• 分享你的建議和發現的錯誤。",
-     "• 第一時間取得公告與新聞。",
-     "立即加入：https://discord.gg/eDR6Ztxdkh"
+     "ReBirth 全新電影級預告片已在 YouTube 上線！歡迎觀看、按讚並留言：你的支持能幫助我們觸及更多玩家。",
+     "在留言裡告訴我們你最喜歡的場景。感謝你的支持！"
     ],
     "ru": [
-     "Открыт официальный Discord-сервер ReBirth — наше новое место встречи с игроками!",
-     "• Общайтесь с разработчиками напрямую.",
-     "• Делитесь идеями и найденными ошибками.",
-     "• Первыми узнавайте об анонсах и новостях.",
-     "Присоединяйтесь: https://discord.gg/eDR6Ztxdkh"
+     "Новый трейлер ReBirth уже на YouTube! Смотрите, ставьте лайк, комментируйте: так вы помогаете нам найти больше игроков.",
+     "Напишите в комментариях, какая сцена понравилась вам больше всего. Спасибо за поддержку!"
+    ],
+    "ar": [
+     "المقطع الدعائي السينمائي الجديد للعبة ReBirth متاح على YouTube! شاهده وأعجب به واترك تعليقًا: دعمك يساعدنا على الوصول إلى المزيد من اللاعبين.",
+     "أخبرنا في التعليقات بمشهدك المفضل. شكرًا لدعمك!"
+    ],
+    "pl": [
+     "Nowy zwiastun ReBirth jest już na YouTube! Obejrzyj, polub i skomentuj: pomagasz nam dotrzeć do większej liczby graczy.",
+     "Napisz w komentarzu, która scena podobała ci się najbardziej. Dziękujemy za wsparcie!"
     ]
    },
-   "baglanti": "https://discord.gg/eDR6Ztxdkh",
+   "video": {
+    "tr": "https://www.youtube.com/watch?v=lbI2z1j_ER4",
+    "en": "https://www.youtube.com/watch?v=zxwfF60-wj8",
+    "kapak": "assets/video/haber/2026-12-24-yeni-film-kapak-6b2377.jpg"
+   },
    "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-12-19-discord-sunucusu-c135cc.jpg",
-   "eklendi": "2026-12-19T17:02:26.956951Z",
-   "sabitle": true
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "YouTube'da izle",
+      "en": "Watch on YouTube",
+      "es": "Ver en YouTube",
+      "pt_BR": "Assistir no YouTube",
+      "de": "Auf YouTube ansehen",
+      "fr": "Voir sur YouTube",
+      "id": "Tonton di YouTube",
+      "ja": "YouTubeで見る",
+      "ko": "YouTube에서 보기",
+      "zh_CN": "在 YouTube 上观看",
+      "zh_TW": "在 YouTube 上觀看",
+      "ru": "Смотреть на YouTube",
+      "ar": "شاهد على YouTube",
+      "pl": "Obejrzyj na YouTube"
+     },
+     "baglanti": "https://rebirthgame.tr/film.html",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-24-yeni-film-cc0b81.jpg",
+   "eklendi": "2026-12-24T17:00:48.770053Z"
   },
   {
    "id": "2026-12-24-yepyeni-gorunum-2-4-0",
@@ -177,20 +181,20 @@
     "pl": "ReBirth 2.4.0: zupełnie nowy wygląd"
    },
    "ozet": {
-    "tr": "En büyük görsel güncellememiz: haritalar baştan yapıldı, bütün arayüz yenilendi, Meclis ve Konsey salonları yeniden kuruldu, yeni efektler geldi.",
-    "en": "Our biggest visual update: maps rebuilt, the whole interface redesigned, new Parliament and Council halls, and new effects.",
-    "es": "Nuestra mayor actualización visual: mapas rehechos, interfaz renovada, nuevas salas del Parlamento y del Consejo, y nuevos efectos.",
-    "pt_BR": "Nossa maior atualização visual: mapas refeitos, interface toda renovada, novos salões do Parlamento e do Conselho e novos efeitos.",
-    "de": "Unser größtes Grafik-Update: neu gebaute Karten, komplett neue Oberfläche, neue Säle für Parlament und Rat und neue Effekte.",
-    "fr": "Notre plus grande mise à jour visuelle : cartes refaites, interface repensée, nouvelles salles du Parlement et du Conseil, nouveaux effets.",
-    "id": "Pembaruan visual terbesar kami: peta dibangun ulang, seluruh antarmuka diperbarui, aula Parlemen dan Dewan yang baru, serta efek baru.",
-    "ja": "史上最大のビジュアル更新：マップを一新、インターフェースを全面刷新、議会と評議会のホールも新しくなり、新エフェクトも登場。",
-    "ko": "역대 최대 비주얼 업데이트: 새로 제작한 지도, 전면 개편된 인터페이스, 새로운 의회와 평의회 홀, 새 효과.",
-    "zh_CN": "史上最大视觉更新：地图全面重制，界面焕然一新，全新的议会与理事会大厅，还有全新特效。",
-    "zh_TW": "史上最大視覺更新：地圖全面重製，介面煥然一新，全新的議會與理事會大廳，還有全新特效。",
-    "ru": "Наше крупнейшее визуальное обновление: карты созданы заново, полностью новый интерфейс, новые залы Парламента и Совета, новые эффекты.",
-    "ar": "أكبر تحديث بصري لدينا: خرائط أُعيد بناؤها، وواجهة جديدة بالكامل، وقاعتان جديدتان للبرلمان والمجلس، ومؤثرات جديدة.",
-    "pl": "Nasza największa aktualizacja graficzna: mapy zbudowane od nowa, odnowiony interfejs, nowe sale Parlamentu i Rady oraz nowe efekty."
+    "tr": "En büyük görsel güncellememiz: haritalar baştan yapıldı, bütün arayüz yenilendi, Meclis ve Konsey salonları yeniden kuruldu, yeni efektler geldi. Yeni filmi izle!",
+    "en": "Our biggest visual update: maps rebuilt, the whole interface redesigned, new Parliament and Council halls, and new effects. Watch the new film!",
+    "es": "Nuestra mayor actualización visual: mapas rehechos, interfaz renovada, nuevas salas del Parlamento y del Consejo, y nuevos efectos. ¡Mira el nuevo tráiler!",
+    "pt_BR": "Nossa maior atualização visual: mapas refeitos, interface toda renovada, novos salões do Parlamento e do Conselho e novos efeitos. Assista ao novo filme!",
+    "de": "Unser größtes Grafik-Update: neu gebaute Karten, komplett neue Oberfläche, neue Säle für Parlament und Rat und neue Effekte. Sieh dir den neuen Film an!",
+    "fr": "Notre plus grande mise à jour visuelle : cartes refaites, interface repensée, nouvelles salles du Parlement et du Conseil, nouveaux effets. Regardez le nouveau film !",
+    "id": "Pembaruan visual terbesar kami: peta dibangun ulang, seluruh antarmuka diperbarui, aula Parlemen dan Dewan yang baru, serta efek baru. Tonton film barunya!",
+    "ja": "史上最大のビジュアル更新：マップを一新、インターフェースを全面刷新、議会と評議会のホールも新しくなり、新エフェクトも登場。新しい映像をチェック！",
+    "ko": "역대 최대 비주얼 업데이트: 새로 제작한 지도, 전면 개편된 인터페이스, 새로운 의회와 평의회 홀, 새 효과. 새 영상을 확인하세요!",
+    "zh_CN": "史上最大视觉更新：地图全面重制，界面焕然一新，全新的议会与理事会大厅，还有全新特效。快来观看新影片！",
+    "zh_TW": "史上最大視覺更新：地圖全面重製，介面煥然一新，全新的議會與理事會大廳，還有全新特效。快來觀看新影片！",
+    "ru": "Наше крупнейшее визуальное обновление: карты созданы заново, полностью новый интерфейс, новые залы Парламента и Совета, новые эффекты. Смотрите новый фильм!",
+    "ar": "أكبر تحديث بصري لدينا: خرائط أُعيد بناؤها، وواجهة جديدة بالكامل، وقاعتان جديدتان للبرلمان والمجلس، ومؤثرات جديدة. شاهد الفيلم الجديد!",
+    "pl": "Nasza największa aktualizacja graficzna: mapy zbudowane od nowa, odnowiony interfejs, nowe sale Parlamentu i Rady oraz nowe efekty. Obejrzyj nowy film!"
    },
    "metin": {
     "tr": [
@@ -298,8 +302,36 @@
     "pc"
    ],
    "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-12-24-yepyeni-gorunum-2-4-0-cc0b81.jpg",
-   "eklendi": "2026-12-24T10:51:19.583524Z"
+   "gorsel": "assets/img/haber/2026-12-24-yepyeni-gorunum-2-4-0-d82691.jpg",
+   "eklendi": "2026-12-24T10:51:19.583524Z",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Filmi izle",
+      "en": "Watch the film",
+      "es": "Ver el tráiler",
+      "pt_BR": "Ver o filme",
+      "de": "Film ansehen",
+      "fr": "Voir le film",
+      "id": "Tonton film",
+      "ja": "映像を見る",
+      "ko": "영상 보기",
+      "zh_CN": "观看影片",
+      "zh_TW": "觀看影片",
+      "ru": "Смотреть фильм",
+      "ar": "شاهد الفيلم",
+      "pl": "Obejrzyj film"
+     },
+     "baglanti": "detay",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "video": {
+    "tr": "https://youtu.be/lbI2z1j_ER4",
+    "en": "https://youtu.be/zxwfF60-wj8",
+    "kapak": "assets/video/haber/2026-12-24-yepyeni-gorunum-2-4-0-kapak-6b2377.jpg"
+   }
   },
   {
    "id": "2026-12-23-videolu-rehberler",
@@ -615,106 +647,140 @@
    "eklendi": "2026-12-07T15:58:52.911730Z"
   },
   {
-   "id": "2026-12-07-yeni-seslendirmeler",
-   "tarih": "2026-12-07",
+   "id": "2026-12-19-discord-sunucusu",
+   "tarih": "2026-12-19",
    "etiket": {
-    "tr": "Yeni",
-    "en": "New",
-    "es": "Nuevo",
-    "pt_BR": "Novo",
-    "de": "Neu",
-    "fr": "Nouveau",
-    "id": "Baru",
-    "ja": "新着",
-    "ko": "신규",
-    "zh_CN": "新",
-    "zh_TW": "新",
-    "ru": "Новое"
+    "tr": "Topluluk",
+    "en": "Community",
+    "es": "Comunidad",
+    "pt_BR": "Comunidade",
+    "de": "Community",
+    "fr": "Communauté",
+    "id": "Komunitas",
+    "ja": "コミュニティ",
+    "ko": "커뮤니티",
+    "zh_CN": "社区",
+    "zh_TW": "社群",
+    "ru": "Сообщество"
    },
-   "surum": "2.3.4",
    "baslik": {
-    "tr": "ReBirth artık daha çok konuşuyor!",
-    "en": "ReBirth has more to say!",
-    "es": "¡ReBirth tiene más que decir!",
-    "pt_BR": "ReBirth tem mais a dizer!",
-    "de": "ReBirth hat jetzt mehr zu sagen!",
-    "fr": "ReBirth a plus de choses à dire !",
-    "id": "ReBirth kini lebih banyak bicara!",
-    "ja": "ReBirthがもっとしゃべる！",
-    "ko": "ReBirth가 더 많이 말합니다!",
-    "zh_CN": "ReBirth 有更多话要说！",
-    "zh_TW": "ReBirth 有更多話要說！",
-    "ru": "ReBirth теперь говорит больше!"
+    "tr": "ReBirth Discord sunucusu açıldı",
+    "en": "The ReBirth Discord server is open",
+    "es": "¡Abrimos el servidor de Discord de ReBirth!",
+    "pt_BR": "O servidor do ReBirth no Discord está aberto",
+    "de": "Der ReBirth-Discord-Server ist da",
+    "fr": "Le serveur Discord de ReBirth est ouvert",
+    "id": "Server Discord ReBirth sudah dibuka",
+    "ja": "ReBirth公式Discordサーバー開設！",
+    "ko": "ReBirth 디스코드 서버가 열렸습니다",
+    "zh_CN": "ReBirth Discord 服务器正式开放",
+    "zh_TW": "ReBirth Discord 伺服器正式開放",
+    "ru": "Открыт Discord-сервер ReBirth"
    },
    "ozet": {
-    "tr": "Danışmanların, birliklerin ve rakibin artık daha çok sesi var: 2.3.4 ile yeni Türkçe ve İngilizce seslendirmeler geldi. Ana menüdeki yeni düğmeyle r/ReBirthSocial'a katıl!",
-    "en": "Your advisors, units and opponents now have a lot more to say: 2.3.4 brings new Turkish and English voice-overs. Join r/ReBirthSocial with the new main menu button!",
-    "es": "Tus asesores, tus unidades y tus rivales tienen mucho más que decir: la 2.3.4 trae nuevas voces en turco e inglés. ¡Únete a r/ReBirthSocial con el nuevo botón del menú principal!",
-    "pt_BR": "Seus conselheiros, unidades e rivais agora têm muito mais a dizer: a 2.3.4 traz novas vozes em turco e inglês. Entre no r/ReBirthSocial pelo novo botão do menu principal!",
-    "de": "Deine Berater, Einheiten und Gegner haben jetzt viel mehr zu sagen: 2.3.4 bringt neue Sprachausgabe auf Türkisch und Englisch. Tritt r/ReBirthSocial über die neue Taste im Hauptmenü bei!",
-    "fr": "Vos conseillers, vos unités et vos adversaires ont bien plus à dire : la 2.3.4 apporte de nouvelles voix en turc et en anglais. Rejoignez r/ReBirthSocial avec le nouveau bouton du menu principal !",
-    "id": "Penasihat, unit, dan lawanmu kini punya lebih banyak hal untuk dikatakan: 2.3.4 menghadirkan pengisi suara baru dalam bahasa Turki dan Inggris. Gabung ke r/ReBirthSocial lewat tombol baru di menu utama!",
-    "ja": "顧問も部隊も対戦相手も、もっとしゃべるように！2.3.4でトルコ語と英語の新しいボイスが登場。メインメニューの新しいボタンからr/ReBirthSocialに参加しよう！",
-    "ko": "고문, 부대, 상대가 이제 훨씬 더 많이 말합니다. 2.3.4에서 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴의 새 버튼으로 r/ReBirthSocial에 참여하세요!",
-    "zh_CN": "你的顾问、部队和对手现在有更多话要说：2.3.4 带来全新的土耳其语和英语配音。通过主菜单的新按钮加入 r/ReBirthSocial！",
-    "zh_TW": "你的顧問、部隊和對手現在有更多話要說：2.3.4 帶來全新的土耳其語和英語配音。透過主選單的新按鈕加入 r/ReBirthSocial！",
-    "ru": "Советникам, отрядам и соперникам теперь есть что сказать: в 2.3.4 появилась новая озвучка на турецком и английском. Присоединяйтесь к r/ReBirthSocial через новую кнопку в главном меню!"
+    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş. Katılmak için dokun!",
+    "en": "Our official Discord server is open! Talk directly with the developers and share your ideas and bug reports. Tap to join!",
+    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores y comparte ideas y errores. ¡Toca para unirte!",
+    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores e envie ideias e bugs. Toque para entrar!",
+    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern und teile Ideen und Fehlerberichte. Tippe zum Beitreten!",
+    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs et partagez vos idées et vos bugs. Touchez pour rejoindre !",
+    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang serta bagikan ide dan laporan bug. Ketuk untuk bergabung!",
+    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したりできます。タップして参加しよう！",
+    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하세요. 눌러서 참여하세요!",
+    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告。点击加入！",
+    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報。點擊加入！",
+    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках. Нажмите, чтобы вступить!"
    },
    "metin": {
     "tr": [
-     "Rehberli eğitimden ilk harekât anlarına, Kesra, Varzan, Halvarya ve Saranis açılışlarından Haftalık görevlere ve çevrimiçi maçlara kadar oyunun her köşesinde yeni Türkçe ve İngilizce sesler var; danışmanlar dönem baskısı ve siyasi sermaye için uyarıyor, birlikler emirlere yeni cevaplar veriyor.",
-     "Ana menüdeki yeni Reddit düğmesiyle r/ReBirthSocial topluluğuna katıl: stratejilerini paylaş, sorularını sor, fikirlerini anlat. Sahada görüşmek üzere!"
+     "ReBirth'ün resmî Discord sunucusu açıldı. Oyuncularımızla bir araya geleceğimiz yeni buluşma noktası burası!",
+     "• Geliştiricilerle doğrudan konuş.",
+     "• Önerilerini ve bulduğun hataları paylaş.",
+     "• Duyuruları ve haberleri ilk sen gör.",
+     "Hemen katıl: https://discord.gg/eDR6Ztxdkh"
     ],
     "en": [
-     "From the tutorial and first campaign moments to the Kesra, Varzan, Halvarya and Saranis intros, the Weekly mission and online matches, there are new Turkish and English voices all over the game; advisors warn you about era pressure and political capital, and units answer your orders with new replies.",
-     "Join the r/ReBirthSocial community with the new Reddit button on the main menu: share your strategies, ask questions and tell us your ideas. See you on the battlefield!"
+     "The official ReBirth Discord server is open. It's our new place to meet and talk with our players!",
+     "• Talk directly with the developers.",
+     "• Share your ideas and the bugs you find.",
+     "• Be the first to see announcements and news.",
+     "Join now: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "es": [
+     "Abrimos el servidor oficial de ReBirth en Discord. ¡Es nuestro nuevo punto de encuentro con los jugadores!",
+     "• Habla directamente con los desarrolladores.",
+     "• Comparte tus ideas y los errores que encuentres.",
+     "• Entérate primero de los anuncios y novedades.",
+     "Únete ya: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "pt_BR": [
+     "O servidor oficial do ReBirth no Discord está aberto. É o nosso novo ponto de encontro com os jogadores!",
+     "• Fale direto com os desenvolvedores.",
+     "• Compartilhe suas ideias e os bugs que encontrar.",
+     "• Veja os anúncios e novidades em primeira mão.",
+     "Entre agora: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "de": [
+     "Der offizielle ReBirth-Discord-Server ist da. Hier treffen wir uns ab jetzt mit unseren Spielern!",
+     "• Sprich direkt mit den Entwicklern.",
+     "• Teile deine Ideen und gefundene Fehler.",
+     "• Erfahre Ankündigungen und Neuigkeiten zuerst.",
+     "Jetzt beitreten: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "fr": [
+     "Le serveur Discord officiel de ReBirth est ouvert. C'est notre nouveau point de rencontre avec les joueurs !",
+     "• Parlez directement aux développeurs.",
+     "• Partagez vos idées et les bugs que vous trouvez.",
+     "• Découvrez les annonces et les nouveautés en premier.",
+     "Rejoignez-nous : https://discord.gg/eDR6Ztxdkh"
+    ],
+    "id": [
+     "Server Discord resmi ReBirth sudah dibuka. Inilah tempat baru kami untuk berkumpul bersama para pemain!",
+     "• Ngobrol langsung dengan pengembang.",
+     "• Bagikan ide dan bug yang kamu temukan.",
+     "• Jadi yang pertama melihat pengumuman dan berita.",
+     "Gabung sekarang: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ja": [
+     "ReBirth公式Discordサーバーがオープンしました。プレイヤーの皆さんと交流する新しい場所です！",
+     "• 開発者と直接話せます。",
+     "• アイデアや見つけたバグを共有できます。",
+     "• お知らせやニュースをいち早くチェックできます。",
+     "今すぐ参加：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ko": [
+     "ReBirth 공식 디스코드 서버가 열렸습니다. 플레이어 여러분과 만나는 새로운 공간입니다!",
+     "• 개발자와 직접 이야기하세요.",
+     "• 아이디어와 발견한 버그를 공유하세요.",
+     "• 공지와 소식을 가장 먼저 확인하세요.",
+     "지금 참여하기: https://discord.gg/eDR6Ztxdkh"
+    ],
+    "zh_CN": [
+     "ReBirth 官方 Discord 服务器已开放，这是我们与玩家交流的新据点！",
+     "• 与开发者直接交流。",
+     "• 分享你的建议和发现的错误。",
+     "• 第一时间获取公告和新闻。",
+     "立即加入：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "zh_TW": [
+     "ReBirth 官方 Discord 伺服器已開放，這是我們與玩家交流的新據點！",
+     "• 與開發者直接交流。",
+     "• 分享你的建議和發現的錯誤。",
+     "• 第一時間取得公告與新聞。",
+     "立即加入：https://discord.gg/eDR6Ztxdkh"
+    ],
+    "ru": [
+     "Открыт официальный Discord-сервер ReBirth — наше новое место встречи с игроками!",
+     "• Общайтесь с разработчиками напрямую.",
+     "• Делитесь идеями и найденными ошибками.",
+     "• Первыми узнавайте об анонсах и новостях.",
+     "Присоединяйтесь: https://discord.gg/eDR6Ztxdkh"
     ]
    },
-   "platform": [
-    "android"
-   ],
+   "baglanti": "https://discord.gg/eDR6Ztxdkh",
    "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    },
-    {
-     "metin": {
-      "tr": "Detaylar",
-      "en": "Details",
-      "es": "Detalles",
-      "pt_BR": "Detalhes",
-      "de": "Details",
-      "fr": "Détails",
-      "id": "Detail",
-      "ja": "詳細",
-      "ko": "자세히",
-      "zh_CN": "详情",
-      "zh_TW": "詳情",
-      "ru": "Подробнее"
-     },
-     "baglanti": "detay",
-     "stil": "ikincil"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-07-yeni-seslendirmeler-709094.jpg",
-   "eklendi": "2026-12-06T20:34:03.552670Z"
+   "gorsel": "assets/img/haber/2026-12-19-discord-sunucusu-c135cc.jpg",
+   "eklendi": "2026-12-19T17:02:26.956951Z"
   }
  ],
  "guncellemeler": [

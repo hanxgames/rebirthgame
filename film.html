@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReBirth 2.4</title>
+<meta name="robots" content="noindex">
+<!-- Oyundaki film haberinin düğmesi buraya bağlanır (oyun düğmede dile göre adres desteklemiyor): Türkçe → TR film, öbür diller → EN film.
+     iOS'ta YouTube'a gitmez, sitedeki haber sayfasını açar (oyunun iOS bağlantı kuralı). Yönlendirme çalışmazsa bağlantılar 1,5 sn sonra belirir. -->
+<style>
+html{background:#191817}
+body{margin:0;min-height:100vh;display:grid;place-content:center;gap:18px;text-align:center;font:18px/1.5 system-ui,sans-serif;opacity:0;animation:goster 0s 1.5s forwards}
+a{color:#f1ad2a}p{margin:0}
+@keyframes goster{to{opacity:1}}
+</style>
+<script src="js/dil.js?v=5"></script>
+<script>
+  (function () {
+    var FILM = { tr: "https://www.youtube.com/watch?v=lbI2z1j_ER4", en: "https://www.youtube.com/watch?v=zxwfF60-wj8" };
+    var k = "en", n = navigator;
+    try { k = window.RBDil ? RBDil.sec() : (n.language || "en"); } catch (e) { /* İngilizce */ }
+    var ios = /iPhone|iPad|iPod/.test(n.userAgent) || (n.platform === "MacIntel" && n.maxTouchPoints > 1);
+    location.replace(ios ? "haberler.html?lang=" + encodeURIComponent(k) + "#2026-12-24-yeni-film" : FILM[String(k).slice(0, 2) === "tr" ? "tr" : "en"]);
+  })();
+</script>
+</head>
+<body>
+<p><a href="https://www.youtube.com/watch?v=lbI2z1j_ER4" lang="tr">Filmi YouTube'da izle (Türkçe)</a></p>
+<p><a href="https://www.youtube.com/watch?v=zxwfF60-wj8">Watch the trailer on YouTube (English)</a></p>
+</body>
+</html>
