@@ -107,7 +107,9 @@ h2, h3, p, figure { margin: 0; }
   .hero__content { width: calc(100% - 40px); padding-bottom: 36px; }
   .wordmark { font-size: 30vw; }
   .hero__lead { margin: 14px 0 22px; }
-  .hero__ctas .appstore img { height: 46px; }
+  .hero__ctas { gap: 10px; }
+  .hero__ctas .appstore img { height: 42px; }
+  .hero__ctas .btn--lg { min-height: 46px; padding: 11px 15px; }
 }
 
 /* ------------------------------------------------------------ haritadan şehre: kaydırdıkça kâğıt harita kente dönüşür */
