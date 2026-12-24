@@ -215,6 +215,107 @@
    "eklendi": "2026-12-22T22:22:31.808233Z",
    "tur": "haberler"
   },
+  "2026-12-07-kara-kolera-sezon-2": {
+   "id": "2026-12-07-kara-kolera-sezon-2",
+   "tarih": "2026-12-23",
+   "etiket": {
+    "tr": "Etkinlik",
+    "en": "Event",
+    "es": "Evento",
+    "pt_BR": "Evento",
+    "de": "Event",
+    "fr": "Événement",
+    "id": "Event",
+    "ja": "イベント",
+    "ko": "이벤트",
+    "zh_CN": "活动",
+    "zh_TW": "活動",
+    "ru": "Событие",
+    "ar": "فعالية",
+    "pl": "Wydarzenie"
+   },
+   "baslik": {
+    "tr": "Kara Kolera geri döndü: Sezon 2 – İkinci Dalga",
+    "en": "Black Cholera is back: Season 2 – The Second Wave",
+    "es": "Ha vuelto el Cólera Negro: Temporada 2 – La Segunda Ola",
+    "pt_BR": "A Cólera Negra está de volta: Temporada 2 – A Segunda Onda",
+    "de": "Die Schwarze Cholera ist zurück: Saison 2 – Die zweite Welle",
+    "fr": "Le Choléra noir est de retour : Saison 2 – La Deuxième Vague",
+    "id": "Kolera Hitam telah kembali: Musim 2 – Gelombang Kedua",
+    "ja": "黒コレラ再来：シーズン2「第二波」",
+    "ko": "흑콜레라가 돌아왔다: 제2편, 두 번째 물결",
+    "zh_CN": "黑霍乱回归：第二季《第二波》",
+    "zh_TW": "黑霍亂回歸：第二季《第二波》",
+    "ru": "Чёрная холера вернулась: Сезон 2 — Вторая волна",
+    "ar": "عادت الكوليرا السوداء: الموسم 2 – الموجة الثانية",
+    "pl": "Czarna Cholera powróciła: Sezon 2 – Druga Fala"
+   },
+   "ozet": {
+    "tr": "Kış geldi. Salgın bitmedi, değişti. Karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Etkinlik açıldı, herkese ücretsiz. Kampını kur!",
+    "en": "Winter has come. The outbreak isn't over — it has changed. This time you decide where to build the quarantine camp; every other city is infected. The event is open now, free for everyone. Build your camp!",
+    "es": "Llegó el invierno. La epidemia no terminó: cambió. Esta vez tú decides dónde levantar el campo de cuarentena; todas las demás ciudades están infectadas. El evento ya está abierto, gratis para todos. ¡Levanta tu campamento!",
+    "pt_BR": "O inverno chegou. A epidemia não acabou: mudou. Desta vez você decide onde montar o campo de quarentena; todas as outras cidades estão infectadas. O evento já está aberto, grátis para todos. Monte seu acampamento!",
+    "de": "Der Winter ist da. Die Seuche ist nicht vorbei, sie hat sich verändert. Diesmal entscheidest du, wo das Quarantänelager steht; jede andere Stadt ist infiziert. Das Event ist jetzt offen, kostenlos für alle. Bau dein Lager auf!",
+    "fr": "L'hiver est là. L'épidémie n'est pas finie : elle a changé. Cette fois, c'est vous qui choisissez où bâtir le camp de quarantaine ; toutes les autres villes sont infectées. L'événement est ouvert, gratuit pour tous. Bâtissez votre camp !",
+    "id": "Musim dingin tiba. Wabah belum berakhir, ia berubah. Kali ini kamu yang menentukan di mana kamp karantina dibangun; semua kota lain terinfeksi. Event sudah dibuka, gratis untuk semua. Bangun kampmu!",
+    "ja": "冬が来た。感染は終わっていない、姿を変えただけだ。今回は隔離キャンプの場所を君が決める。ほかの都市はすべて感染している。イベント開催中、誰でも無料。キャンプを築こう！",
+    "ko": "겨울이 왔다. 전염병은 끝나지 않았다, 변했을 뿐. 이번에는 격리 캠프를 어디에 세울지 당신이 정한다. 나머지 모든 도시는 감염되었다. 이벤트가 열렸다, 모두에게 무료. 캠프를 세워라!",
+    "zh_CN": "冬天来了。疫情没有结束，而是变了。这一次由你决定隔离营建在哪里；其余每座城市都已感染。活动现已开启，所有人免费。建起你的营地！",
+    "zh_TW": "冬天來了。疫情沒有結束，而是變了。這一次由你決定隔離營建在哪裡；其餘每座城市都已感染。活動現已開啟，所有人免費。建起你的營地！",
+    "ru": "Пришла зима. Эпидемия не закончилась — она изменилась. На этот раз вы решаете, где разбить карантинный лагерь; все остальные города заражены. Событие уже открыто, бесплатно для всех. Стройте лагерь!",
+    "ar": "حلّ الشتاء. لم ينتهِ الوباء، بل تغيّر. هذه المرة أنت من يقرر أين يُقام مخيم الحجر الصحي، وكل المدن الأخرى مصابة. الفعالية مفتوحة الآن، مجانًا للجميع. ابنِ مخيمك!",
+    "pl": "Nadeszła zima. Epidemia się nie skończyła, zmieniła się. Tym razem to ty decydujesz, gdzie stanie obóz kwarantanny; każde inne miasto jest zakażone. Wydarzenie już trwa, za darmo dla wszystkich. Zbuduj swój obóz!"
+   },
+   "metin": {
+    "tr": [
+     "Kış geldi. Salgın bitmedi, değişti.",
+     "Kara Kolera, Sezon 2 – İkinci Dalga ile geri döndü.",
+     "• Bu kez karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Tedaviyi onlara ulaştırmak sana kalıyor.",
+     "• Verdiğin her karar bir gün kapına geri dönecek.",
+     "• Yeni düşmanlar, zorluk seviyeleri ve baştan elden geçen savaş görüntüsü.",
+     "• Bu kez herkese ücretsiz.",
+     "Etkinlik açıldı. Ana menüdeki Kara Kolera afişine dokun, kampını kur."
+    ],
+    "en": [
+     "Winter has come. The outbreak isn't over — it has changed.",
+     "Black Cholera is back with Season 2 – The Second Wave.",
+     "• This time you decide where to build the quarantine camp; every other city is infected. Getting the cure to them is up to you.",
+     "• Every decision you make will come back to your door one day.",
+     "• New enemies, difficulty levels and completely reworked battle visuals.",
+     "• This time it's free for everyone.",
+     "The event is open now. Tap the Black Cholera banner on the main menu and build your camp."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios",
+    "pc>=2.4.0"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Detaylar",
+      "en": "Details",
+      "es": "Detalles",
+      "pt_BR": "Detalhes",
+      "de": "Details",
+      "fr": "Détails",
+      "id": "Detail",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh_CN": "详情",
+      "zh_TW": "詳情",
+      "ru": "Подробнее"
+     },
+     "baglanti": "detay",
+     "stil": "ikincil"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-07-kara-kolera-sezon-2-cc179a.jpg",
+   "eklendi": "2026-12-07T15:58:52.911730Z",
+   "tur": "haberler"
+  },
   "2026-12-22-guncelleme-2-3-9": {
    "id": "2026-12-22-guncelleme-2-3-9",
    "tarih": "2026-12-22",
@@ -673,25 +774,24 @@
     "ru": "Открыт Discord-сервер ReBirth"
    },
    "ozet": {
-    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş, Çok Oyunculu için rakip bul. Katılmak için dokun!",
-    "en": "Our official Discord server is open! Talk directly with the developers, share your ideas and bug reports, and find opponents for Multiplayer. Tap to join!",
-    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores, comparte ideas y errores, y encuentra rivales para el multijugador. ¡Toca para unirte!",
-    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores, envie ideias e bugs e encontre adversários para o Multijogador. Toque para entrar!",
-    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern, teile Ideen und Fehlerberichte und finde Gegner für den Mehrspielermodus. Tippe zum Beitreten!",
-    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs, partagez vos idées et vos bugs, et trouvez des adversaires pour le multijoueur. Touchez pour rejoindre !",
-    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang, bagikan ide dan laporan bug, dan cari lawan untuk Multipemain. Ketuk untuk bergabung!",
-    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したり、マルチプレイの対戦相手を探したりできます。タップして参加しよう！",
-    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하고, 멀티플레이 상대를 찾아보세요. 눌러서 참여하세요!",
-    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告，为多人模式寻找对手。点击加入！",
-    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報，為多人模式尋找對手。點擊加入！",
-    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках, ищите соперников для сетевой игры. Нажмите, чтобы вступить!"
+    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş. Katılmak için dokun!",
+    "en": "Our official Discord server is open! Talk directly with the developers and share your ideas and bug reports. Tap to join!",
+    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores y comparte ideas y errores. ¡Toca para unirte!",
+    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores e envie ideias e bugs. Toque para entrar!",
+    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern und teile Ideen und Fehlerberichte. Tippe zum Beitreten!",
+    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs et partagez vos idées et vos bugs. Touchez pour rejoindre !",
+    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang serta bagikan ide dan laporan bug. Ketuk untuk bergabung!",
+    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したりできます。タップして参加しよう！",
+    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하세요. 눌러서 참여하세요!",
+    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告。点击加入！",
+    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報。點擊加入！",
+    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках. Нажмите, чтобы вступить!"
    },
    "metin": {
     "tr": [
      "ReBirth'ün resmî Discord sunucusu açıldı. Oyuncularımızla bir araya geleceğimiz yeni buluşma noktası burası!",
      "• Geliştiricilerle doğrudan konuş.",
      "• Önerilerini ve bulduğun hataları paylaş.",
-     "• Çok Oyunculu için rakip bul.",
      "• Duyuruları ve haberleri ilk sen gör.",
      "Hemen katıl: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -699,7 +799,6 @@
      "The official ReBirth Discord server is open. It's our new place to meet and talk with our players!",
      "• Talk directly with the developers.",
      "• Share your ideas and the bugs you find.",
-     "• Find opponents for Multiplayer.",
      "• Be the first to see announcements and news.",
      "Join now: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -707,7 +806,6 @@
      "Abrimos el servidor oficial de ReBirth en Discord. ¡Es nuestro nuevo punto de encuentro con los jugadores!",
      "• Habla directamente con los desarrolladores.",
      "• Comparte tus ideas y los errores que encuentres.",
-     "• Encuentra rivales para el multijugador.",
      "• Entérate primero de los anuncios y novedades.",
      "Únete ya: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -715,7 +813,6 @@
      "O servidor oficial do ReBirth no Discord está aberto. É o nosso novo ponto de encontro com os jogadores!",
      "• Fale direto com os desenvolvedores.",
      "• Compartilhe suas ideias e os bugs que encontrar.",
-     "• Encontre adversários para o Multijogador.",
      "• Veja os anúncios e novidades em primeira mão.",
      "Entre agora: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -723,7 +820,6 @@
      "Der offizielle ReBirth-Discord-Server ist da. Hier treffen wir uns ab jetzt mit unseren Spielern!",
      "• Sprich direkt mit den Entwicklern.",
      "• Teile deine Ideen und gefundene Fehler.",
-     "• Finde Gegner für den Mehrspielermodus.",
      "• Erfahre Ankündigungen und Neuigkeiten zuerst.",
      "Jetzt beitreten: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -731,7 +827,6 @@
      "Le serveur Discord officiel de ReBirth est ouvert. C'est notre nouveau point de rencontre avec les joueurs !",
      "• Parlez directement aux développeurs.",
      "• Partagez vos idées et les bugs que vous trouvez.",
-     "• Trouvez des adversaires pour le multijoueur.",
      "• Découvrez les annonces et les nouveautés en premier.",
      "Rejoignez-nous : https://discord.gg/eDR6Ztxdkh"
     ],
@@ -739,7 +834,6 @@
      "Server Discord resmi ReBirth sudah dibuka. Inilah tempat baru kami untuk berkumpul bersama para pemain!",
      "• Ngobrol langsung dengan pengembang.",
      "• Bagikan ide dan bug yang kamu temukan.",
-     "• Cari lawan untuk Multipemain.",
      "• Jadi yang pertama melihat pengumuman dan berita.",
      "Gabung sekarang: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -747,7 +841,6 @@
      "ReBirth公式Discordサーバーがオープンしました。プレイヤーの皆さんと交流する新しい場所です！",
      "• 開発者と直接話せます。",
      "• アイデアや見つけたバグを共有できます。",
-     "• マルチプレイの対戦相手を探せます。",
      "• お知らせやニュースをいち早くチェックできます。",
      "今すぐ参加：https://discord.gg/eDR6Ztxdkh"
     ],
@@ -755,7 +848,6 @@
      "ReBirth 공식 디스코드 서버가 열렸습니다. 플레이어 여러분과 만나는 새로운 공간입니다!",
      "• 개발자와 직접 이야기하세요.",
      "• 아이디어와 발견한 버그를 공유하세요.",
-     "• 멀티플레이 상대를 찾으세요.",
      "• 공지와 소식을 가장 먼저 확인하세요.",
      "지금 참여하기: https://discord.gg/eDR6Ztxdkh"
     ],
@@ -763,7 +855,6 @@
      "ReBirth 官方 Discord 服务器已开放，这是我们与玩家交流的新据点！",
      "• 与开发者直接交流。",
      "• 分享你的建议和发现的错误。",
-     "• 为多人模式寻找对手。",
      "• 第一时间获取公告和新闻。",
      "立即加入：https://discord.gg/eDR6Ztxdkh"
     ],
@@ -771,7 +862,6 @@
      "ReBirth 官方 Discord 伺服器已開放，這是我們與玩家交流的新據點！",
      "• 與開發者直接交流。",
      "• 分享你的建議和發現的錯誤。",
-     "• 為多人模式尋找對手。",
      "• 第一時間取得公告與新聞。",
      "立即加入：https://discord.gg/eDR6Ztxdkh"
     ],
@@ -779,7 +869,6 @@
      "Открыт официальный Discord-сервер ReBirth — наше новое место встречи с игроками!",
      "• Общайтесь с разработчиками напрямую.",
      "• Делитесь идеями и найденными ошибками.",
-     "• Ищите соперников для сетевой игры.",
      "• Первыми узнавайте об анонсах и новостях.",
      "Присоединяйтесь: https://discord.gg/eDR6Ztxdkh"
     ]
@@ -958,101 +1047,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-07-yeni-seslendirmeler-709094.jpg",
    "eklendi": "2026-12-06T20:34:03.552670Z",
-   "tur": "haberler"
-  },
-  "2026-12-07-kara-kolera-sezon-2": {
-   "id": "2026-12-07-kara-kolera-sezon-2",
-   "tarih": "2026-12-07",
-   "etiket": {
-    "tr": "Yakında",
-    "en": "Coming soon",
-    "es": "Próximamente",
-    "pt_BR": "Em breve",
-    "de": "Demnächst",
-    "fr": "Bientôt",
-    "id": "Segera",
-    "ja": "近日登場",
-    "ko": "곧 공개",
-    "zh_CN": "即将推出",
-    "zh_TW": "即將推出",
-    "ru": "Скоро"
-   },
-   "baslik": {
-    "tr": "Kara Kolera geri dönüyor: Sezon 2 – İkinci Dalga",
-    "en": "Black Cholera returns: Season 2 – The Second Wave",
-    "es": "Vuelve el Cólera Negro: Temporada 2 – La Segunda Ola",
-    "pt_BR": "A Cólera Negra está de volta: Temporada 2 – A Segunda Onda",
-    "de": "Die Schwarze Cholera kehrt zurück: Saison 2 – Die zweite Welle",
-    "fr": "Le Choléra noir revient : Saison 2 – La Deuxième Vague",
-    "id": "Kolera Hitam kembali: Musim 2 – Gelombang Kedua",
-    "ja": "黒コレラ再来：シーズン2「第二波」",
-    "ko": "흑콜레라가 돌아온다: 제2편, 두 번째 물결",
-    "zh_CN": "黑霍乱回归：第二季《第二波》",
-    "zh_TW": "黑霍亂回歸：第二季《第二波》",
-    "ru": "Чёрная холера возвращается: Сезон 2 — Вторая волна"
-   },
-   "ozet": {
-    "tr": "Kış geldi. Salgın bitmedi, değişti. Karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Çok yakında, herkese açık. Kampını hazırla!",
-    "en": "Winter has come. The outbreak isn't over — it has changed. This time you decide where to build the quarantine camp; every other city is infected. Coming soon, open to everyone. Get your camp ready!",
-    "es": "Llegó el invierno. La epidemia no terminó: cambió. Esta vez tú decides dónde levantar el campo de cuarentena; todas las demás ciudades están infectadas. Muy pronto, abierto a todos. ¡Prepara tu campamento!",
-    "pt_BR": "O inverno chegou. A epidemia não acabou: mudou. Desta vez você decide onde montar o campo de quarentena; todas as outras cidades estão infectadas. Em breve, aberto a todos. Prepare seu acampamento!",
-    "de": "Der Winter ist da. Die Seuche ist nicht vorbei, sie hat sich verändert. Diesmal entscheidest du, wo das Quarantänelager steht; jede andere Stadt ist infiziert. Bald, für alle offen. Mach dein Lager bereit!",
-    "fr": "L'hiver est là. L'épidémie n'est pas finie : elle a changé. Cette fois, c'est vous qui choisissez où bâtir le camp de quarantaine ; toutes les autres villes sont infectées. Bientôt, ouvert à tous. Préparez votre camp !",
-    "id": "Musim dingin tiba. Wabah belum berakhir, ia berubah. Kali ini kamu yang menentukan di mana kamp karantina dibangun; semua kota lain terinfeksi. Segera hadir, terbuka untuk semua. Siapkan kampmu!",
-    "ja": "冬が来た。感染は終わっていない、姿を変えただけだ。今回は隔離キャンプの場所を君が決める。ほかの都市はすべて感染している。近日登場、誰でもプレイ可能。キャンプの準備を！",
-    "ko": "겨울이 왔다. 전염병은 끝나지 않았다, 변했을 뿐. 이번에는 격리 캠프를 어디에 세울지 당신이 정한다. 나머지 모든 도시는 감염되었다. 곧 공개, 모두에게 열린다. 캠프를 준비하라!",
-    "zh_CN": "冬天来了。疫情没有结束，而是变了。这一次由你决定隔离营建在哪里；其余每座城市都已感染。即将推出，向所有人开放。准备好你的营地！",
-    "zh_TW": "冬天來了。疫情沒有結束，而是變了。這一次由你決定隔離營建在哪裡；其餘每座城市都已感染。即將推出，向所有人開放。準備好你的營地！",
-    "ru": "Пришла зима. Эпидемия не закончилась — она изменилась. На этот раз вы решаете, где разбить карантинный лагерь; все остальные города заражены. Скоро, для всех. Готовьте лагерь!"
-   },
-   "metin": {
-    "tr": [
-     "Kış geldi. Salgın bitmedi, değişti.",
-     "Kara Kolera, Sezon 2 – İkinci Dalga ile geri dönüyor.",
-     "• Bu kez karantina kampını nereye kuracağına sen karar veriyorsun; geri kalan her şehir enfekte. Tedaviyi onlara ulaştırmak sana kalıyor.",
-     "• Verdiğin her karar bir gün kapına geri dönecek.",
-     "• Yeni düşmanlar, zorluk seviyeleri ve baştan elden geçen savaş görüntüsü.",
-     "• Bu kez herkese açık.",
-     "Çok yakında. Kampını hazırla."
-    ],
-    "en": [
-     "Winter has come. The outbreak isn't over — it has changed.",
-     "Black Cholera returns with Season 2 – The Second Wave.",
-     "• This time you decide where to build the quarantine camp; every other city is infected. Getting the cure to them is up to you.",
-     "• Every decision you make will come back to your door one day.",
-     "• New enemies, difficulty levels and completely reworked battle visuals.",
-     "• This time it's open to everyone.",
-     "Coming soon. Get your camp ready."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios",
-    "pc"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Detaylar",
-      "en": "Details",
-      "es": "Detalles",
-      "pt_BR": "Detalhes",
-      "de": "Details",
-      "fr": "Détails",
-      "id": "Detail",
-      "ja": "詳細",
-      "ko": "자세히",
-      "zh_CN": "详情",
-      "zh_TW": "詳情",
-      "ru": "Подробнее"
-     },
-     "baglanti": "detay",
-     "stil": "ikincil"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-07-kara-kolera-sezon-2-cc179a.jpg",
-   "eklendi": "2026-12-07T15:58:52.911730Z",
    "tur": "haberler"
   },
   "2026-12-07-guncelleme-2-3-4": {

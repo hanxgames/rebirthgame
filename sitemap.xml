@@ -469,6 +469,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-23-videolu-rehberler/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-12-22-guncelleme-2-3-9/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-22-guncelleme-2-3-9/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-22-guncelleme-2-3-9/"/>
@@ -492,11 +497,6 @@
     <loc>https://rebirthgame.tr/tr/haber/2026-12-15-yeni-dil-anketi/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-15-yeni-dil-anketi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-15-yeni-dil-anketi/"/>
-  </url>
-  <url>
-    <loc>https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-12-07-guncelleme-2-3-4/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
@@ -679,6 +679,11 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-23-videolu-rehberler/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/en/news/2026-12-22-guncelleme-2-3-9/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-22-guncelleme-2-3-9/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-22-guncelleme-2-3-9/"/>
@@ -702,11 +707,6 @@
     <loc>https://rebirthgame.tr/en/news/2026-12-15-yeni-dil-anketi/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-15-yeni-dil-anketi/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-15-yeni-dil-anketi/"/>
-  </url>
-  <url>
-    <loc>https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-07-kara-kolera-sezon-2/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-07-kara-kolera-sezon-2/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/news/2026-12-07-guncelleme-2-3-4/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
