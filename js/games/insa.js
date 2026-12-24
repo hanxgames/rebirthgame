@@ -1337,7 +1337,7 @@
         im.decoding = "async";
         im.onload = function () { res(im); };
         im.onerror = function () { res(null); };
-        im.src = ctx.assets + "img/map/tarsel_gun" + (useK ? "_k" : "") + ".webp";
+        im.src = ctx.assets + "img/map/tarsel_gun_v3" + (useK ? "k" : "") + ".webp";
       });
       var pFont = (document.fonts && document.fonts.load) ? Promise.all([
         document.fonts.load('700 12px "Barlow Condensed"'), document.fonts.load('800 12px "Barlow Condensed"'), document.fonts.load('12px "Anton"')

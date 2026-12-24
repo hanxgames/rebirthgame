@@ -570,7 +570,7 @@
         im.decoding = "async";
         im.onload = function () { A[m].img = im; step(); };
         im.onerror = function () { step(); };
-        im.src = ctx.assets + "img/map/" + m + (small ? "_gun_k" : "_gun") + ".webp";
+        im.src = ctx.assets + "img/map/" + m + (m === "tarsel" ? (small ? "_gun_v3k" : "_gun_v3") : (small ? "_gun_k" : "_gun")) + ".webp";
       });
       function fstep() { if (fontsDone) return; fontsDone = true; clearTimeout(fontTimer); step(); }
       try {

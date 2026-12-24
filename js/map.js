@@ -91,7 +91,7 @@
     data.districts.forEach(function (d, i) {
       var p = paths[d.id];
       p.style.fill = fillFor(d);
-      var op = lens === "none" ? 0 : (sel >= 0 && sel !== d.id ? 0.16 : night ? 0.3 : 0.38);
+      var op = lens === "none" ? 0 : (sel >= 0 && sel !== d.id ? 0.16 : night ? 0.3 : root.getAttribute("data-gorunum") === "kagit" ? 0.5 : 0.38);
       p.style.transitionDelay = anim ? (i * 0.03) + "s" : "0s";
       if (drawn) p.style.fillOpacity = String(op);
     });
@@ -127,7 +127,6 @@
     requestAnimationFrame(function () {
       dossier.querySelectorAll(".dossier__bar i").forEach(function (b) { b.style.width = b.getAttribute("data-w") + "%"; });
     });
-    if (window.gsap) gsap.from(dossier.children, { y: 12, opacity: 0, duration: 0.45, stagger: 0.04, ease: "power2.out" });
   }
 
   function select(id) {
@@ -135,7 +134,7 @@
     sel = sel === id ? -1 : id;
     if (sel >= 0) {
       paths[sel].classList.add("is-sel");
-      if (window.RBHost) RBHost.sfx("ui_tik", 0.5);
+      if (window.RBHost && drawn) RBHost.sfx("ui_tik", 0.5);
     }
     applyLens(false);
     renderDossier();
@@ -147,22 +146,22 @@
     drawn = true;
     data.districts.forEach(function (d, i) {
       var p = paths[d.id];
-      setTimeout(function () { p.style.fillOpacity = String(lens === "none" ? 0 : 0.38); }, 120 + i * 70);
+      setTimeout(function () { p.style.fillOpacity = String(lens === "none" ? 0 : 0.5); }, 120 + i * 70);
     });
-    if (window.gsap) {
-      gsap.from(svg.querySelectorAll(".lbl"), { opacity: 0, y: 20, duration: 0.6, stagger: 0.05, ease: "power2.out", delay: 0.3 });
-      gsap.from(svg.querySelectorAll(".d"), { opacity: 0, duration: 0.8, stagger: 0.05, ease: "none" });
-    }
   }
 
-  function upgradeImages() {
-    ["mapDay", "mapNight"].forEach(function (id) {
-      var img = document.getElementById(id);
-      if (!img || !img.dataset.hi || window.innerWidth < 700) return;
+  /* üç görünüm (kâğıt, gündüz, gece): görüntü ilk seçildiğinde yüklenir, geniş ekranda keskin sürümle değişir */
+  function gorunum(ad) {
+    var img = root.querySelector('img[data-gorunum="' + ad + '"]');
+    if (!img.getAttribute("src")) img.src = img.dataset.src;
+    if (window.innerWidth >= 700 && !img.dataset.keskin) {
+      img.dataset.keskin = "1";
       var hi = new Image();
       hi.onload = function () { img.src = img.dataset.hi; };
       hi.src = img.dataset.hi;
-    });
+    }
+    root.setAttribute("data-gorunum", ad);
+    root.classList.toggle("is-night", ad === "night");
   }
 
   document.getElementById("lensSeg").addEventListener("click", function (e) {
@@ -178,7 +177,7 @@
     var b = e.target.closest("button[data-tod]");
     if (!b) return;
     this.querySelectorAll("button").forEach(function (x) { x.classList.toggle("is-on", x === b); });
-    root.classList.toggle("is-night", b.dataset.tod === "night");
+    gorunum(b.dataset.tod);
     applyLens(false);
     if (window.RBHost) RBHost.sfx("ui_tik", 0.4);
   });
@@ -188,10 +187,10 @@
     ents.forEach(function (en) {
       if (!en.isIntersecting) return;
       io.disconnect();
-      upgradeImages();
+      gorunum("kagit");
       fetch((window.RBHost ? RBHost.root : "") + "assets/data/map_tarsel.json")
         .then(function (r) { return r.json(); })
-        .then(function (j) { data = j; build(); setTimeout(drawIn, 200); })
+        .then(function (j) { data = j; build(); select(0); setTimeout(drawIn, 200); })
         .catch(function () {});
     });
   }, { rootMargin: "300px" });

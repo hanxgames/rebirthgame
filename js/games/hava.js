@@ -398,7 +398,7 @@
     function upgrade() {
       if (upgrading || imgFull) return;
       upgrading = true;
-      loadImg(A + "img/map/tarsel_gun.webp").then(function (im) {
+      loadImg(A + "img/map/tarsel_gun_v3.webp").then(function (im) {
         if (dead || !im) return;
         img = im; imgFull = true;
         if (raf) bakeAt = T; else { bake(); render(); }
@@ -1521,7 +1521,7 @@
     }
     onResize();
     var wantFull = cam.s * dpr > 0.62;
-    Promise.all([loadImg(A + "img/map/tarsel_gun" + (wantFull ? "" : "_k") + ".webp"), loadJSON(A + "data/map_tarsel.json"), loadFonts()])
+    Promise.all([loadImg(A + "img/map/tarsel_gun_v3" + (wantFull ? "" : "k") + ".webp"), loadJSON(A + "data/map_tarsel.json"), loadFonts()])
       .then(function (res) {
         if (dead) return;
         clearTimeout(loadTimer);

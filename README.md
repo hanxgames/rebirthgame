@@ -7,7 +7,12 @@ etkileşimli harekât haritası, felaket efektleri, oyun içi seslendirmeli tels
 galeri ve tarayıcıda oynanan dört mini görev (Hava Harekâtı, Gölge Avı, Yeniden İnşa, Yardım Koridoru). Türkçe / İngilizce.
 
 - Derleme adımı yok: düz HTML + CSS + JS. GSAP 3.12.5 (cdnjs) yalnız süs animasyonları için; yoksa da site çalışır.
-- `index.html` · `css/tokens.css` (renkler, yazı tipleri) · `css/site.css` · `js/i18n.js` (TR/EN metinler) · `js/main.js` · `js/map.js`
+- Ana sayfa (2026-12-24, 2.4.0 görünümü): `index.html` · `css/tokens.css` (renkler, yazı tipleri) · `css/ana.css` · `js/i18n.js` (TR/EN metinler) · `js/ana.js` · `js/map.js`.
+  Kitaplık yok. `css/site.css` ve `js/main.js` eski ana sayfanındır, artık kullanılmıyor.
+  - Görseller `tools/varlik_v3.py` ile üretilir: `assets/film/` (film döngüleri; `masa/` = kaydırdıkça oynayan kare dizisi), `assets/kare/` (oyun kareleri,
+    `_k` küçük; arayüzlü olanlar `_tr`/`_en`), `assets/img/map/tarsel_{kagit,gun,gece}_v3`. Paylaşım görseli `assets/img/ui/og_v3.jpg`.
+  - Film penceresi YouTube oynatıcısını yalnız tıklayınca yükler (`js/ana.js` `FILM`); 24 Aralık 2026 20:00'ye kadar eski fragmanı gösterir.
+  - Gazete bölümü `haberler.json`'dan kendiliğinden dolar; yeni haberde ana sayfaya dokunmak gerekmez.
 - Diller (2026-10-28): oyunun 11 dili (tr, en, es, pt_BR, de, fr, id, ja, ko, zh_CN, zh_TW). Seçim ve dil düğmesi `js/dil.js` +
   `css/dil.css` (`?lang=` → kayıtlı seçim → tarayıcı dili). Ana sayfa metni tr/en `js/i18n.js`'te, diğerleri `js/i18n/<kod>.js`
   (aynı anahtarlar; i18n.js'e anahtar ekleyince dokuz dosyaya da ekle). Haberler/destek/gizlilik kısa metinleri `js/doc.js` sözlüğünde;
@@ -18,7 +23,7 @@ galeri ve tarayıcıda oynanan dört mini görev (Hava Harekâtı, Gölge Avı, 
     açıklama, kanonik, hreflang ve `data-i18n` metinleri sunucuda o dilde. `<html data-sabit-dil>` dili sabitler (`js/dil.js`),
     `<base href="/">` göreli adresleri köke bağlar (sayfa içi çapalar `/en/#oyun` biçiminde üretilir). **`index.html` ya da `js/i18n*`
     değişince betiği çalıştır.** Kök `/` x-default: dili ziyaretçiye göre seçer; dil menüsü statik sayfaya gider; eski `/?lang=xx`
-    adresleri `js/main.js`'te `/xx/`'e yönlenir. Sayfa başlıkları (`meta.title`) her dilde Play'deki adla başlar (aramalarda bu ad aranıyor).
+    adresleri `js/ana.js`'te `/xx/`'e yönlenir. Sayfa başlıkları (`meta.title`) her dilde Play'deki adla başlar (aramalarda bu ad aranıyor).
   - Haber sayfaları `/tr/haber/<kimlik>/` ve `/en/news/<kimlik>/` + liste sayfaları: kaynak `haber_arsivi.json` (akışta bir kez yer
     almış her haber; akıştan kendiliğinden düşen arşivde ve sayfasıyla kalır, görseli silinmez; `haber_ekle.py sil` arşivden de siler).
     `haber_ekle.py` her yazımda haber/rehber sayfalarını ve `sitemap.xml`'i yeniler (node gerekmez).
