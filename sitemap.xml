@@ -469,6 +469,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-24-yepyeni-gorunum-2-4-0/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/tr/haber/2026-12-24-guncelleme-2-4-1/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-24-guncelleme-2-4-1/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-24-guncelleme-2-4-1/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-12-24-guncelleme-2-4-0/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-24-guncelleme-2-4-0/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-24-guncelleme-2-4-0/"/>
@@ -687,6 +692,11 @@
     <loc>https://rebirthgame.tr/en/news/2026-12-24-yepyeni-gorunum-2-4-0/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-24-yepyeni-gorunum-2-4-0/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-24-yepyeni-gorunum-2-4-0/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/news/2026-12-24-guncelleme-2-4-1/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-24-guncelleme-2-4-1/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-24-guncelleme-2-4-1/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/news/2026-12-24-guncelleme-2-4-0/</loc><changefreq>weekly</changefreq><priority>0.6</priority>

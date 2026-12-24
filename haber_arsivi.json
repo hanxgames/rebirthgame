@@ -163,6 +163,189 @@
    "eklendi": "2026-12-24T10:51:19.583524Z",
    "tur": "haberler"
   },
+  "2026-12-24-guncelleme-2-4-1": {
+   "id": "2026-12-24-guncelleme-2-4-1",
+   "tarih": "2026-12-24",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.1",
+   "baslik": {
+    "tr": "Sürüm 2.4.1: Kısa eğitim, Discord daveti",
+    "en": "Version 2.4.1: shorter tutorial, Discord invite",
+    "es": "Versión 2.4.1: tutorial más corto e invitación a Discord",
+    "pt_BR": "Versão 2.4.1: tutorial mais curto e convite para o Discord",
+    "de": "Version 2.4.1: kürzeres Tutorial, Einladung zu Discord",
+    "fr": "Version 2.4.1 : tutoriel plus court, invitation Discord",
+    "id": "Versi 2.4.1: tutorial lebih singkat, undangan Discord",
+    "ja": "バージョン2.4.1：短くなったチュートリアル、Discordへの招待",
+    "ko": "버전 2.4.1: 짧아진 튜토리얼, Discord 초대",
+    "zh_CN": "版本 2.4.1：更短的教程，Discord 邀请",
+    "zh_TW": "版本 2.4.1：更短的教學，Discord 邀請",
+    "ru": "Версия 2.4.1: короткое обучение, приглашение в Discord",
+    "ar": "الإصدار 2.4.1: تدريب أقصر ودعوة إلى Discord",
+    "pl": "Wersja 2.4.1: krótszy samouczek, zaproszenie na Discorda"
+   },
+   "ozet": {
+    "tr": "İlk harekâtına eğitimle ya da doğrudan başla. Eğitim artık 26 yerine 16 adım. Discord sunucumuza ana menüden katıl, yeni sürümleri önce dene.",
+    "en": "Start your first campaign with the tutorial or jump straight in. The tutorial is now 16 steps instead of 26. Join our Discord from the main menu and try new versions early.",
+    "es": "Empieza tu primera campaña con tutorial o directamente. El tutorial ahora tiene 16 pasos en vez de 26. Únete a nuestro Discord desde el menú principal y prueba antes las nuevas versiones.",
+    "pt_BR": "Comece sua primeira campanha com tutorial ou direto ao jogo. O tutorial agora tem 16 passos em vez de 26. Entre no nosso Discord pelo menu principal e teste novas versões antes.",
+    "de": "Starte deinen ersten Einsatz mit Tutorial oder direkt. Das Tutorial hat jetzt 16 statt 26 Schritte. Tritt unserem Discord im Hauptmenü bei und teste neue Versionen früh.",
+    "fr": "Commencez votre première campagne avec le tutoriel ou directement. Le tutoriel compte désormais 16 étapes au lieu de 26. Rejoignez notre Discord depuis le menu principal et essayez les nouvelles versions en avance.",
+    "id": "Mulai operasi pertamamu dengan tutorial atau langsung main. Tutorial kini 16 langkah, bukan 26. Gabung Discord kami dari menu utama dan coba versi baru lebih awal.",
+    "ja": "最初の作戦はチュートリアルからでも、すぐにでも開始できます。チュートリアルは26ステップから16ステップに。メインメニューからDiscordに参加して、新バージョンをいち早く試そう。",
+    "ko": "첫 작전을 튜토리얼로 또는 바로 시작하세요. 튜토리얼이 26단계에서 16단계로 짧아졌습니다. 메인 메뉴에서 Discord에 참여해 새 버전을 먼저 체험하세요.",
+    "zh_CN": "首场行动可从教程开始，也可直接开始。教程从26步减到16步。在主菜单加入我们的 Discord，抢先体验新版本。",
+    "zh_TW": "首場行動可從教學開始，也可直接開始。教學從26步減到16步。在主選單加入我們的 Discord，搶先體驗新版本。",
+    "ru": "Начните первую кампанию с обучением или сразу в бой. В обучении теперь 16 шагов вместо 26. Вступайте в наш Discord из главного меню и пробуйте новые версии раньше других.",
+    "ar": "ابدأ حملتك الأولى مع التدريب أو مباشرة. أصبح التدريب 16 خطوة بدلًا من 26. انضم إلى خادمنا على Discord من القائمة الرئيسية وجرّب الإصدارات الجديدة مبكرًا.",
+    "pl": "Zacznij pierwszą kampanię z samouczkiem albo od razu. Samouczek ma teraz 16 kroków zamiast 26. Dołącz do naszego Discorda z menu głównego i testuj nowe wersje wcześniej."
+   },
+   "metin": {
+    "tr": [
+     "• İlk harekâtına istediğin gibi başla: eğitimle ya da doğrudan.",
+     "• Eğitim çok daha kısa (26 yerine 16 adım); oyuncuların takılabildiği bir nokta düzeltildi.",
+     "• Discord sunucumuza ana menüden katıl: yeni sürümleri önce dene, fikirlerini yaz.",
+     "• Basın toplantısındaki yanıp sönen ışıklar artık küçük ve yumuşak.",
+     "• 2.4.0 ile gelenler: baştan yapılan haritalar ve yenilenen arayüz."
+    ],
+    "en": [
+     "• Your first campaign, your way: start with the tutorial or jump straight in.",
+     "• The tutorial is much shorter (16 steps instead of 26), and a spot where players could get stuck is fixed.",
+     "• Join our Discord right from the main menu: try new versions early and share your ideas.",
+     "• The flashing lights in press conferences are now soft and small.",
+     "• Also new since 2.4.0: rebuilt maps and a redesigned interface."
+    ],
+    "es": [
+     "• Tu primera campaña, a tu manera: con tutorial o directamente.",
+     "• El tutorial es mucho más corto (16 pasos en vez de 26) y se ha corregido un punto donde era posible quedarse atascado.",
+     "• Únete a nuestro Discord desde el menú principal: prueba antes las nuevas versiones y comparte tus ideas.",
+     "• Los destellos de las ruedas de prensa ahora son pequeños y suaves.",
+     "• Desde la 2.4.0: mapas rehechos e interfaz renovada."
+    ],
+    "pt_BR": [
+     "• Sua primeira campanha do seu jeito: com tutorial ou direto ao jogo.",
+     "• O tutorial ficou bem mais curto (16 passos em vez de 26), e corrigimos um ponto em que dava para ficar travado.",
+     "• Entre no nosso Discord pelo menu principal: teste novas versões antes e compartilhe suas ideias.",
+     "• Os flashes das coletivas de imprensa agora são pequenos e suaves.",
+     "• Desde a 2.4.0: mapas refeitos e interface renovada."
+    ],
+    "de": [
+     "• Dein erster Einsatz, wie du willst: mit Tutorial oder direkt loslegen.",
+     "• Das Tutorial ist viel kürzer (16 statt 26 Schritte), und eine Stelle zum Hängenbleiben ist behoben.",
+     "• Tritt unserem Discord direkt im Hauptmenü bei: neue Versionen früh testen, Ideen teilen.",
+     "• Die Blitzlichter in Pressekonferenzen sind jetzt klein und sanft.",
+     "• Neu seit 2.4.0: neu gebaute Karten und überarbeitete Oberfläche."
+    ],
+    "fr": [
+     "• Votre première campagne, à votre façon : avec le tutoriel ou directement.",
+     "• Le tutoriel est bien plus court (16 étapes au lieu de 26) et un point de blocage a été corrigé.",
+     "• Rejoignez notre Discord depuis le menu principal : essayez les nouvelles versions en avance et partagez vos idées.",
+     "• Les flashs des conférences de presse sont désormais petits et doux.",
+     "• Depuis la 2.4.0 : cartes refaites et interface repensée."
+    ],
+    "id": [
+     "• Operasi pertamamu, sesukamu: mulai dengan tutorial atau langsung main.",
+     "• Tutorial jauh lebih singkat (16 langkah, bukan 26), dan titik yang bisa membuat pemain macet sudah diperbaiki.",
+     "• Gabung Discord kami langsung dari menu utama: coba versi baru lebih awal dan bagikan idemu.",
+     "• Kilatan lampu di konferensi pers kini kecil dan lembut.",
+     "• Sejak 2.4.0: peta yang dibangun ulang dan antarmuka baru."
+    ],
+    "ja": [
+     "• 最初の作戦は自由に開始：チュートリアルから、またはすぐにプレイ。",
+     "• チュートリアルを大幅に短縮（26→16ステップ）。途中で進めなくなる問題も修正しました。",
+     "• メインメニューからDiscordに参加できます。新バージョンをいち早く試して、ご意見をお寄せください。",
+     "• 記者会見の点滅する光を、小さくやわらかい光に変更しました。",
+     "• 2.4.0から：作り直したマップと新しいインターフェース。"
+    ],
+    "ko": [
+     "• 첫 작전을 원하는 방식으로 시작하세요: 튜토리얼로 또는 바로 시작.",
+     "• 튜토리얼이 훨씬 짧아졌고(26단계 → 16단계), 진행이 막힐 수 있던 부분을 수정했습니다.",
+     "• 메인 메뉴에서 바로 Discord에 참여하세요. 새 버전을 먼저 체험하고 의견을 들려주세요.",
+     "• 기자회견의 번쩍이는 조명을 작고 부드럽게 바꿨습니다.",
+     "• 2.4.0부터: 새로 만든 지도와 새로워진 인터페이스."
+    ],
+    "zh_CN": [
+     "• 首场行动由你决定：从教程开始，或直接开始。",
+     "• 教程大幅缩短（从26步减到16步），并修复了一处可能卡住的问题。",
+     "• 可在主菜单直接加入我们的 Discord：抢先体验新版本，分享你的想法。",
+     "• 新闻发布会的闪光现在更小、更柔和。",
+     "• 自 2.4.0 起：重制的地图和全新界面。"
+    ],
+    "zh_TW": [
+     "• 首場行動由你決定：從教學開始，或直接開始。",
+     "• 教學大幅縮短（從26步減到16步），並修正了一處可能卡住的問題。",
+     "• 可在主選單直接加入我們的 Discord：搶先體驗新版本，分享你的想法。",
+     "• 記者會的閃光現在更小、更柔和。",
+     "• 自 2.4.0 起：重製的地圖與全新介面。"
+    ],
+    "ru": [
+     "• Первая кампания — как вам удобно: с обучением или сразу в бой.",
+     "• Обучение стало намного короче (16 шагов вместо 26), исправлено место, где можно было застрять.",
+     "• Вступайте в наш Discord прямо из главного меню: пробуйте новые версии раньше других и делитесь идеями.",
+     "• Вспышки на пресс-конференциях теперь маленькие и мягкие.",
+     "• С версии 2.4.0: переделанные карты и новый интерфейс."
+    ],
+    "ar": [
+     "• ابدأ حملتك الأولى كما تريد: مع التدريب أو مباشرة.",
+     "• التدريب أقصر بكثير (16 خطوة بدلًا من 26)، وأصلحنا موضعًا كان اللاعب قد يعلق فيه.",
+     "• انضم إلى خادمنا على Discord من القائمة الرئيسية: جرّب الإصدارات الجديدة مبكرًا وشاركنا أفكارك.",
+     "• أضواء المؤتمرات الصحفية الوامضة أصبحت صغيرة وناعمة.",
+     "• منذ 2.4.0: خرائط أعيد بناؤها وواجهة جديدة."
+    ],
+    "pl": [
+     "• Pierwsza kampania po twojemu: z samouczkiem albo od razu do gry.",
+     "• Samouczek jest znacznie krótszy (16 kroków zamiast 26), a miejsce, w którym można było utknąć, zostało naprawione.",
+     "• Dołącz do naszego Discorda z menu głównego: testuj nowe wersje wcześniej i dziel się pomysłami.",
+     "• Błyski na konferencjach prasowych są teraz małe i łagodne.",
+     "• Od wersji 2.4.0: przebudowane mapy i nowy interfejs."
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-24-guncelleme-2-4-1-81a4fc.jpg",
+   "eklendi": "2026-12-24T10:51:18.657132Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-24-guncelleme-2-4-0-pc": {
    "id": "2026-12-24-guncelleme-2-4-0-pc",
    "tarih": "2026-12-24",
