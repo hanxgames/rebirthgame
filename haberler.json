@@ -1,8 +1,169 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-24T10:38:09Z",
+ "guncelleme": "2026-12-24T10:51:19Z",
  "haberler": [
+  {
+   "id": "2026-12-24-yepyeni-gorunum-2-4-0",
+   "tarih": "2026-12-24",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.0",
+   "baslik": {
+    "tr": "ReBirth 2.4.0: yepyeni görünüm",
+    "en": "ReBirth 2.4.0: a whole new look",
+    "es": "ReBirth 2.4.0: un aspecto totalmente nuevo",
+    "pt_BR": "ReBirth 2.4.0: um visual totalmente novo",
+    "de": "ReBirth 2.4.0: ein ganz neuer Look",
+    "fr": "ReBirth 2.4.0 : un tout nouveau visage",
+    "id": "ReBirth 2.4.0: tampilan serba baru",
+    "ja": "ReBirth 2.4.0：まったく新しい姿に",
+    "ko": "ReBirth 2.4.0: 완전히 새로운 모습",
+    "zh_CN": "ReBirth 2.4.0：焕然一新",
+    "zh_TW": "ReBirth 2.4.0：煥然一新",
+    "ru": "ReBirth 2.4.0: совершенно новый облик",
+    "ar": "ReBirth 2.4.0: مظهر جديد كليًا",
+    "pl": "ReBirth 2.4.0: zupełnie nowy wygląd"
+   },
+   "ozet": {
+    "tr": "En büyük görsel güncellememiz: haritalar baştan yapıldı, bütün arayüz yenilendi, Meclis ve Konsey salonları yeniden kuruldu, yeni efektler geldi.",
+    "en": "Our biggest visual update: maps rebuilt, the whole interface redesigned, new Parliament and Council halls, and new effects.",
+    "es": "Nuestra mayor actualización visual: mapas rehechos, interfaz renovada, nuevas salas del Parlamento y del Consejo, y nuevos efectos.",
+    "pt_BR": "Nossa maior atualização visual: mapas refeitos, interface toda renovada, novos salões do Parlamento e do Conselho e novos efeitos.",
+    "de": "Unser größtes Grafik-Update: neu gebaute Karten, komplett neue Oberfläche, neue Säle für Parlament und Rat und neue Effekte.",
+    "fr": "Notre plus grande mise à jour visuelle : cartes refaites, interface repensée, nouvelles salles du Parlement et du Conseil, nouveaux effets.",
+    "id": "Pembaruan visual terbesar kami: peta dibangun ulang, seluruh antarmuka diperbarui, aula Parlemen dan Dewan yang baru, serta efek baru.",
+    "ja": "史上最大のビジュアル更新：マップを一新、インターフェースを全面刷新、議会と評議会のホールも新しくなり、新エフェクトも登場。",
+    "ko": "역대 최대 비주얼 업데이트: 새로 제작한 지도, 전면 개편된 인터페이스, 새로운 의회와 평의회 홀, 새 효과.",
+    "zh_CN": "史上最大视觉更新：地图全面重制，界面焕然一新，全新的议会与理事会大厅，还有全新特效。",
+    "zh_TW": "史上最大視覺更新：地圖全面重製，介面煥然一新，全新的議會與理事會大廳，還有全新特效。",
+    "ru": "Наше крупнейшее визуальное обновление: карты созданы заново, полностью новый интерфейс, новые залы Парламента и Совета, новые эффекты.",
+    "ar": "أكبر تحديث بصري لدينا: خرائط أُعيد بناؤها، وواجهة جديدة بالكامل، وقاعتان جديدتان للبرلمان والمجلس، ومؤثرات جديدة.",
+    "pl": "Nasza największa aktualizacja graficzna: mapy zbudowane od nowa, odnowiony interfejs, nowe sale Parlamentu i Rady oraz nowe efekty."
+   },
+   "metin": {
+    "tr": [
+     "ReBirth 2.4.0 yayında ve oyun artık bambaşka görünüyor.",
+     "• En büyük görsel güncellememiz: altı harita ve Sefer dünyası Aldorya gerçek ışık ve gölge, organik şehirler, köprüler ve limanlarla baştan yapıldı; uzakta kâğıt haritaya yumuşak geçiş.",
+     "• Bütün arayüz yenilendi: daha sade oyun ekranı, bölge dosyası, daha dar paneller, karar kartları ve yeni menüler.",
+     "• Sefer'de Meclis ve Kıtalar Konseyi salonları baştan yapıldı.",
+     "• Yeni araçlar, patlama ve çatışma efektleri."
+    ],
+    "en": [
+     "ReBirth 2.4.0 is out, and the game looks completely different.",
+     "• Our biggest visual update: all six maps and the Statecraft world of Aldorya rebuilt with real light and shadow, organic cities, bridges and harbors, fading softly into a paper map in the distance.",
+     "• The whole interface is redesigned: a cleaner game screen, region files, slimmer panels, decision cards and new menus.",
+     "• Parliament and Council of Continents halls rebuilt in Statecraft.",
+     "• New vehicles, explosion and combat effects."
+    ],
+    "es": [
+     "ReBirth 2.4.0 ya está disponible, y el juego luce completamente distinto.",
+     "• Nuestra mayor actualización visual: seis mapas y el mundo de Aldorya en Estadista, rehechos con luz y sombras reales, ciudades orgánicas, puentes y puertos, con transición suave a mapa de papel.",
+     "• Interfaz renovada: pantalla de juego más limpia, fichas de región, paneles más estrechos, cartas de decisión y nuevos menús.",
+     "• Salas del Parlamento y del Consejo de Continentes rehechas en Estadista.",
+     "• Nuevos vehículos y efectos de explosión y combate."
+    ],
+    "pt_BR": [
+     "O ReBirth 2.4.0 chegou, e o jogo está com uma cara completamente diferente.",
+     "• Nossa maior atualização visual: os seis mapas e o mundo de Aldorya em Estadista refeitos com luz e sombra reais, cidades orgânicas, pontes e portos, com transição suave para mapa de papel.",
+     "• Interface toda renovada: tela de jogo mais limpa, dossiês de região, painéis mais estreitos, cartas de decisão e novos menus.",
+     "• Salões do Parlamento e do Conselho dos Continentes refeitos em Estadista.",
+     "• Novos veículos e efeitos de explosão e combate."
+    ],
+    "de": [
+     "ReBirth 2.4.0 ist da, und das Spiel sieht völlig anders aus.",
+     "• Unser größtes Grafik-Update: alle sechs Karten und die Staatskunst-Welt Aldorya neu gebaut, mit echtem Licht und Schatten, organischen Städten, Brücken und Häfen und sanftem Übergang zur Papierkarte in der Ferne.",
+     "• Komplett neue Oberfläche: klarerer Spielbildschirm, Regionsakten, schlankere Panels, Entscheidungskarten, neue Menüs.",
+     "• Parlament und Rat der Kontinente in Staatskunst neu gestaltet.",
+     "• Neue Fahrzeuge, Explosions- und Kampfeffekte."
+    ],
+    "fr": [
+     "ReBirth 2.4.0 est disponible, et le jeu a complètement changé de visage.",
+     "• Notre plus grande mise à jour visuelle : les six cartes et le monde d'Aldorya de Gouverner refaits avec lumière et ombres réelles, villes organiques, ponts et ports, avec fondu vers une carte papier.",
+     "• Interface repensée : écran de jeu épuré, dossiers de région, panneaux plus fins, cartes de décision, nouveaux menus.",
+     "• Salles du Parlement et du Conseil des continents refaites dans Gouverner.",
+     "• Nouveaux véhicules, effets d'explosion et de combat."
+    ],
+    "id": [
+     "ReBirth 2.4.0 telah hadir, dan tampilan gamenya kini benar-benar berbeda.",
+     "• Pembaruan visual terbesar kami: keenam peta dan dunia Aldorya di Negarawan dibangun ulang dengan cahaya dan bayangan nyata, kota organik, jembatan dan pelabuhan, serta peralihan lembut ke peta kertas di kejauhan.",
+     "• Seluruh antarmuka diperbarui: layar permainan lebih bersih, berkas wilayah, panel lebih ramping, kartu keputusan, dan menu baru.",
+     "• Aula Parlemen dan Dewan Benua di Negarawan dibangun ulang.",
+     "• Kendaraan baru, efek ledakan dan pertempuran."
+    ],
+    "ja": [
+     "ReBirth 2.4.0 配信開始。ゲームの見た目が大きく変わりました。",
+     "• 史上最大のビジュアル更新：6つのマップと国家経営の世界アルドリアを一新。本物の光と影、有機的な街並み、橋や港、遠景は紙の地図へ柔らかく移り変わります。",
+     "• インターフェースを全面刷新：すっきりしたゲーム画面、地域ファイル、細身のパネル、決定カード、新メニュー。",
+     "• 国家経営の議会と大陸評議会のホールを一新。",
+     "• 新しい車両、爆発・戦闘エフェクト。"
+    ],
+    "ko": [
+     "ReBirth 2.4.0이 출시되었습니다. 게임의 모습이 완전히 달라졌습니다.",
+     "• 역대 최대 비주얼 업데이트: 6개 지도와 국가 경영의 세계 알도리아를 새로 제작했습니다. 실제 빛과 그림자, 유기적인 도시, 다리와 항구, 먼 곳은 종이 지도로 부드럽게 이어집니다.",
+     "• 인터페이스 전면 개편: 더 깔끔한 게임 화면, 지역 파일, 슬림한 패널, 결정 카드, 새 메뉴.",
+     "• 국가 경영의 의회와 대륙 평의회 홀을 새로 제작.",
+     "• 새 차량, 폭발 및 전투 효과."
+    ],
+    "zh_CN": [
+     "ReBirth 2.4.0 现已推出，游戏画面焕然一新。",
+     "• 史上最大视觉更新：六张地图与治国世界阿尔多利亚全面重制，真实光影、自然生长的城市、桥梁与港口，远处柔和过渡为纸质地图。",
+     "• 界面全面焕新：更简洁的游戏画面、地区档案、更窄的面板、决策卡片与全新菜单。",
+     "• 治国中的议会与大陆理事会大厅全面重制。",
+     "• 全新载具、爆炸与战斗特效。"
+    ],
+    "zh_TW": [
+     "ReBirth 2.4.0 現已推出，遊戲畫面煥然一新。",
+     "• 史上最大視覺更新：六張地圖與治國世界阿爾多利亞全面重製，真實光影、自然生長的城市、橋樑與港口，遠處柔和過渡為紙本地圖。",
+     "• 介面全面煥新：更簡潔的遊戲畫面、地區檔案、更窄的面板、決策卡片與全新選單。",
+     "• 治國中的議會與大陸理事會大廳全面重製。",
+     "• 全新載具、爆炸與戰鬥特效。"
+    ],
+    "ru": [
+     "Вышла ReBirth 2.4.0, и игра выглядит совершенно иначе.",
+     "• Наше крупнейшее визуальное обновление: все шесть карт и мир Альдории в режиме «Держава» созданы заново — настоящий свет и тени, живые города, мосты и порты, плавный переход в бумажную карту вдали.",
+     "• Полностью новый интерфейс: чистый игровой экран, досье регионов, узкие панели, карточки решений, новые меню.",
+     "• Залы Парламента и Совета континентов в «Державе» созданы заново.",
+     "• Новая техника, эффекты взрывов и боя."
+    ],
+    "ar": [
+     "صدر ReBirth 2.4.0، واللعبة تبدو الآن مختلفة تمامًا.",
+     "• أكبر تحديث بصري لدينا: أُعيد بناء الخرائط الست وعالم Aldorya في فن الحكم بإضاءة وظلال حقيقية ومدن طبيعية وجسور وموانئ، مع انتقال ناعم إلى خريطة ورقية في الأفق.",
+     "• واجهة جديدة بالكامل: شاشة لعب أنظف، ملفات المناطق، لوحات أنحف، بطاقات القرارات وقوائم جديدة.",
+     "• أُعيد بناء قاعتي البرلمان ومجلس القارات في فن الحكم.",
+     "• مركبات جديدة ومؤثرات انفجار وقتال."
+    ],
+    "pl": [
+     "ReBirth 2.4.0 już jest, a gra wygląda zupełnie inaczej.",
+     "• Nasza największa aktualizacja graficzna: wszystkie sześć map i świat Aldorii w trybie Rządy zbudowane od nowa – prawdziwe światło i cienie, organiczne miasta, mosty i porty, płynne przejście w papierową mapę w oddali.",
+     "• Cały interfejs odnowiony: czystszy ekran gry, akta regionów, węższe panele, karty decyzji i nowe menu.",
+     "• Sale Parlamentu i Rady Kontynentów w Rządach zbudowane od nowa.",
+     "• Nowe pojazdy, efekty eksplozji i walki."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.4.0",
+    "pc"
+   ],
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-24-yepyeni-gorunum-2-4-0-cc0b81.jpg",
+   "eklendi": "2026-12-24T10:51:19.583524Z"
+  },
   {
    "id": "2026-12-23-videolu-rehberler",
    "tarih": "2026-12-23",
@@ -557,6 +718,334 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-24-guncelleme-2-4-0",
+   "tarih": "2026-12-24",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.0",
+   "baslik": {
+    "tr": "Sürüm 2.4.0: yeni haritalar, yeni arayüz",
+    "en": "Version 2.4.0: new maps, new interface",
+    "es": "Versión 2.4.0: nuevos mapas, nueva interfaz",
+    "pt_BR": "Versão 2.4.0: novos mapas, nova interface",
+    "de": "Version 2.4.0: neue Karten, neue Oberfläche",
+    "fr": "Version 2.4.0 : nouvelles cartes, nouvelle interface",
+    "id": "Versi 2.4.0: peta baru, antarmuka baru",
+    "ja": "バージョン2.4.0：新しいマップと新UI",
+    "ko": "버전 2.4.0: 새 지도, 새 인터페이스",
+    "zh_CN": "版本 2.4.0：全新地图，全新界面",
+    "zh_TW": "版本 2.4.0：全新地圖，全新介面",
+    "ru": "Версия 2.4.0: новые карты, новый интерфейс",
+    "ar": "الإصدار 2.4.0: خرائط جديدة وواجهة جديدة",
+    "pl": "Wersja 2.4.0: nowe mapy, nowy interfejs"
+   },
+   "ozet": {
+    "tr": "Altı harita ve Sefer dünyası Aldorya baştan yapıldı, bütün arayüz yenilendi. Yeni Meclis ve Konsey salonları, yeni araçlar, patlama ve çatışma efektleri.",
+    "en": "All six maps and the Statecraft world of Aldorya rebuilt, the whole interface redesigned. New Parliament and Council halls, new vehicles, explosion and combat effects.",
+    "es": "Seis mapas y el mundo de Aldorya en Estadista rehechos, interfaz renovada. Nuevas salas del Parlamento y del Consejo, nuevos vehículos y efectos de explosión y combate.",
+    "pt_BR": "Os seis mapas e o mundo de Aldorya em Estadista refeitos, interface toda renovada. Novos salões do Parlamento e do Conselho, novos veículos e efeitos de explosão e combate.",
+    "de": "Alle sechs Karten und die Staatskunst-Welt Aldorya neu gebaut, komplett neue Oberfläche. Neue Säle für Parlament und Rat, neue Fahrzeuge, Explosions- und Kampfeffekte.",
+    "fr": "Les six cartes et le monde d'Aldorya de Gouverner refaits, interface repensée. Nouvelles salles du Parlement et du Conseil, nouveaux véhicules, effets d'explosion et de combat.",
+    "id": "Keenam peta dan dunia Aldorya di Negarawan dibangun ulang, seluruh antarmuka diperbarui. Aula Parlemen dan Dewan baru, kendaraan baru, efek ledakan dan pertempuran.",
+    "ja": "6つのマップと国家経営の世界アルドリアを一新し、インターフェースも全面刷新。議会と評議会の新ホール、新しい車両、爆発・戦闘エフェクトも追加。",
+    "ko": "6개 지도와 국가 경영의 세계 알도리아를 새로 제작하고 인터페이스를 전면 개편했습니다. 새 의회와 평의회 홀, 새 차량, 폭발 및 전투 효과.",
+    "zh_CN": "六张地图与治国世界阿尔多利亚全面重制，界面全面焕新。全新议会与理事会大厅、全新载具、爆炸与战斗特效。",
+    "zh_TW": "六張地圖與治國世界阿爾多利亞全面重製，介面全面煥新。全新議會與理事會大廳、全新載具、爆炸與戰鬥特效。",
+    "ru": "Все шесть карт и мир Альдории в «Державе» созданы заново, полностью новый интерфейс. Новые залы Парламента и Совета, новая техника, эффекты взрывов и боя.",
+    "ar": "أُعيد بناء الخرائط الست وعالم Aldorya في فن الحكم، مع واجهة جديدة بالكامل. قاعتان جديدتان للبرلمان والمجلس ومركبات جديدة ومؤثرات انفجار وقتال.",
+    "pl": "Wszystkie sześć map i świat Aldorii w trybie Rządy zbudowane od nowa, cały interfejs odnowiony. Nowe sale Parlamentu i Rady, nowe pojazdy, efekty eksplozji i walki."
+   },
+   "metin": {
+    "tr": [
+     "• En büyük görsel güncellememiz: altı harita ve Sefer dünyası Aldorya gerçek ışık ve gölge, organik şehirler, köprüler ve limanlarla baştan yapıldı; uzakta kâğıt haritaya yumuşak geçiş.",
+     "• Bütün arayüz yenilendi: daha sade oyun ekranı, bölge dosyası, daha dar paneller, karar kartları ve yeni menüler.",
+     "• Sefer'de Meclis ve Kıtalar Konseyi salonları baştan yapıldı.",
+     "• Yeni araçlar, patlama ve çatışma efektleri.",
+     "• Zayıf telefonlarda da daha akıcı oyun."
+    ],
+    "en": [
+     "• Our biggest visual update: all six maps and the Statecraft world of Aldorya rebuilt with real light and shadow, organic cities, bridges and harbors, fading softly into a paper map in the distance.",
+     "• The whole interface is redesigned: a cleaner game screen, region files, slimmer panels, decision cards and new menus.",
+     "• Parliament and Council of Continents halls rebuilt in Statecraft.",
+     "• New vehicles, explosion and combat effects.",
+     "• Smoother play, including on entry-level phones."
+    ],
+    "es": [
+     "• Nuestra mayor actualización visual: seis mapas y el mundo de Aldorya en Estadista, rehechos con luz y sombras reales, ciudades orgánicas, puentes y puertos, con transición suave a mapa de papel.",
+     "• Interfaz renovada: pantalla de juego más limpia, fichas de región, paneles más estrechos, cartas de decisión y nuevos menús.",
+     "• Salas del Parlamento y del Consejo de Continentes rehechas en Estadista.",
+     "• Nuevos vehículos y efectos de explosión y combate.",
+     "• Más fluido, incluso en móviles modestos."
+    ],
+    "pt_BR": [
+     "• Nossa maior atualização visual: os seis mapas e o mundo de Aldorya em Estadista refeitos com luz e sombra reais, cidades orgânicas, pontes e portos, com transição suave para mapa de papel.",
+     "• Interface toda renovada: tela de jogo mais limpa, dossiês de região, painéis mais estreitos, cartas de decisão e novos menus.",
+     "• Salões do Parlamento e do Conselho dos Continentes refeitos em Estadista.",
+     "• Novos veículos e efeitos de explosão e combate.",
+     "• Mais fluido, inclusive em celulares mais fracos."
+    ],
+    "de": [
+     "• Unser größtes Grafik-Update: alle sechs Karten und die Staatskunst-Welt Aldorya neu gebaut, mit echtem Licht und Schatten, organischen Städten, Brücken und Häfen und sanftem Übergang zur Papierkarte in der Ferne.",
+     "• Komplett neue Oberfläche: klarerer Spielbildschirm, Regionsakten, schlankere Panels, Entscheidungskarten, neue Menüs.",
+     "• Parlament und Rat der Kontinente in Staatskunst neu gestaltet.",
+     "• Neue Fahrzeuge, Explosions- und Kampfeffekte.",
+     "• Flüssiger, auch auf einfachen Handys."
+    ],
+    "fr": [
+     "• Notre plus grande mise à jour visuelle : les six cartes et le monde d'Aldorya de Gouverner refaits avec lumière et ombres réelles, villes organiques, ponts et ports, avec fondu vers une carte papier.",
+     "• Interface repensée : écran de jeu épuré, dossiers de région, panneaux plus fins, cartes de décision, nouveaux menus.",
+     "• Salles du Parlement et du Conseil des continents refaites dans Gouverner.",
+     "• Nouveaux véhicules, effets d'explosion et de combat.",
+     "• Plus fluide, même sur les téléphones modestes."
+    ],
+    "id": [
+     "• Pembaruan visual terbesar kami: keenam peta dan dunia Aldorya di Negarawan dibangun ulang dengan cahaya dan bayangan nyata, kota organik, jembatan dan pelabuhan, serta peralihan lembut ke peta kertas di kejauhan.",
+     "• Seluruh antarmuka diperbarui: layar permainan lebih bersih, berkas wilayah, panel lebih ramping, kartu keputusan, dan menu baru.",
+     "• Aula Parlemen dan Dewan Benua di Negarawan dibangun ulang.",
+     "• Kendaraan baru, efek ledakan dan pertempuran.",
+     "• Lebih lancar, juga di ponsel kelas bawah."
+    ],
+    "ja": [
+     "• 史上最大のビジュアル更新：6つのマップと国家経営の世界アルドリアを一新。本物の光と影、有機的な街並み、橋や港、遠景は紙の地図へ柔らかく移り変わります。",
+     "• インターフェースを全面刷新：すっきりしたゲーム画面、地域ファイル、細身のパネル、決定カード、新メニュー。",
+     "• 国家経営の議会と大陸評議会のホールを一新。",
+     "• 新しい車両、爆発・戦闘エフェクト。",
+     "• 低スペック端末でもより快適に。"
+    ],
+    "ko": [
+     "• 역대 최대 비주얼 업데이트: 6개 지도와 국가 경영의 세계 알도리아를 새로 제작했습니다. 실제 빛과 그림자, 유기적인 도시, 다리와 항구, 먼 곳은 종이 지도로 부드럽게 이어집니다.",
+     "• 인터페이스 전면 개편: 더 깔끔한 게임 화면, 지역 파일, 슬림한 패널, 결정 카드, 새 메뉴.",
+     "• 국가 경영의 의회와 대륙 평의회 홀을 새로 제작.",
+     "• 새 차량, 폭발 및 전투 효과.",
+     "• 저사양 휴대폰에서도 더 부드럽게."
+    ],
+    "zh_CN": [
+     "• 史上最大视觉更新：六张地图与治国世界阿尔多利亚全面重制，真实光影、自然生长的城市、桥梁与港口，远处柔和过渡为纸质地图。",
+     "• 界面全面焕新：更简洁的游戏画面、地区档案、更窄的面板、决策卡片与全新菜单。",
+     "• 治国中的议会与大陆理事会大厅全面重制。",
+     "• 全新载具、爆炸与战斗特效。",
+     "• 更流畅，低配手机同样受益。"
+    ],
+    "zh_TW": [
+     "• 史上最大視覺更新：六張地圖與治國世界阿爾多利亞全面重製，真實光影、自然生長的城市、橋樑與港口，遠處柔和過渡為紙本地圖。",
+     "• 介面全面煥新：更簡潔的遊戲畫面、地區檔案、更窄的面板、決策卡片與全新選單。",
+     "• 治國中的議會與大陸理事會大廳全面重製。",
+     "• 全新載具、爆炸與戰鬥特效。",
+     "• 更流暢，低階手機同樣受益。"
+    ],
+    "ru": [
+     "• Наше крупнейшее визуальное обновление: все шесть карт и мир Альдории в режиме «Держава» созданы заново — настоящий свет и тени, живые города, мосты и порты, плавный переход в бумажную карту вдали.",
+     "• Полностью новый интерфейс: чистый игровой экран, досье регионов, узкие панели, карточки решений, новые меню.",
+     "• Залы Парламента и Совета континентов в «Державе» созданы заново.",
+     "• Новая техника, эффекты взрывов и боя.",
+     "• Плавнее, в том числе на слабых телефонах."
+    ],
+    "ar": [
+     "• أكبر تحديث بصري لدينا: أُعيد بناء الخرائط الست وعالم Aldorya في فن الحكم بإضاءة وظلال حقيقية ومدن طبيعية وجسور وموانئ، مع انتقال ناعم إلى خريطة ورقية في الأفق.",
+     "• واجهة جديدة بالكامل: شاشة لعب أنظف، ملفات المناطق، لوحات أنحف، بطاقات القرارات وقوائم جديدة.",
+     "• أُعيد بناء قاعتي البرلمان ومجلس القارات في فن الحكم.",
+     "• مركبات جديدة ومؤثرات انفجار وقتال.",
+     "• لعب أكثر سلاسة، حتى على الهواتف الضعيفة."
+    ],
+    "pl": [
+     "• Nasza największa aktualizacja graficzna: wszystkie sześć map i świat Aldorii w trybie Rządy zbudowane od nowa – prawdziwe światło i cienie, organiczne miasta, mosty i porty, płynne przejście w papierową mapę w oddali.",
+     "• Cały interfejs odnowiony: czystszy ekran gry, akta regionów, węższe panele, karty decyzji i nowe menu.",
+     "• Sale Parlamentu i Rady Kontynentów w Rządach zbudowane od nowa.",
+     "• Nowe pojazdy, efekty eksplozji i walki.",
+     "• Płynniej, także na słabszych telefonach."
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.4.0"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-24-guncelleme-2-4-0-d82691.jpg",
+   "eklendi": "2026-12-24T10:51:17.730740Z"
+  },
+  {
+   "id": "2026-12-24-guncelleme-2-4-0-pc",
+   "tarih": "2026-12-24",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.0",
+   "baslik": {
+    "tr": "Sürüm 2.4.0: yeni haritalar, yeni arayüz",
+    "en": "Version 2.4.0: new maps, new interface",
+    "es": "Versión 2.4.0: nuevos mapas, nueva interfaz",
+    "pt_BR": "Versão 2.4.0: novos mapas, nova interface",
+    "de": "Version 2.4.0: neue Karten, neue Oberfläche",
+    "fr": "Version 2.4.0 : nouvelles cartes, nouvelle interface",
+    "id": "Versi 2.4.0: peta baru, antarmuka baru",
+    "ja": "バージョン2.4.0：新しいマップと新UI",
+    "ko": "버전 2.4.0: 새 지도, 새 인터페이스",
+    "zh_CN": "版本 2.4.0：全新地图，全新界面",
+    "zh_TW": "版本 2.4.0：全新地圖，全新介面",
+    "ru": "Версия 2.4.0: новые карты, новый интерфейс",
+    "ar": "الإصدار 2.4.0: خرائط جديدة وواجهة جديدة",
+    "pl": "Wersja 2.4.0: nowe mapy, nowy interfejs"
+   },
+   "ozet": {
+    "tr": "Altı harita ve Sefer dünyası Aldorya baştan yapıldı, bütün arayüz yenilendi. Yeni Meclis ve Konsey salonları, yeni araçlar, patlama ve çatışma efektleri.",
+    "en": "All six maps and the Statecraft world of Aldorya rebuilt, the whole interface redesigned. New Parliament and Council halls, new vehicles, explosion and combat effects.",
+    "es": "Seis mapas y el mundo de Aldorya en Estadista rehechos, interfaz renovada. Nuevas salas del Parlamento y del Consejo, nuevos vehículos y efectos de explosión y combate.",
+    "pt_BR": "Os seis mapas e o mundo de Aldorya em Estadista refeitos, interface toda renovada. Novos salões do Parlamento e do Conselho, novos veículos e efeitos de explosão e combate.",
+    "de": "Alle sechs Karten und die Staatskunst-Welt Aldorya neu gebaut, komplett neue Oberfläche. Neue Säle für Parlament und Rat, neue Fahrzeuge, Explosions- und Kampfeffekte.",
+    "fr": "Les six cartes et le monde d'Aldorya de Gouverner refaits, interface repensée. Nouvelles salles du Parlement et du Conseil, nouveaux véhicules, effets d'explosion et de combat.",
+    "id": "Keenam peta dan dunia Aldorya di Negarawan dibangun ulang, seluruh antarmuka diperbarui. Aula Parlemen dan Dewan baru, kendaraan baru, efek ledakan dan pertempuran.",
+    "ja": "6つのマップと国家経営の世界アルドリアを一新し、インターフェースも全面刷新。議会と評議会の新ホール、新しい車両、爆発・戦闘エフェクトも追加。",
+    "ko": "6개 지도와 국가 경영의 세계 알도리아를 새로 제작하고 인터페이스를 전면 개편했습니다. 새 의회와 평의회 홀, 새 차량, 폭발 및 전투 효과.",
+    "zh_CN": "六张地图与治国世界阿尔多利亚全面重制，界面全面焕新。全新议会与理事会大厅、全新载具、爆炸与战斗特效。",
+    "zh_TW": "六張地圖與治國世界阿爾多利亞全面重製，介面全面煥新。全新議會與理事會大廳、全新載具、爆炸與戰鬥特效。",
+    "ru": "Все шесть карт и мир Альдории в «Державе» созданы заново, полностью новый интерфейс. Новые залы Парламента и Совета, новая техника, эффекты взрывов и боя.",
+    "ar": "أُعيد بناء الخرائط الست وعالم Aldorya في فن الحكم، مع واجهة جديدة بالكامل. قاعتان جديدتان للبرلمان والمجلس ومركبات جديدة ومؤثرات انفجار وقتال.",
+    "pl": "Wszystkie sześć map i świat Aldorii w trybie Rządy zbudowane od nowa, cały interfejs odnowiony. Nowe sale Parlamentu i Rady, nowe pojazdy, efekty eksplozji i walki."
+   },
+   "metin": {
+    "tr": [
+     "• En büyük görsel güncellememiz: altı harita ve Sefer dünyası Aldorya gerçek ışık ve gölge, organik şehirler, köprüler ve limanlarla baştan yapıldı; uzakta kâğıt haritaya yumuşak geçiş.",
+     "• Bütün arayüz yenilendi: daha sade oyun ekranı, bölge dosyası, daha dar paneller, karar kartları ve yeni menüler.",
+     "• Sefer'de Meclis ve Kıtalar Konseyi salonları baştan yapıldı.",
+     "• Yeni araçlar, patlama ve çatışma efektleri."
+    ],
+    "en": [
+     "• Our biggest visual update: all six maps and the Statecraft world of Aldorya rebuilt with real light and shadow, organic cities, bridges and harbors, fading softly into a paper map in the distance.",
+     "• The whole interface is redesigned: a cleaner game screen, region files, slimmer panels, decision cards and new menus.",
+     "• Parliament and Council of Continents halls rebuilt in Statecraft.",
+     "• New vehicles, explosion and combat effects."
+    ],
+    "es": [
+     "• Nuestra mayor actualización visual: seis mapas y el mundo de Aldorya en Estadista, rehechos con luz y sombras reales, ciudades orgánicas, puentes y puertos, con transición suave a mapa de papel.",
+     "• Interfaz renovada: pantalla de juego más limpia, fichas de región, paneles más estrechos, cartas de decisión y nuevos menús.",
+     "• Salas del Parlamento y del Consejo de Continentes rehechas en Estadista.",
+     "• Nuevos vehículos y efectos de explosión y combate."
+    ],
+    "pt_BR": [
+     "• Nossa maior atualização visual: os seis mapas e o mundo de Aldorya em Estadista refeitos com luz e sombra reais, cidades orgânicas, pontes e portos, com transição suave para mapa de papel.",
+     "• Interface toda renovada: tela de jogo mais limpa, dossiês de região, painéis mais estreitos, cartas de decisão e novos menus.",
+     "• Salões do Parlamento e do Conselho dos Continentes refeitos em Estadista.",
+     "• Novos veículos e efeitos de explosão e combate."
+    ],
+    "de": [
+     "• Unser größtes Grafik-Update: alle sechs Karten und die Staatskunst-Welt Aldorya neu gebaut, mit echtem Licht und Schatten, organischen Städten, Brücken und Häfen und sanftem Übergang zur Papierkarte in der Ferne.",
+     "• Komplett neue Oberfläche: klarerer Spielbildschirm, Regionsakten, schlankere Panels, Entscheidungskarten, neue Menüs.",
+     "• Parlament und Rat der Kontinente in Staatskunst neu gestaltet.",
+     "• Neue Fahrzeuge, Explosions- und Kampfeffekte."
+    ],
+    "fr": [
+     "• Notre plus grande mise à jour visuelle : les six cartes et le monde d'Aldorya de Gouverner refaits avec lumière et ombres réelles, villes organiques, ponts et ports, avec fondu vers une carte papier.",
+     "• Interface repensée : écran de jeu épuré, dossiers de région, panneaux plus fins, cartes de décision, nouveaux menus.",
+     "• Salles du Parlement et du Conseil des continents refaites dans Gouverner.",
+     "• Nouveaux véhicules, effets d'explosion et de combat."
+    ],
+    "id": [
+     "• Pembaruan visual terbesar kami: keenam peta dan dunia Aldorya di Negarawan dibangun ulang dengan cahaya dan bayangan nyata, kota organik, jembatan dan pelabuhan, serta peralihan lembut ke peta kertas di kejauhan.",
+     "• Seluruh antarmuka diperbarui: layar permainan lebih bersih, berkas wilayah, panel lebih ramping, kartu keputusan, dan menu baru.",
+     "• Aula Parlemen dan Dewan Benua di Negarawan dibangun ulang.",
+     "• Kendaraan baru, efek ledakan dan pertempuran."
+    ],
+    "ja": [
+     "• 史上最大のビジュアル更新：6つのマップと国家経営の世界アルドリアを一新。本物の光と影、有機的な街並み、橋や港、遠景は紙の地図へ柔らかく移り変わります。",
+     "• インターフェースを全面刷新：すっきりしたゲーム画面、地域ファイル、細身のパネル、決定カード、新メニュー。",
+     "• 国家経営の議会と大陸評議会のホールを一新。",
+     "• 新しい車両、爆発・戦闘エフェクト。"
+    ],
+    "ko": [
+     "• 역대 최대 비주얼 업데이트: 6개 지도와 국가 경영의 세계 알도리아를 새로 제작했습니다. 실제 빛과 그림자, 유기적인 도시, 다리와 항구, 먼 곳은 종이 지도로 부드럽게 이어집니다.",
+     "• 인터페이스 전면 개편: 더 깔끔한 게임 화면, 지역 파일, 슬림한 패널, 결정 카드, 새 메뉴.",
+     "• 국가 경영의 의회와 대륙 평의회 홀을 새로 제작.",
+     "• 새 차량, 폭발 및 전투 효과."
+    ],
+    "zh_CN": [
+     "• 史上最大视觉更新：六张地图与治国世界阿尔多利亚全面重制，真实光影、自然生长的城市、桥梁与港口，远处柔和过渡为纸质地图。",
+     "• 界面全面焕新：更简洁的游戏画面、地区档案、更窄的面板、决策卡片与全新菜单。",
+     "• 治国中的议会与大陆理事会大厅全面重制。",
+     "• 全新载具、爆炸与战斗特效。"
+    ],
+    "zh_TW": [
+     "• 史上最大視覺更新：六張地圖與治國世界阿爾多利亞全面重製，真實光影、自然生長的城市、橋樑與港口，遠處柔和過渡為紙本地圖。",
+     "• 介面全面煥新：更簡潔的遊戲畫面、地區檔案、更窄的面板、決策卡片與全新選單。",
+     "• 治國中的議會與大陸理事會大廳全面重製。",
+     "• 全新載具、爆炸與戰鬥特效。"
+    ],
+    "ru": [
+     "• Наше крупнейшее визуальное обновление: все шесть карт и мир Альдории в режиме «Держава» созданы заново — настоящий свет и тени, живые города, мосты и порты, плавный переход в бумажную карту вдали.",
+     "• Полностью новый интерфейс: чистый игровой экран, досье регионов, узкие панели, карточки решений, новые меню.",
+     "• Залы Парламента и Совета континентов в «Державе» созданы заново.",
+     "• Новая техника, эффекты взрывов и боя."
+    ],
+    "ar": [
+     "• أكبر تحديث بصري لدينا: أُعيد بناء الخرائط الست وعالم Aldorya في فن الحكم بإضاءة وظلال حقيقية ومدن طبيعية وجسور وموانئ، مع انتقال ناعم إلى خريطة ورقية في الأفق.",
+     "• واجهة جديدة بالكامل: شاشة لعب أنظف، ملفات المناطق، لوحات أنحف، بطاقات القرارات وقوائم جديدة.",
+     "• أُعيد بناء قاعتي البرلمان ومجلس القارات في فن الحكم.",
+     "• مركبات جديدة ومؤثرات انفجار وقتال."
+    ],
+    "pl": [
+     "• Nasza największa aktualizacja graficzna: wszystkie sześć map i świat Aldorii w trybie Rządy zbudowane od nowa – prawdziwe światło i cienie, organiczne miasta, mosty i porty, płynne przejście w papierową mapę w oddali.",
+     "• Cały interfejs odnowiony: czystszy ekran gry, akta regionów, węższe panele, karty decyzji i nowe menu.",
+     "• Sale Parlamentu i Rady Kontynentów w Rządach zbudowane od nowa.",
+     "• Nowe pojazdy, efekty eksplozji i walki."
+    ]
+   },
+   "platform": [
+    "pc>=2.4.0"
+   ],
+   "tepki": "kalp",
+   "gorsel": "assets/img/haber/2026-12-24-guncelleme-2-4-0-pc-d82691.jpg",
+   "eklendi": "2026-12-24T10:51:16.605792Z"
+  },
+  {
    "id": "2026-12-22-guncelleme-2-3-9",
    "tarih": "2026-12-22",
    "etiket": {
@@ -978,189 +1467,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-20-guncelleme-2-3-7-847241.jpg",
    "eklendi": "2026-12-20T12:11:35.844322Z"
-  },
-  {
-   "id": "2026-12-07-guncelleme-2-3-4",
-   "tarih": "2026-12-07",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "surum": "2.3.4",
-   "baslik": {
-    "tr": "Sürüm 2.3.4: yeni seslendirmeler ve Reddit topluluğu",
-    "en": "Version 2.3.4: new voice-overs and the Reddit community",
-    "es": "Versión 2.3.4: nuevas voces y la comunidad de Reddit",
-    "pt_BR": "Versão 2.3.4: novas vozes e a comunidade no Reddit",
-    "de": "Version 2.3.4: neue Sprachausgabe und die Reddit-Community",
-    "fr": "Version 2.3.4 : nouvelles voix et la communauté Reddit",
-    "id": "Versi 2.3.4: pengisi suara baru dan komunitas Reddit",
-    "ja": "バージョン2.3.4：新しいボイスとRedditコミュニティ",
-    "ko": "버전 2.3.4: 새 음성과 Reddit 커뮤니티",
-    "zh_CN": "版本 2.3.4：新增配音与 Reddit 社区",
-    "zh_TW": "版本 2.3.4：新增配音與 Reddit 社群",
-    "ru": "Версия 2.3.4: новая озвучка и сообщество Reddit"
-   },
-   "ozet": {
-    "tr": "Eğitimden harekât açılışlarına, Haftalık görevden çevrimiçi maçlara yeni Türkçe ve İngilizce seslendirmeler; ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
-    "en": "New Turkish and English voice-overs, from the tutorial and campaign intros to the Weekly mission and online matches; plus a Reddit community button on the main menu (r/ReBirthSocial).",
-    "es": "Nuevas voces en turco e inglés, del tutorial y los inicios de campaña a la misión semanal y las partidas en línea; y un botón de la comunidad de Reddit en el menú principal (r/ReBirthSocial).",
-    "pt_BR": "Novas vozes em turco e inglês, do tutorial e das aberturas de campanha à missão semanal e às partidas online; e um botão da comunidade no Reddit no menu principal (r/ReBirthSocial).",
-    "de": "Neue Sprachausgabe auf Türkisch und Englisch, vom Tutorial und den Kampagnenauftakten bis zur Wochenmission und zu Online-Matches; dazu eine Reddit-Community-Taste im Hauptmenü (r/ReBirthSocial).",
-    "fr": "Nouvelles voix en turc et en anglais, du tutoriel et des ouvertures de campagne à la mission hebdo et aux parties en ligne ; et un bouton communauté Reddit au menu principal (r/ReBirthSocial).",
-    "id": "Pengisi suara baru dalam bahasa Turki dan Inggris, dari tutorial dan pembuka kampanye hingga misi Mingguan dan pertandingan online; serta tombol komunitas Reddit di menu utama (r/ReBirthSocial).",
-    "ja": "チュートリアルやキャンペーン導入からウィークリーミッション、オンライン対戦まで、トルコ語・英語の新しいボイスを追加。メインメニューにRedditコミュニティボタン（r/ReBirthSocial）も登場！",
-    "ko": "튜토리얼과 캠페인 도입부터 주간 임무, 온라인 대전까지 새 터키어 및 영어 음성이 추가되었습니다. 메인 메뉴에 Reddit 커뮤니티 버튼(r/ReBirthSocial)도 생겼습니다!",
-    "zh_CN": "从教程、战役开场到每周任务和在线对战，新增土耳其语和英语配音；主菜单还新增了 Reddit 社区按钮（r/ReBirthSocial）！",
-    "zh_TW": "從教學、戰役開場到每週任務和線上對戰，新增土耳其語和英語配音；主選單也新增了 Reddit 社群按鈕（r/ReBirthSocial）！",
-    "ru": "Новая озвучка на турецком и английском — от обучения и вступлений кампаний до еженедельной миссии и онлайн-матчей; а в главном меню появилась кнопка сообщества Reddit (r/ReBirthSocial)."
-   },
-   "metin": {
-    "tr": [
-     "2.3.4 yayında! Bu sürüm oyuna yeni sesler ve Reddit topluluğumuza giden bir kapı getiriyor.",
-     "• Yeni Türkçe ve İngilizce seslendirmeler: rehberli eğitim adımları, ilk harekât anları, açılış hikâyesi, Kesra, Varzan, Halvarya ve Saranis harekât açılışları, Haftalık görev başı ve sonu, çevrimiçi maç anları (rakip koptu, döndü, duraklatma), dönem baskısı ve siyasi sermaye danışman uyarıları, birliklere yeni cevaplar.",
-     "• Ana menüde Reddit topluluğu düğmesi (r/ReBirthSocial).",
-     "• Çevrimiçi maç sonu sesi düzeltildi; küçük iyileştirmeler."
-    ],
-    "en": [
-     "2.3.4 is out now! This update brings new voices to the game and a door to our Reddit community.",
-     "• New Turkish and English voice-overs: tutorial steps, first campaign moments, the opening prologue, Kesra, Varzan, Halvarya and Saranis campaign intros, Weekly mission start and end, online match moments (opponent left, returned, pause), advisor warnings on era pressure and political capital, and new unit replies.",
-     "• New Reddit community button on the main menu (r/ReBirthSocial).",
-     "• Fixed the online match end sound; minor improvements."
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-12-07-guncelleme-2-3-4-b72e55.jpg",
-   "eklendi": "2026-12-06T20:34:08.877722Z",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-guncelleme-2-3-3",
-   "tarih": "2026-12-04",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление"
-   },
-   "surum": "2.3.3",
-   "baslik": {
-    "tr": "Sürüm 2.3.3: Topluluk Haritası",
-    "en": "Version 2.3.3: Community Maps",
-    "es": "Versión 2.3.3: Mapas de la comunidad",
-    "pt_BR": "Versão 2.3.3: Mapas da comunidade",
-    "de": "Version 2.3.3: Community-Karten",
-    "fr": "Version 2.3.3 : Cartes de la communauté",
-    "id": "Versi 2.3.3: Peta Komunitas",
-    "ja": "バージョン2.3.3：コミュニティマップ",
-    "ko": "버전 2.3.3: 커뮤니티 맵",
-    "zh_CN": "版本 2.3.3：社区地图",
-    "zh_TW": "版本 2.3.3：社群地圖",
-    "ru": "Версия 2.3.3: Карты сообщества"
-   },
-   "ozet": {
-    "tr": "Senaryo Atölyesi'nde kurduğun senaryoyu yayınla; diğer oyuncular listeden seçip tek başına oynasın ve 1–5 yıldızla puanlasın. Özel oyun'dan aç!",
-    "en": "Publish the scenario you built in the Scenario Workshop; other players pick it from the list, play it on their own and rate it 1–5 stars. Open it from Special modes!",
-    "es": "Publica el escenario que creaste en el Taller de escenarios; otros jugadores lo eligen de la lista, lo juegan por su cuenta y lo puntúan de 1 a 5 estrellas. ¡Ábrelo desde Modos especiales!",
-    "pt_BR": "Publique o cenário que você criou na Oficina de cenários; outros jogadores o escolhem na lista, jogam sozinhos e dão de 1 a 5 estrelas. Abra em Modos especiais!",
-    "de": "Veröffentliche dein Szenario aus der Szenario-Werkstatt; andere wählen es aus der Liste, spielen es allein und bewerten es mit 1–5 Sternen. Öffne es unter Spezialmodi!",
-    "fr": "Publiez le scénario créé dans l'Atelier de scénarios ; les autres le choisissent dans la liste, y jouent seuls et le notent de 1 à 5 étoiles. Ouvrez-le depuis Modes spéciaux !",
-    "id": "Terbitkan skenario buatanmu di Bengkel Skenario; pemain lain memilihnya dari daftar, memainkannya sendiri, dan memberi 1–5 bintang. Buka dari Mode khusus!",
-    "ja": "シナリオ工房で作ったシナリオを公開しよう。ほかのプレイヤーが一覧から選んで一人でプレイし、1〜5つ星で評価できます。特別モードから開こう！",
-    "ko": "시나리오 공방에서 만든 시나리오를 공개하세요. 다른 플레이어가 목록에서 골라 혼자 플레이하고 별 1~5개로 평가합니다. 특별 모드에서 열어 보세요!",
-    "zh_CN": "发布你在剧本工坊中制作的剧本；其他玩家可从列表中选择、单人游玩，并给出 1 至 5 星评分。从特别模式进入！",
-    "zh_TW": "發布你在情境工坊中製作的情境；其他玩家可從列表中選擇、單人遊玩，並給出 1 至 5 星評分。從特別模式進入！",
-    "ru": "Опубликуйте сценарий из Мастерской сценариев: другие игроки выберут его из списка, сыграют в одиночку и оценят от 1 до 5 звёзд. Откройте в Особых режимах!"
-   },
-   "metin": {
-    "tr": [
-     "2.3.3 yayında! Bu sürüm Topluluk Haritası'nı getiriyor.",
-     "• Yayınla: Senaryo Atölyesi'nde kurduğun senaryoyu Topluluk Haritası'nda yayınla. Senaryo, HanX incelemesinden geçtikten sonra listeye girer.",
-     "• Oyna: listeden bir senaryo seç ve tek başına oyna. Liste puana göre sıralanır; en yeni ve en çok oynanan sıralamaları ile harita ve taraf süzgeçleri de var.",
-     "• Puan ver: oynadığın senaryoya 1–5 yıldız ver. Uygunsuz bir içerik görürsen bildirebilirsin.",
-     "• Yayınlamak ve puan vermek için kalıcı bir hesap gerekir (Android'de Play Games, iOS'ta Game Center); oynamak misafirlere de açık. Bir hesap günde en çok 3, toplam 20 senaryo yayınlayabilir.",
-     "• Topluluk Haritası açıldığında ana menüdeki Özel oyun düğmesinde kırmızı bir nokta seni haberdar eder.",
-     "• Düzeltme: Topluluk Haritası'nda başka bir dilde yayınlanmış bazı senaryoların açılmamasına (\"kod bozuk\") yol açan hata düzeltildi."
-    ],
-    "en": [
-     "2.3.3 is out now! This update brings Community Maps.",
-     "• Publish: publish the scenario you built in the Scenario Workshop to Community Maps. It enters the list after a review by HanX.",
-     "• Play: pick a scenario from the list and play it on your own. The list is sorted by rating, with newest and most played sorting and map and side filters too.",
-     "• Rate: give the scenarios you play 1–5 stars. If you see inappropriate content, you can report it.",
-     "• Publishing and rating need a permanent account (Play Games on Android, Game Center on iOS); playing is open to guests too. An account can publish up to 3 scenarios a day and 20 in total.",
-     "• When Community Maps opens, a red dot on the Special modes button in the main menu lets you know.",
-     "• Fix: some Community Maps scenarios published in another language could not be opened; this is now fixed."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-04-guncelleme-2-3-3-9a2b83.jpg",
-   "eklendi": "2026-12-03T21:30:34.257984Z"
   }
  ]
 }
