@@ -534,10 +534,12 @@
     var el = $("#hikaye"), cv = $("#masaTuval"), cx = cv.getContext("2d"), caps = $$(".masa__cap", el), dar = window.innerWidth < 700;
     var N = dar ? 60 : 120, kok = "assets/film/masa/" + (dar ? "k/" : "g/"), im = [], son = -1, tick = false, basladi = false;
     function ad(i) { return kok + ("00" + i).slice(-3) + ".webp"; }
-    function al(i) {
-      if (im[i]) return;
+    function al(i, bitti) {
+      if (im[i]) { if (bitti) bitti(); return; }
       var g = im[i] = new Image();
-      g.onload = function () { g.ok = true; if (Math.abs(i - hedef()) < 6) { son = -1; ciz(); } };
+      g.onload = function () { g.ok = true; if (Math.abs(i - hedef()) < 6) { son = -1; ciz(); } if (bitti) bitti(); };
+      g.onerror = function () { if (bitti) bitti(); };
+      g.fetchPriority = "low";
       g.src = ad(i);
     }
     // önce seyrek, sonra araları: hızlı kaydırmada da görüntü hep var
@@ -548,11 +550,21 @@
       var sira = [], g = 8, i;
       for (; g >= 1; g = g / 2) for (i = 0; i < N; i += g) if (sira.indexOf(i) < 0) sira.push(i);
       var k = 0;
-      (function dalga() {
-        if (k >= N / 8 && window.scrollY < 40) { window.addEventListener("scroll", dalga, { once: true, passive: true }); return; }   // kaydırmayan ziyaretçiye yalnız seyrek kareler iner
-        for (var n = 0; n < 6 && k < sira.length; n++) al(sira[k++]);
-        if (k < sira.length) setTimeout(dalga, 60);
-      })();
+      // en çok 6 istek uçuşta; sahne ekrandan uzaklaşınca durur ki alttaki kapak ve videolar beklemesin
+      var ucan = 0, bekler = false;
+      function uygun() {
+        var r = el.getBoundingClientRect(), vh = window.innerHeight;
+        return (k < N / 8 || window.scrollY > 40) && r.bottom > -vh && r.top < vh * 2;
+      }
+      function dalga() {
+        bekler = false;
+        while (ucan < 6 && k < sira.length) {
+          if (!uygun()) { if (!bekler) { bekler = true; window.addEventListener("scroll", dalga, { once: true, passive: true }); } return; }
+          ucan++;
+          al(sira[k++], function () { ucan--; if (!bekler) dalga(); });
+        }
+      }
+      dalga();
     }
     function oran() {
       var r = el.getBoundingClientRect(), y = el.offsetHeight - window.innerHeight;
