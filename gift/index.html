@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ReBirth New Year Gift</title>
+<meta name="description" content="ReBirth Premium codes for 10 players, drawn at random on December 30. Join on Discord and watch the draw live.">
+<link rel="canonical" href="https://rebirthgame.tr/gift/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ReBirth">
+<meta property="og:title" content="ReBirth New Year Gift">
+<meta property="og:description" content="ReBirth Premium codes for 10 players, drawn at random on December 30. Join on Discord and watch the draw live.">
+<meta property="og:url" content="https://rebirthgame.tr/gift/">
+<meta property="og:image" content="https://rebirthgame.tr/assets/img/gift/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Green gift box with a gold ribbon above a snowy town at night">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1120">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/img/gift/kutu.webp">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/dil.css?v=1">
+<link rel="stylesheet" href="/css/gift.css?v=1">
+</head>
+<body class="gift" data-durum="">
+<picture class="g-gece" aria-hidden="true">
+  <source media="(max-aspect-ratio: 4/5)" srcset="/assets/img/gift/gece_m.webp" width="900" height="1800">
+  <img src="/assets/img/gift/gece.webp" width="1920" height="1080" alt="" fetchpriority="high">
+</picture>
+<canvas class="g-kar" id="kar" aria-hidden="true"></canvas>
+
+<header class="g-ust">
+  <a class="g-logo" href="/" lang="en"><span>RE</span>BIRTH</a>
+  <button class="g-dil dil-btn" id="dil" type="button" aria-label="Dil / Language"></button>
+</header>
+
+<main class="g-ana">
+  <section class="g-baslik">
+    <h1 id="baslik"></h1>
+    <p class="g-alt" id="alt"></p>
+    <div class="g-sayac" id="sayac">
+      <p class="g-sayac__ad" id="sayacAd"></p>
+      <div class="g-sayac__sira" id="sayacSira" role="timer" aria-live="off"></div>
+    </div>
+    <div class="g-katil">
+      <a class="g-dugme" id="dugme" href="https://discord.gg/hanxgames" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 2.9a.07.07 0 0 0-.08.04c-.2.38-.45.87-.61 1.25a18.3 18.3 0 0 0-5.5 0c-.16-.4-.4-.87-.62-1.25a.08.08 0 0 0-.08-.04c-1.7.3-3.35.8-4.88 1.52a.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-2a.08.08 0 0 0-.04-.1 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1 0-.12l.37-.3a.07.07 0 0 1 .08 0c3.93 1.8 8.18 1.8 12.06 0a.07.07 0 0 1 .08 0l.37.3a.08.08 0 0 1 0 .12c-.6.35-1.22.65-1.87.9a.08.08 0 0 0-.04.1c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .08.03 19.8 19.8 0 0 0 6.03-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.67-3.55-13.66a.06.06 0 0 0-.03-.03zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42 0-1.33.95-2.42 2.15-2.42 1.22 0 2.18 1.1 2.16 2.42 0 1.34-.94 2.42-2.16 2.42z"/></svg>
+        <span id="dugmeYazi"></span></a>
+      <p class="g-kisi" id="kisi"></p>
+      <p class="g-kod"><span id="kod"></span> <small id="guven"></small></p>
+    </div>
+  </section>
+
+  <section class="g-sahne" id="sahne">
+    <ol class="g-kazananlar" id="kazananlar"></ol>
+    <div class="g-kutu" id="kutu" aria-hidden="true">
+      <div class="g-golge"></div>
+      <div class="g-kutu__ic" id="kutuIc">
+        <div class="g-isik"></div>
+        <img class="g-kutu__acik" src="/assets/img/gift/kutu_acik.webp" width="700" height="717" alt="">
+        <img class="g-kutu__kapali" src="/assets/img/gift/kutu.webp" width="700" height="717" alt="">
+        <img class="g-kapak" src="/assets/img/gift/kapak.webp" width="700" height="717" alt="">
+      </div>
+    </div>
+    <div class="g-adlar" id="adlar" aria-hidden="true"></div>
+    <p class="g-yeni" id="yeni" role="status"></p>
+  </section>
+
+  <footer class="g-alt-serit">
+    <ol class="g-adim" id="adim"></ol>
+    <p class="g-not" id="not"></p>
+  </footer>
+  <p class="g-duzen" id="duzen"></p>
+</main>
+<script src="/js/dil.js?v=6"></script>
+<script src="/js/gift_metin.js?v=1"></script>
+<script src="/js/gift.js?v=1"></script>
+</body>
+</html>
