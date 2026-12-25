@@ -1,8 +1,145 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-24T19:00:09Z",
+ "guncelleme": "2026-12-25T11:46:33Z",
  "haberler": [
+  {
+   "id": "2026-12-25-yilbasi-hediyesi",
+   "tarih": "2026-12-25",
+   "etiket": {
+    "tr": "Hediye",
+    "en": "Gift",
+    "es": "Regalo",
+    "pt_BR": "Presente",
+    "de": "Geschenk",
+    "fr": "Cadeau",
+    "id": "Hadiah",
+    "ja": "プレゼント",
+    "ko": "선물",
+    "zh_CN": "礼物",
+    "zh_TW": "禮物",
+    "ru": "Подарок",
+    "ar": "هدية",
+    "pl": "Prezent"
+   },
+   "baslik": {
+    "tr": "Yılbaşı Hediyesi",
+    "en": "New Year Gift",
+    "es": "Regalo de Año Nuevo",
+    "pt_BR": "Presente de Ano-Novo",
+    "de": "Neujahrsgeschenk",
+    "fr": "Cadeau du Nouvel An",
+    "id": "Hadiah Tahun Baru",
+    "ja": "新年プレゼント",
+    "ko": "새해 선물",
+    "zh_CN": "新年礼物",
+    "zh_TW": "新年禮物",
+    "ru": "Новогодний подарок",
+    "ar": "هدية رأس السنة",
+    "pl": "Prezent noworoczny"
+   },
+   "ozet": {
+    "tr": "10 oyuncuya ücretsiz Premium hediye ediyoruz! Kura 30 Aralık 21.00'de Discord sunucumuzda. Katılmak için: rebirthgame.tr/gift.",
+    "en": "We're giving 10 players Premium for free! The draw is on December 30 on our Discord server. To enter: rebirthgame.tr/gift.",
+    "es": "¡Regalamos Premium gratis a 10 jugadores! El sorteo es el 30 de diciembre en nuestro servidor de Discord. Para participar: rebirthgame.tr/gift.",
+    "pt_BR": "Vamos dar Premium grátis a 10 jogadores! O sorteio é em 30 de dezembro no nosso servidor do Discord. Para participar: rebirthgame.tr/gift.",
+    "de": "Wir schenken 10 Spielern kostenlos Premium! Die Verlosung ist am 30. Dezember auf unserem Discord-Server. Mitmachen: rebirthgame.tr/gift.",
+    "fr": "Nous offrons Premium gratuitement à 10 joueurs ! Tirage le 30 décembre sur notre serveur Discord. Pour participer : rebirthgame.tr/gift.",
+    "id": "Kami membagikan Premium gratis untuk 10 pemain! Undian pada 30 Desember di server Discord kami. Untuk ikut: rebirthgame.tr/gift.",
+    "ja": "10名にPremiumを無料でプレゼント！抽選は12月30日、Discordサーバーで行います。参加はこちら：rebirthgame.tr/gift",
+    "ko": "10명에게 Premium을 무료로 선물합니다! 추첨은 12월 30일 Discord 서버에서 진행합니다. 참여하기: rebirthgame.tr/gift",
+    "zh_CN": "我们将免费送给 10 位玩家 Premium！12 月 30 日在我们的 Discord 服务器抽奖。参加方式：rebirthgame.tr/gift",
+    "zh_TW": "我們將免費送給 10 位玩家 Premium！12 月 30 日在我們的 Discord 伺服器抽獎。參加方式：rebirthgame.tr/gift",
+    "ru": "Дарим 10 игрокам Premium бесплатно! Розыгрыш 30 декабря на нашем сервере Discord. Как участвовать: rebirthgame.tr/gift.",
+    "ar": "نهدي 10 لاعبين Premium مجانًا! القرعة يوم 30 ديسمبر على خادمنا في Discord. للمشاركة: rebirthgame.tr/gift",
+    "pl": "Rozdajemy 10 graczom Premium za darmo! Losowanie 30 grudnia na naszym serwerze Discord. Aby wziąć udział: rebirthgame.tr/gift."
+   },
+   "metin": {
+    "tr": [
+     "10 oyuncuya ücretsiz Premium hediye ediyoruz! Kura 30 Aralık 21.00'de Discord sunucumuzda.",
+     "Katılmak için: rebirthgame.tr/gift. Katılınca Discord adın sitemizde görünür."
+    ],
+    "en": [
+     "We're giving 10 players Premium for free! The draw is on December 30 on our Discord server.",
+     "To enter: rebirthgame.tr/gift. When you enter, your Discord name appears on our site."
+    ],
+    "es": [
+     "¡Regalamos Premium gratis a 10 jugadores! El sorteo es el 30 de diciembre en nuestro servidor de Discord.",
+     "Para participar: rebirthgame.tr/gift. Al participar, tu nombre de Discord aparecerá en nuestro sitio."
+    ],
+    "pt_BR": [
+     "Vamos dar Premium grátis a 10 jogadores! O sorteio é em 30 de dezembro no nosso servidor do Discord.",
+     "Para participar: rebirthgame.tr/gift. Ao participar, seu nome do Discord aparece no nosso site."
+    ],
+    "de": [
+     "Wir schenken 10 Spielern kostenlos Premium! Die Verlosung ist am 30. Dezember auf unserem Discord-Server.",
+     "Mitmachen: rebirthgame.tr/gift. Wenn du mitmachst, erscheint dein Discord-Name auf unserer Website."
+    ],
+    "fr": [
+     "Nous offrons Premium gratuitement à 10 joueurs ! Tirage le 30 décembre sur notre serveur Discord.",
+     "Pour participer : rebirthgame.tr/gift. Si vous participez, votre nom Discord s'affiche sur notre site."
+    ],
+    "id": [
+     "Kami membagikan Premium gratis untuk 10 pemain! Undian pada 30 Desember di server Discord kami.",
+     "Untuk ikut: rebirthgame.tr/gift. Saat ikut, nama Discord-mu tampil di situs kami."
+    ],
+    "ja": [
+     "10名にPremiumを無料でプレゼント！抽選は12月30日、Discordサーバーで行います。",
+     "参加はこちら：rebirthgame.tr/gift参加すると、Discordの表示名がサイトに表示されます。"
+    ],
+    "ko": [
+     "10명에게 Premium을 무료로 선물합니다! 추첨은 12월 30일 Discord 서버에서 진행합니다.",
+     "참여하기: rebirthgame.tr/gift 참여하면 Discord 이름이 사이트에 표시됩니다."
+    ],
+    "zh_CN": [
+     "我们将免费送给 10 位玩家 Premium！12 月 30 日在我们的 Discord 服务器抽奖。",
+     "参加方式：rebirthgame.tr/gift参加后，你的 Discord 名称会显示在我们的网站上。"
+    ],
+    "zh_TW": [
+     "我們將免費送給 10 位玩家 Premium！12 月 30 日在我們的 Discord 伺服器抽獎。",
+     "參加方式：rebirthgame.tr/gift參加後，你的 Discord 名稱會顯示在我們的網站上。"
+    ],
+    "ru": [
+     "Дарим 10 игрокам Premium бесплатно! Розыгрыш 30 декабря на нашем сервере Discord.",
+     "Как участвовать: rebirthgame.tr/gift. При участии ваше имя в Discord появится на нашем сайте."
+    ],
+    "ar": [
+     "نهدي 10 لاعبين Premium مجانًا! القرعة يوم 30 ديسمبر على خادمنا في Discord.",
+     "للمشاركة: rebirthgame.tr/gift عند مشاركتك يظهر اسمك على Discord في موقعنا."
+    ],
+    "pl": [
+     "Rozdajemy 10 graczom Premium za darmo! Losowanie 30 grudnia na naszym serwerze Discord.",
+     "Aby wziąć udział: rebirthgame.tr/gift. Po dołączeniu Twoja nazwa z Discorda pojawi się na naszej stronie."
+    ]
+   },
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Hediye sayfası",
+      "en": "Gift page",
+      "es": "Página del regalo",
+      "pt_BR": "Página do presente",
+      "de": "Zur Geschenkseite",
+      "fr": "Page du cadeau",
+      "id": "Halaman hadiah",
+      "ja": "プレゼントページ",
+      "ko": "선물 페이지",
+      "zh_CN": "礼物页面",
+      "zh_TW": "禮物頁面",
+      "ru": "Страница подарка",
+      "ar": "صفحة الهدية",
+      "pl": "Strona prezentu"
+     },
+     "baglanti": "https://rebirthgame.tr/gift",
+     "stil": "ana"
+    }
+   ],
+   "sabitle": true,
+   "bitis": "2026-12-31",
+   "gorsel": "assets/img/haber/2026-12-25-yilbasi-hediyesi-92b3fc.jpg",
+   "eklendi": "2026-12-25T11:46:33.600157Z"
+  },
   {
    "id": "2026-12-24-yeni-film",
    "tarih": "2026-12-24",
@@ -645,142 +782,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-07-kara-kolera-sezon-2-cc179a.jpg",
    "eklendi": "2026-12-07T15:58:52.911730Z"
-  },
-  {
-   "id": "2026-12-19-discord-sunucusu",
-   "tarih": "2026-12-19",
-   "etiket": {
-    "tr": "Topluluk",
-    "en": "Community",
-    "es": "Comunidad",
-    "pt_BR": "Comunidade",
-    "de": "Community",
-    "fr": "Communauté",
-    "id": "Komunitas",
-    "ja": "コミュニティ",
-    "ko": "커뮤니티",
-    "zh_CN": "社区",
-    "zh_TW": "社群",
-    "ru": "Сообщество"
-   },
-   "baslik": {
-    "tr": "ReBirth Discord sunucusu açıldı",
-    "en": "The ReBirth Discord server is open",
-    "es": "¡Abrimos el servidor de Discord de ReBirth!",
-    "pt_BR": "O servidor do ReBirth no Discord está aberto",
-    "de": "Der ReBirth-Discord-Server ist da",
-    "fr": "Le serveur Discord de ReBirth est ouvert",
-    "id": "Server Discord ReBirth sudah dibuka",
-    "ja": "ReBirth公式Discordサーバー開設！",
-    "ko": "ReBirth 디스코드 서버가 열렸습니다",
-    "zh_CN": "ReBirth Discord 服务器正式开放",
-    "zh_TW": "ReBirth Discord 伺服器正式開放",
-    "ru": "Открыт Discord-сервер ReBirth"
-   },
-   "ozet": {
-    "tr": "Resmî Discord sunucumuz açıldı! Geliştiricilerle doğrudan konuş, önerini ve bulduğun hatayı paylaş. Katılmak için dokun!",
-    "en": "Our official Discord server is open! Talk directly with the developers and share your ideas and bug reports. Tap to join!",
-    "es": "¡Nuestro servidor oficial de Discord ya está abierto! Habla directamente con los desarrolladores y comparte ideas y errores. ¡Toca para unirte!",
-    "pt_BR": "Nosso servidor oficial no Discord está aberto! Fale direto com os desenvolvedores e envie ideias e bugs. Toque para entrar!",
-    "de": "Unser offizieller Discord-Server ist da! Sprich direkt mit den Entwicklern und teile Ideen und Fehlerberichte. Tippe zum Beitreten!",
-    "fr": "Notre serveur Discord officiel est ouvert ! Parlez directement aux développeurs et partagez vos idées et vos bugs. Touchez pour rejoindre !",
-    "id": "Server Discord resmi kami sudah dibuka! Ngobrol langsung dengan pengembang serta bagikan ide dan laporan bug. Ketuk untuk bergabung!",
-    "ja": "公式Discordサーバーがオープン！開発者と直接話したり、アイデアやバグを報告したりできます。タップして参加しよう！",
-    "ko": "공식 디스코드 서버가 열렸습니다! 개발자와 직접 이야기하고, 아이디어와 버그를 공유하세요. 눌러서 참여하세요!",
-    "zh_CN": "官方 Discord 服务器已开放！与开发者直接交流，分享建议和错误报告。点击加入！",
-    "zh_TW": "官方 Discord 伺服器已開放！與開發者直接交流，分享建議與錯誤回報。點擊加入！",
-    "ru": "Наш официальный Discord-сервер открыт! Общайтесь с разработчиками напрямую, делитесь идеями и сообщениями об ошибках. Нажмите, чтобы вступить!"
-   },
-   "metin": {
-    "tr": [
-     "ReBirth'ün resmî Discord sunucusu açıldı. Oyuncularımızla bir araya geleceğimiz yeni buluşma noktası burası!",
-     "• Geliştiricilerle doğrudan konuş.",
-     "• Önerilerini ve bulduğun hataları paylaş.",
-     "• Duyuruları ve haberleri ilk sen gör.",
-     "Hemen katıl: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "en": [
-     "The official ReBirth Discord server is open. It's our new place to meet and talk with our players!",
-     "• Talk directly with the developers.",
-     "• Share your ideas and the bugs you find.",
-     "• Be the first to see announcements and news.",
-     "Join now: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "es": [
-     "Abrimos el servidor oficial de ReBirth en Discord. ¡Es nuestro nuevo punto de encuentro con los jugadores!",
-     "• Habla directamente con los desarrolladores.",
-     "• Comparte tus ideas y los errores que encuentres.",
-     "• Entérate primero de los anuncios y novedades.",
-     "Únete ya: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "pt_BR": [
-     "O servidor oficial do ReBirth no Discord está aberto. É o nosso novo ponto de encontro com os jogadores!",
-     "• Fale direto com os desenvolvedores.",
-     "• Compartilhe suas ideias e os bugs que encontrar.",
-     "• Veja os anúncios e novidades em primeira mão.",
-     "Entre agora: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "de": [
-     "Der offizielle ReBirth-Discord-Server ist da. Hier treffen wir uns ab jetzt mit unseren Spielern!",
-     "• Sprich direkt mit den Entwicklern.",
-     "• Teile deine Ideen und gefundene Fehler.",
-     "• Erfahre Ankündigungen und Neuigkeiten zuerst.",
-     "Jetzt beitreten: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "fr": [
-     "Le serveur Discord officiel de ReBirth est ouvert. C'est notre nouveau point de rencontre avec les joueurs !",
-     "• Parlez directement aux développeurs.",
-     "• Partagez vos idées et les bugs que vous trouvez.",
-     "• Découvrez les annonces et les nouveautés en premier.",
-     "Rejoignez-nous : https://discord.gg/eDR6Ztxdkh"
-    ],
-    "id": [
-     "Server Discord resmi ReBirth sudah dibuka. Inilah tempat baru kami untuk berkumpul bersama para pemain!",
-     "• Ngobrol langsung dengan pengembang.",
-     "• Bagikan ide dan bug yang kamu temukan.",
-     "• Jadi yang pertama melihat pengumuman dan berita.",
-     "Gabung sekarang: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "ja": [
-     "ReBirth公式Discordサーバーがオープンしました。プレイヤーの皆さんと交流する新しい場所です！",
-     "• 開発者と直接話せます。",
-     "• アイデアや見つけたバグを共有できます。",
-     "• お知らせやニュースをいち早くチェックできます。",
-     "今すぐ参加：https://discord.gg/eDR6Ztxdkh"
-    ],
-    "ko": [
-     "ReBirth 공식 디스코드 서버가 열렸습니다. 플레이어 여러분과 만나는 새로운 공간입니다!",
-     "• 개발자와 직접 이야기하세요.",
-     "• 아이디어와 발견한 버그를 공유하세요.",
-     "• 공지와 소식을 가장 먼저 확인하세요.",
-     "지금 참여하기: https://discord.gg/eDR6Ztxdkh"
-    ],
-    "zh_CN": [
-     "ReBirth 官方 Discord 服务器已开放，这是我们与玩家交流的新据点！",
-     "• 与开发者直接交流。",
-     "• 分享你的建议和发现的错误。",
-     "• 第一时间获取公告和新闻。",
-     "立即加入：https://discord.gg/eDR6Ztxdkh"
-    ],
-    "zh_TW": [
-     "ReBirth 官方 Discord 伺服器已開放，這是我們與玩家交流的新據點！",
-     "• 與開發者直接交流。",
-     "• 分享你的建議和發現的錯誤。",
-     "• 第一時間取得公告與新聞。",
-     "立即加入：https://discord.gg/eDR6Ztxdkh"
-    ],
-    "ru": [
-     "Открыт официальный Discord-сервер ReBirth — наше новое место встречи с игроками!",
-     "• Общайтесь с разработчиками напрямую.",
-     "• Делитесь идеями и найденными ошибками.",
-     "• Первыми узнавайте об анонсах и новостях.",
-     "Присоединяйтесь: https://discord.gg/eDR6Ztxdkh"
-    ]
-   },
-   "baglanti": "https://discord.gg/eDR6Ztxdkh",
-   "tepki": "kalp",
-   "gorsel": "assets/img/haber/2026-12-19-discord-sunucusu-c135cc.jpg",
-   "eklendi": "2026-12-19T17:02:26.956951Z"
   }
  ],
  "guncellemeler": [

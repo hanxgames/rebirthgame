@@ -1,6 +1,144 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-25-yilbasi-hediyesi": {
+   "id": "2026-12-25-yilbasi-hediyesi",
+   "tarih": "2026-12-25",
+   "etiket": {
+    "tr": "Hediye",
+    "en": "Gift",
+    "es": "Regalo",
+    "pt_BR": "Presente",
+    "de": "Geschenk",
+    "fr": "Cadeau",
+    "id": "Hadiah",
+    "ja": "プレゼント",
+    "ko": "선물",
+    "zh_CN": "礼物",
+    "zh_TW": "禮物",
+    "ru": "Подарок",
+    "ar": "هدية",
+    "pl": "Prezent"
+   },
+   "baslik": {
+    "tr": "Yılbaşı Hediyesi",
+    "en": "New Year Gift",
+    "es": "Regalo de Año Nuevo",
+    "pt_BR": "Presente de Ano-Novo",
+    "de": "Neujahrsgeschenk",
+    "fr": "Cadeau du Nouvel An",
+    "id": "Hadiah Tahun Baru",
+    "ja": "新年プレゼント",
+    "ko": "새해 선물",
+    "zh_CN": "新年礼物",
+    "zh_TW": "新年禮物",
+    "ru": "Новогодний подарок",
+    "ar": "هدية رأس السنة",
+    "pl": "Prezent noworoczny"
+   },
+   "ozet": {
+    "tr": "10 oyuncuya ücretsiz Premium hediye ediyoruz! Kura 30 Aralık 21.00'de Discord sunucumuzda. Katılmak için: rebirthgame.tr/gift.",
+    "en": "We're giving 10 players Premium for free! The draw is on December 30 on our Discord server. To enter: rebirthgame.tr/gift.",
+    "es": "¡Regalamos Premium gratis a 10 jugadores! El sorteo es el 30 de diciembre en nuestro servidor de Discord. Para participar: rebirthgame.tr/gift.",
+    "pt_BR": "Vamos dar Premium grátis a 10 jogadores! O sorteio é em 30 de dezembro no nosso servidor do Discord. Para participar: rebirthgame.tr/gift.",
+    "de": "Wir schenken 10 Spielern kostenlos Premium! Die Verlosung ist am 30. Dezember auf unserem Discord-Server. Mitmachen: rebirthgame.tr/gift.",
+    "fr": "Nous offrons Premium gratuitement à 10 joueurs ! Tirage le 30 décembre sur notre serveur Discord. Pour participer : rebirthgame.tr/gift.",
+    "id": "Kami membagikan Premium gratis untuk 10 pemain! Undian pada 30 Desember di server Discord kami. Untuk ikut: rebirthgame.tr/gift.",
+    "ja": "10名にPremiumを無料でプレゼント！抽選は12月30日、Discordサーバーで行います。参加はこちら：rebirthgame.tr/gift",
+    "ko": "10명에게 Premium을 무료로 선물합니다! 추첨은 12월 30일 Discord 서버에서 진행합니다. 참여하기: rebirthgame.tr/gift",
+    "zh_CN": "我们将免费送给 10 位玩家 Premium！12 月 30 日在我们的 Discord 服务器抽奖。参加方式：rebirthgame.tr/gift",
+    "zh_TW": "我們將免費送給 10 位玩家 Premium！12 月 30 日在我們的 Discord 伺服器抽獎。參加方式：rebirthgame.tr/gift",
+    "ru": "Дарим 10 игрокам Premium бесплатно! Розыгрыш 30 декабря на нашем сервере Discord. Как участвовать: rebirthgame.tr/gift.",
+    "ar": "نهدي 10 لاعبين Premium مجانًا! القرعة يوم 30 ديسمبر على خادمنا في Discord. للمشاركة: rebirthgame.tr/gift",
+    "pl": "Rozdajemy 10 graczom Premium za darmo! Losowanie 30 grudnia na naszym serwerze Discord. Aby wziąć udział: rebirthgame.tr/gift."
+   },
+   "metin": {
+    "tr": [
+     "10 oyuncuya ücretsiz Premium hediye ediyoruz! Kura 30 Aralık 21.00'de Discord sunucumuzda.",
+     "Katılmak için: rebirthgame.tr/gift. Katılınca Discord adın sitemizde görünür."
+    ],
+    "en": [
+     "We're giving 10 players Premium for free! The draw is on December 30 on our Discord server.",
+     "To enter: rebirthgame.tr/gift. When you enter, your Discord name appears on our site."
+    ],
+    "es": [
+     "¡Regalamos Premium gratis a 10 jugadores! El sorteo es el 30 de diciembre en nuestro servidor de Discord.",
+     "Para participar: rebirthgame.tr/gift. Al participar, tu nombre de Discord aparecerá en nuestro sitio."
+    ],
+    "pt_BR": [
+     "Vamos dar Premium grátis a 10 jogadores! O sorteio é em 30 de dezembro no nosso servidor do Discord.",
+     "Para participar: rebirthgame.tr/gift. Ao participar, seu nome do Discord aparece no nosso site."
+    ],
+    "de": [
+     "Wir schenken 10 Spielern kostenlos Premium! Die Verlosung ist am 30. Dezember auf unserem Discord-Server.",
+     "Mitmachen: rebirthgame.tr/gift. Wenn du mitmachst, erscheint dein Discord-Name auf unserer Website."
+    ],
+    "fr": [
+     "Nous offrons Premium gratuitement à 10 joueurs ! Tirage le 30 décembre sur notre serveur Discord.",
+     "Pour participer : rebirthgame.tr/gift. Si vous participez, votre nom Discord s'affiche sur notre site."
+    ],
+    "id": [
+     "Kami membagikan Premium gratis untuk 10 pemain! Undian pada 30 Desember di server Discord kami.",
+     "Untuk ikut: rebirthgame.tr/gift. Saat ikut, nama Discord-mu tampil di situs kami."
+    ],
+    "ja": [
+     "10名にPremiumを無料でプレゼント！抽選は12月30日、Discordサーバーで行います。",
+     "参加はこちら：rebirthgame.tr/gift参加すると、Discordの表示名がサイトに表示されます。"
+    ],
+    "ko": [
+     "10명에게 Premium을 무료로 선물합니다! 추첨은 12월 30일 Discord 서버에서 진행합니다.",
+     "참여하기: rebirthgame.tr/gift 참여하면 Discord 이름이 사이트에 표시됩니다."
+    ],
+    "zh_CN": [
+     "我们将免费送给 10 位玩家 Premium！12 月 30 日在我们的 Discord 服务器抽奖。",
+     "参加方式：rebirthgame.tr/gift参加后，你的 Discord 名称会显示在我们的网站上。"
+    ],
+    "zh_TW": [
+     "我們將免費送給 10 位玩家 Premium！12 月 30 日在我們的 Discord 伺服器抽獎。",
+     "參加方式：rebirthgame.tr/gift參加後，你的 Discord 名稱會顯示在我們的網站上。"
+    ],
+    "ru": [
+     "Дарим 10 игрокам Premium бесплатно! Розыгрыш 30 декабря на нашем сервере Discord.",
+     "Как участвовать: rebirthgame.tr/gift. При участии ваше имя в Discord появится на нашем сайте."
+    ],
+    "ar": [
+     "نهدي 10 لاعبين Premium مجانًا! القرعة يوم 30 ديسمبر على خادمنا في Discord.",
+     "للمشاركة: rebirthgame.tr/gift عند مشاركتك يظهر اسمك على Discord في موقعنا."
+    ],
+    "pl": [
+     "Rozdajemy 10 graczom Premium za darmo! Losowanie 30 grudnia na naszym serwerze Discord.",
+     "Aby wziąć udział: rebirthgame.tr/gift. Po dołączeniu Twoja nazwa z Discorda pojawi się na naszej stronie."
+    ]
+   },
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Hediye sayfası",
+      "en": "Gift page",
+      "es": "Página del regalo",
+      "pt_BR": "Página do presente",
+      "de": "Zur Geschenkseite",
+      "fr": "Page du cadeau",
+      "id": "Halaman hadiah",
+      "ja": "プレゼントページ",
+      "ko": "선물 페이지",
+      "zh_CN": "礼物页面",
+      "zh_TW": "禮物頁面",
+      "ru": "Страница подарка",
+      "ar": "صفحة الهدية",
+      "pl": "Strona prezentu"
+     },
+     "baglanti": "https://rebirthgame.tr/gift",
+     "stil": "ana"
+    }
+   ],
+   "sabitle": true,
+   "bitis": "2026-12-31",
+   "gorsel": "assets/img/haber/2026-12-25-yilbasi-hediyesi-92b3fc.jpg",
+   "eklendi": "2026-12-25T11:46:33.600157Z",
+   "tur": "haberler"
+  },
   "2026-12-24-yepyeni-gorunum-2-4-0": {
    "id": "2026-12-24-yepyeni-gorunum-2-4-0",
    "tarih": "2026-12-24",

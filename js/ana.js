@@ -141,7 +141,7 @@
     function yol(h) { return "haberler.html?lang=" + lang + "#" + encodeURIComponent(h.id); }
     function gor(h) { var g = h.gorsel; if (g && typeof g === "object") g = g[lang] || g.en || g.tr; return g ? String(g).replace(/^https:\/\/rebirthgame\.tr\//, "") : ""; }
     function gun(h) { try { return new Date(h.tarih + "T12:00:00").toLocaleDateString(D.html(lang), { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return h.tarih; } }
-    var hep = (haber.haberler || []).concat(haber.guncellemeler || []).filter(function (h) { return h && h.id && h.baslik; })
+    var hep = (haber.haberler || []).concat(haber.guncellemeler || []).filter(function (h) { return h && h.id && h.baslik && !(h.bitis && Date.now() >= Date.parse(String(h.bitis).slice(0, 10)) + 864e5); })
       .sort(function (a, b) { return String(b.eklendi || b.tarih).localeCompare(String(a.eklendi || a.tarih)); }).slice(0, 5);
     if (!hep.length) return;
     var b = hep[0], son = (haber.guncellemeler || [])[0];
