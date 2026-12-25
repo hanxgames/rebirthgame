@@ -1,6 +1,203 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-26-guncelleme-2-4-2": {
+   "id": "2026-12-26-guncelleme-2-4-2",
+   "tarih": "2026-12-26",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.2",
+   "baslik": {
+    "tr": "Sürüm 2.4.2: Oyuncuların istedikleri",
+    "en": "Version 2.4.2: what players asked for",
+    "es": "Versión 2.4.2: lo que pidieron los jugadores",
+    "pt_BR": "Versão 2.4.2: o que os jogadores pediram",
+    "de": "Version 2.4.2: was Spieler sich gewünscht haben",
+    "fr": "Version 2.4.2 : ce que les joueurs ont demandé",
+    "id": "Versi 2.4.2: yang diminta para pemain",
+    "ja": "バージョン2.4.2：プレイヤーの声に応えて",
+    "ko": "버전 2.4.2: 플레이어가 원한 변화",
+    "zh_CN": "版本 2.4.2：玩家想要的改进",
+    "zh_TW": "版本 2.4.2：玩家想要的改進",
+    "ru": "Версия 2.4.2: то, о чём просили игроки",
+    "ar": "الإصدار 2.4.2: ما طلبه اللاعبون",
+    "pl": "Wersja 2.4.2: to, o co prosili gracze"
+   },
+   "ozet": {
+    "tr": "Sağdaki panel artık ekrandan taşmıyor. Sefer'de hedeflerin bitince sonraki çağa erken geçebilir, Taarruz haritasını yakınlaştırabilirsin. Onarılan yollar asfalta dönüyor.",
+    "en": "The panel on the right no longer runs off the screen. In Statecraft you can enter the next age early and zoom in on the offensive map. Repaired roads turn to asphalt.",
+    "es": "El panel derecho ya no se sale de la pantalla. En Estadista puedes pasar antes a la siguiente era y ampliar el mapa de la ofensiva.",
+    "pt_BR": "O painel da direita não sai mais da tela. No Estadista, dá para avançar antes à próxima era e ampliar o mapa da ofensiva.",
+    "de": "Das Feld rechts ragt nicht mehr aus dem Bild. In Staatskunst: früher in die nächste Ära wechseln, Offensivkarte vergrößern.",
+    "fr": "Le panneau de droite ne dépasse plus. Gouverner : ère suivante plus tôt, zoom sur la carte de l'offensive.",
+    "id": "Panel di kanan tidak lagi keluar layar. Di Negarawan, kamu bisa masuk era berikutnya lebih awal dan memperbesar peta ofensif.",
+    "ja": "右側のパネルが画面からはみ出さなくなりました。国家経営では次の時代へ早く進め、攻勢作戦の地図も拡大できます。",
+    "ko": "오른쪽 패널이 더 이상 화면 밖으로 나가지 않습니다. 국가 경영에서는 목표를 모두 달성하면 다음 시대로 일찍 넘어가고, 공세 작전 지도를 확대할 수 있습니다. 보수한 도로는 아스팔트로 바뀝니다.",
+    "zh_CN": "右侧面板不再超出屏幕。在“治国”中，完成全部目标即可提前进入下一时代，进攻作战地图也能放大。修复后的道路会变成柏油路。",
+    "zh_TW": "右側面板不再超出螢幕。在「治國」中，完成全部目標即可提前進入下一時代，進攻作戰地圖也能放大。修復後的道路會變成鋪面道路。",
+    "ru": "Панель справа больше не выходит за экран. «Держава»: ранний переход в следующую эпоху и приближение карты наступления. Ремонт дорог даёт асфальт.",
+    "ar": "لم تعد اللوحة اليمنى تخرج عن الشاشة. في «فن الحكم» يمكنك دخول العصر التالي مبكرًا بعد إتمام أهدافك، وتكبير خريطة العملية الهجومية. والطرق التي تُصلَح تصبح معبّدة بالأسفلت.",
+    "pl": "Panel po prawej nie wychodzi już poza ekran. W trybie Rządy możesz wcześniej przejść do następnej epoki i przybliżyć mapę ofensywy."
+   },
+   "metin": {
+    "tr": [
+     "• Düzeltildi: Bazı dillerde sağdaki bölge ve kamp paneli ekrandan taşıyor, düğmelerine basılamıyordu.",
+     "• Sefer: Çağın bütün hedefleri tamamlanınca istersen sonraki çağa erken geçersin; kalan yıllar yeni çağa eklenir.",
+     "• Sefer: Taarruz Harekâtı haritası iki parmakla yakınlaşıyor.",
+     "• Sefer: Fetihle komşu olan ülkeler arasında savaş ve sınır krizi çıkabiliyor. Fetihten sonra sınırlar ve Konsey haritası doğru görünüyor.",
+     "• Yol Onarımı bitince ilin toprak yolları asfalta dönüyor.",
+     "• Bu yeniliklerin çoğu Discord'daki oyuncuların önerisi. Teşekkür ederiz!"
+    ],
+    "en": [
+     "• Fixed: in some languages the region and camp panel on the right ran off the screen and its buttons could not be tapped.",
+     "• Statecraft: once every goal of an age is complete, you can choose to enter the next age early; the remaining years are added to the new age.",
+     "• Statecraft: pinch with two fingers to zoom in on the Offensive Operation map.",
+     "• Statecraft: countries that become neighbors through conquest can now go to war or face a border crisis. After a conquest, borders and the Council map are shown correctly.",
+     "• When Road Repair is finished, the province's dirt roads turn to asphalt.",
+     "• Most of these changes were suggested by players on Discord. Thank you!"
+    ],
+    "es": [
+     "• Corregido: en algunos idiomas, el panel derecho de regiones y campamentos se salía de la pantalla y no se podían pulsar sus botones.",
+     "• Estadista: al completar todos los objetivos de una era, puedes pasar antes a la siguiente si quieres; los años restantes se suman a la nueva era.",
+     "• Estadista: el mapa de la Operación ofensiva se amplía con dos dedos.",
+     "• Estadista: entre países que se vuelven vecinos por una conquista ahora puede haber guerras y crisis fronterizas. Tras una conquista, las fronteras y el mapa del Consejo se muestran bien.",
+     "• Al terminar la Reparación de carreteras, los caminos de tierra de la provincia quedan asfaltados.",
+     "• La mayoría de estos cambios los propusieron jugadores en Discord. ¡Gracias!"
+    ],
+    "pt_BR": [
+     "• Corrigido: em alguns idiomas, o painel de regiões e acampamentos à direita saía da tela e não dava para tocar nos botões.",
+     "• Estadista: ao concluir todos os objetivos de uma era, você pode avançar antes para a próxima, se quiser; os anos restantes são somados à nova era.",
+     "• Estadista: o mapa da Operação ofensiva agora pode ser ampliado com dois dedos.",
+     "• Estadista: países que viram vizinhos por conquista agora podem entrar em guerra ou em crise de fronteira. Depois de uma conquista, as fronteiras e o mapa do Conselho aparecem corretamente.",
+     "• Quando a Recuperação de estradas termina, as estradas de terra da província ficam asfaltadas.",
+     "• A maioria dessas mudanças foi sugerida por jogadores no Discord. Obrigado!"
+    ],
+    "de": [
+     "• Behoben: In einigen Sprachen ragte das Regions- und Lagerfeld rechts aus dem Bild, sodass sich die Knöpfe nicht antippen ließen.",
+     "• Staatskunst: Sind alle Ziele einer Ära erfüllt, kannst du auf Wunsch früher in die nächste wechseln; die restlichen Jahre kommen zur neuen Ära hinzu.",
+     "• Staatskunst: Die Karte der Offensivoperation lässt sich mit zwei Fingern vergrößern.",
+     "• Staatskunst: Zwischen Ländern, die durch eine Eroberung zu Nachbarn werden, sind jetzt Kriege und Grenzkrisen möglich. Nach einer Eroberung stimmen die Grenzen und die Karte des Rates.",
+     "• Nach Abschluss der Straßenreparatur werden die Schotterwege der Provinz asphaltiert.",
+     "• Die meisten dieser Neuerungen haben Spieler auf Discord vorgeschlagen. Vielen Dank!"
+    ],
+    "fr": [
+     "• Corrigé : dans certaines langues, le panneau des régions et des camps à droite dépassait de l'écran et ses boutons étaient inaccessibles.",
+     "• Gouverner : une fois tous les objectifs d'une ère atteints, vous pouvez passer plus tôt à la suivante si vous le souhaitez ; les années restantes s'ajoutent à la nouvelle ère.",
+     "• Gouverner : la carte de l'Opération offensive s'agrandit avec deux doigts.",
+     "• Gouverner : des pays devenus voisins par une conquête peuvent désormais entrer en guerre ou en crise frontalière. Après une conquête, les frontières et la carte du Conseil s'affichent correctement.",
+     "• Une fois la Réfection des routes terminée, les chemins de terre de la province sont goudronnés.",
+     "• La plupart de ces changements ont été proposés par des joueurs sur Discord. Merci !"
+    ],
+    "id": [
+     "• Diperbaiki: di beberapa bahasa, panel wilayah dan kamp di kanan keluar dari layar sehingga tombolnya tidak bisa ditekan.",
+     "• Negarawan: setelah semua target suatu era selesai, kamu bisa memilih masuk era berikutnya lebih awal; sisa tahun ditambahkan ke era baru.",
+     "• Negarawan: peta Operasi Ofensif bisa diperbesar dengan dua jari.",
+     "• Negarawan: negara yang menjadi bertetangga karena penaklukan kini bisa berperang atau mengalami krisis perbatasan. Setelah penaklukan, perbatasan dan peta Dewan tampil dengan benar.",
+     "• Setelah Perbaikan Jalan selesai, jalan tanah di provinsi itu berubah menjadi aspal.",
+     "• Sebagian besar perubahan ini adalah usulan pemain di Discord. Terima kasih!"
+    ],
+    "ja": [
+     "• 修正：一部の言語で、右側の地域・キャンプパネルが画面からはみ出し、ボタンを押せない問題を修正しました。",
+     "• 国家経営：時代の目標をすべて達成すると、希望すれば次の時代へ早く進めます。残りの年数は新しい時代に加算されます。",
+     "• 国家経営：攻勢作戦の地図を2本指で拡大できます。",
+     "• 国家経営：征服によって隣国になった国同士でも、戦争や国境危機が起こるようになりました。征服後の国境と評議会の地図も正しく表示されます。",
+     "• 道路補修が終わると、その州の土の道がアスファルトになります。",
+     "• これらの変更の多くは、Discordのプレイヤーの提案から生まれました。ありがとうございます！"
+    ],
+    "ko": [
+     "• 수정: 일부 언어에서 오른쪽 지역 및 캠프 패널이 화면 밖으로 나가 버튼을 누를 수 없던 문제를 고쳤습니다.",
+     "• 국가 경영: 시대의 모든 목표를 달성하면 원할 때 다음 시대로 일찍 넘어갈 수 있으며, 남은 햇수는 새 시대에 더해집니다.",
+     "• 국가 경영: 공세 작전 지도를 두 손가락으로 확대할 수 있습니다.",
+     "• 국가 경영: 정복으로 이웃이 된 나라 사이에도 전쟁과 국경 위기가 일어날 수 있습니다. 정복 후 국경과 평의회 지도도 올바르게 표시됩니다.",
+     "• 도로 보수가 끝나면 그 주의 흙길이 아스팔트로 바뀝니다.",
+     "• 이번 변경의 대부분은 Discord 플레이어들의 제안입니다. 감사합니다!"
+    ],
+    "zh_CN": [
+     "• 修复：在部分语言中，右侧的地区与营地面板会超出屏幕，导致按钮无法点击。",
+     "• 治国：完成一个时代的全部目标后，可选择提前进入下一时代，剩余年数会加到新时代。",
+     "• 治国：进攻作战地图可用双指放大。",
+     "• 治国：因征服而成为邻国的国家之间，现在也会爆发战争和边境危机。征服之后，边界和评议会地图都能正确显示。",
+     "• 道路修复完成后，该省的土路会变成柏油路。",
+     "• 这些改动大多来自 Discord 玩家的建议。谢谢大家！"
+    ],
+    "zh_TW": [
+     "• 修正：在部分語言中，右側的地區與營地面板會超出螢幕，導致按鈕無法點擊。",
+     "• 治國：完成一個時代的全部目標後，可選擇提前進入下一時代，剩餘年數會加到新時代。",
+     "• 治國：進攻作戰地圖可用雙指放大。",
+     "• 治國：因征服而成為鄰國的國家之間，現在也會爆發戰爭和邊境危機。征服之後，邊界和評議會地圖都能正確顯示。",
+     "• 道路修復完成後，該省的土路會變成鋪面道路。",
+     "• 這些改動大多來自 Discord 玩家的建議。謝謝大家！"
+    ],
+    "ru": [
+     "• Исправлено: на некоторых языках панель региона и лагеря справа выходила за край экрана, и её кнопки нельзя было нажать.",
+     "• «Держава»: когда выполнены все цели эпохи, можно по желанию раньше перейти в следующую; оставшиеся годы добавятся к новой эпохе.",
+     "• «Держава»: карту наступательной операции можно приближать двумя пальцами.",
+     "• «Держава»: между странами, ставшими соседями после завоевания, теперь возможны войны и пограничные кризисы. После завоевания границы и карта Совета отображаются верно.",
+     "• Когда ремонт дорог завершён, грунтовые дороги провинции покрываются асфальтом.",
+     "• Большинство этих изменений предложили игроки в Discord. Спасибо!"
+    ],
+    "ar": [
+     "• إصلاح: في بعض اللغات كانت لوحة المنطقة والمعسكر على اليمين تخرج عن الشاشة فيتعذر الضغط على أزرارها.",
+     "• فن الحكم: عند إتمام جميع أهداف العصر يمكنك إن أردت دخول العصر التالي مبكرًا، وتُضاف السنوات المتبقية إلى العصر الجديد.",
+     "• فن الحكم: يمكن تكبير خريطة العملية الهجومية بإصبعين.",
+     "• فن الحكم: قد تنشب الآن حروب وأزمات حدودية بين الدول التي أصبحت متجاورة بسبب الغزو. وبعد الغزو تظهر الحدود وخريطة المجلس بشكل صحيح.",
+     "• عند انتهاء إصلاح الطريق تتحول الطرق الترابية في الإقليم إلى طرق أسفلتية.",
+     "• معظم هذه التغييرات من اقتراحات اللاعبين على Discord. شكرًا لكم!"
+    ],
+    "pl": [
+     "• Naprawiono: w niektórych językach panel regionu i obozu po prawej wychodził poza ekran i nie dało się nacisnąć jego przycisków.",
+     "• Rządy: po spełnieniu wszystkich celów epoki możesz, jeśli chcesz, wcześniej przejść do następnej; pozostałe lata przechodzą do nowej epoki.",
+     "• Rządy: mapę Kampanii ofensywnej można przybliżać dwoma palcami.",
+     "• Rządy: między krajami, które stały się sąsiadami w wyniku podboju, mogą teraz wybuchać wojny i kryzysy graniczne. Po podboju granice i mapa Rady wyświetlają się poprawnie.",
+     "• Po zakończeniu Naprawy drogi drogi gruntowe w prowincji zmieniają się w asfaltowe.",
+     "• Większość tych zmian zaproponowali gracze na Discordzie. Dziękujemy!"
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-26-guncelleme-2-4-2-ba63f5.jpg",
+   "eklendi": "2026-12-25T23:36:50.548380Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-25-yilbasi-hediyesi": {
    "id": "2026-12-25-yilbasi-hediyesi",
    "tarih": "2026-12-25",
