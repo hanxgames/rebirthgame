@@ -464,6 +464,11 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/rehber/"/>
   </url>
   <url>
+    <loc>https://rebirthgame.tr/tr/haber/2026-12-26-guncelleme-2-4-3/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-26-guncelleme-2-4-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-26-guncelleme-2-4-3/"/>
+  </url>
+  <url>
     <loc>https://rebirthgame.tr/tr/haber/2026-12-26-guncelleme-2-4-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-26-guncelleme-2-4-2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-26-guncelleme-2-4-2/"/>
@@ -702,6 +707,11 @@
     <loc>https://rebirthgame.tr/tr/haber/</loc><changefreq>weekly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/"/>
+  </url>
+  <url>
+    <loc>https://rebirthgame.tr/en/news/2026-12-26-guncelleme-2-4-3/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebirthgame.tr/en/news/2026-12-26-guncelleme-2-4-3/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rebirthgame.tr/tr/haber/2026-12-26-guncelleme-2-4-3/"/>
   </url>
   <url>
     <loc>https://rebirthgame.tr/en/news/2026-12-26-guncelleme-2-4-2/</loc><changefreq>weekly</changefreq><priority>0.6</priority>

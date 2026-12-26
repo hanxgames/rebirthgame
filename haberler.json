@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-25T23:36:50Z",
+ "guncelleme": "2026-12-26T12:37:52Z",
  "haberler": [
   {
    "id": "2026-12-25-yilbasi-hediyesi",
@@ -786,6 +786,230 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-26-guncelleme-2-4-3",
+   "tarih": "2026-12-26",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.3",
+   "baslik": {
+    "tr": "Sürüm 2.4.3: Karar senin",
+    "en": "Version 2.4.3: your call",
+    "es": "Versión 2.4.3: tú decides",
+    "pt_BR": "Versão 2.4.3: você decide",
+    "de": "Version 2.4.3: Du entscheidest",
+    "fr": "Version 2.4.3 : à vous de décider",
+    "id": "Versi 2.4.3: kamu yang memutuskan",
+    "ja": "バージョン2.4.3：決めるのはあなた",
+    "ko": "버전 2.4.3: 결정은 당신의 몫",
+    "zh_CN": "版本 2.4.3：由你决定",
+    "zh_TW": "版本 2.4.3：由你決定",
+    "ru": "Версия 2.4.3: решать вам",
+    "ar": "الإصدار 2.4.3: القرار لك",
+    "pl": "Wersja 2.4.3: ty decydujesz"
+   },
+   "ozet": {
+    "tr": "Sefer'de ordun sen karar vermeden taarruza geçmiyor. Kara Kolera'da birlikler kendi kampına geliyor. Ticaret ekranı artık daha anlaşılır.",
+    "en": "In Statecraft, your army no longer attacks before you decide. In Black Cholera, troops arrive at your own camp. The trade screen is clearer.",
+    "es": "En Estadista, tu ejército ya no ataca sin tu decisión. En Cólera Negro, las tropas llegan a tu campamento.",
+    "pt_BR": "No Estadista, seu exército não ataca mais sem a sua decisão. Na Cólera Negra, as tropas chegam ao seu acampamento.",
+    "de": "Staatskunst: Deine Armee greift erst an, wenn du entscheidest. Schwarze Cholera: Truppen kommen in deinem Lager an.",
+    "fr": "Gouverner : votre armée n'attaque plus sans vous. Choléra noir : les troupes arrivent à votre camp.",
+    "id": "Di Negarawan, pasukanmu tidak menyerang sebelum kamu memutuskan. Di Kolera Hitam, pasukan tiba di kampmu sendiri.",
+    "ja": "国家経営では、あなたが決めるまで軍は攻撃しません。黒コレラでは部隊が自分のキャンプに到着します。",
+    "ko": "국가 경영에서는 결정하기 전까지 군대가 공격하지 않습니다. 흑콜레라에서는 부대가 내 캠프로 도착합니다. 무역 화면도 더 알기 쉬워졌습니다.",
+    "zh_CN": "在“治国”中，你做出决定之前军队不会进攻。在“黑霍乱”中，部队会抵达你自己的营地。贸易界面也更清楚。",
+    "zh_TW": "在「治國」中，你做出決定之前軍隊不會進攻。在「黑霍亂」中，部隊會抵達你自己的營地。貿易畫面也更清楚。",
+    "ru": "«Держава»: армия не наступает без вашего решения. «Чёрная холера»: войска прибывают в ваш лагерь.",
+    "ar": "في «فن الحكم» لا يهاجم جيشك قبل أن تقرر. وفي «الكوليرا السوداء» تصل القوات إلى معسكرك أنت. وشاشة التجارة أصبحت أوضح.",
+    "pl": "Rządy: armia nie atakuje bez twojej decyzji. Czarna Cholera: oddziały docierają do twojego obozu."
+   },
+   "metin": {
+    "tr": [
+     "• Kara Kolera: Kampın Arden dışındaysa birlikler ve eskort artık kendi kampına geliyor.",
+     "• Sefer: Ordun sen karar vermeden taarruza geçmiyor. Taarruzdan vazgeçmek de artık işliyor.",
+     "• Sefer: Ulusal direniş. Aynı ülkeye ikinci kez savaş açılırsa halkı birleşir: savaşa destek artar, savaş yorgunluğu daha yavaş birikir.",
+     "• Sefer: Kıtanın Yıldızı erken başlatılabiliyor; ne kadar erken başlarsan o kadar uzun sürer.",
+     "• Sefer: İlhak edilmiş bir ülkeyi anan olaylar artık çıkmıyor.",
+     "• Sefer: Ticaret ekranı her malın durumunu sade bir cümleyle anlatıyor.",
+     "• Taarruz Harekâtı: Canlı kamera göz düğmesiyle kapatılabiliyor; zayıf telefonlar rahatlar.",
+     "• Bu yeniliklerin çoğu Discord'daki oyuncuların önerisi. Teşekkür ederiz!"
+    ],
+    "en": [
+     "• Black Cholera: if your camp is outside Arden, troops and escorts now arrive at your own camp.",
+     "• Statecraft: your army no longer attacks before you decide, and calling off an offensive now works.",
+     "• Statecraft: National resistance. If the same country is attacked a second time, its people rally: support for the war rises and war weariness builds more slowly.",
+     "• Statecraft: Star of the Continent can be started early; the earlier you start, the longer it takes.",
+     "• Statecraft: events that mention an annexed country no longer appear.",
+     "• Statecraft: the trade screen explains the state of each good in one plain sentence.",
+     "• Offensive Operation: the live camera can be turned off with the eye button, which is easier on weaker phones.",
+     "• Most of these changes were suggested by players on Discord. Thank you!"
+    ],
+    "es": [
+     "• Cólera Negro: si tu campamento está fuera de Arden, las tropas y escoltas ya llegan a tu propio campamento.",
+     "• Estadista: tu ejército ya no ataca sin tu decisión, y cancelar una ofensiva ahora funciona.",
+     "• Estadista: Resistencia nacional. Si se ataca por segunda vez al mismo país, su pueblo se une: sube el apoyo a la guerra y el cansancio bélico se acumula más despacio.",
+     "• Estadista: Estrella del continente puede empezar antes; cuanto antes empieces, más tarda.",
+     "• Estadista: ya no aparecen eventos que mencionan un país anexionado.",
+     "• Estadista: la pantalla de comercio explica la situación de cada bien con una frase sencilla.",
+     "• Operación ofensiva: la cámara en vivo se apaga con el botón del ojo; va mejor en móviles modestos.",
+     "• La mayoría de estos cambios los propusieron jugadores en Discord. ¡Gracias!"
+    ],
+    "pt_BR": [
+     "• Cólera Negra: se o seu acampamento fica fora de Arden, tropas e escoltas agora chegam ao seu próprio acampamento.",
+     "• Estadista: seu exército não ataca mais sem a sua decisão, e cancelar uma ofensiva agora funciona.",
+     "• Estadista: Resistência nacional. Se o mesmo país for atacado pela segunda vez, o povo se une: o apoio à guerra sobe e o cansaço da guerra se acumula mais devagar.",
+     "• Estadista: Estrela do continente pode começar antes; quanto antes você começar, mais demora.",
+     "• Estadista: eventos que citam um país anexado não aparecem mais.",
+     "• Estadista: a tela de comércio explica a situação de cada bem em uma frase simples.",
+     "• Operação ofensiva: a câmera ao vivo pode ser desligada no botão do olho; melhor para celulares mais fracos.",
+     "• A maioria dessas mudanças foi sugerida por jogadores no Discord. Obrigado!"
+    ],
+    "de": [
+     "• Schwarze Cholera: Liegt dein Lager außerhalb von Arden, kommen Truppen und Eskorten jetzt in deinem eigenen Lager an.",
+     "• Staatskunst: Deine Armee greift nicht mehr ohne deine Entscheidung an, und eine Offensive lässt sich jetzt abbrechen.",
+     "• Staatskunst: Nationaler Widerstand. Wird dasselbe Land ein zweites Mal angegriffen, hält sein Volk zusammen: Die Unterstützung für den Krieg steigt, die Kriegsmüdigkeit wächst langsamer.",
+     "• Staatskunst: „Stern des Kontinents“ kann früher beginnen; je früher du startest, desto länger dauert es.",
+     "• Staatskunst: Ereignisse, die ein annektiertes Land erwähnen, erscheinen nicht mehr.",
+     "• Staatskunst: Der Handel erklärt die Lage jedes Guts in einem einfachen Satz.",
+     "• Offensivoperation: Die Live-Kamera lässt sich mit dem Augen-Knopf abschalten; das entlastet schwächere Handys.",
+     "• Die meisten dieser Änderungen haben Spieler auf Discord vorgeschlagen. Danke!"
+    ],
+    "fr": [
+     "• Choléra noir : si votre camp est hors d'Arden, les troupes et les escortes arrivent désormais à votre propre camp.",
+     "• Gouverner : votre armée n'attaque plus sans votre décision, et annuler une offensive fonctionne désormais.",
+     "• Gouverner : Résistance nationale. Si un même pays est attaqué une deuxième fois, son peuple s'unit : le soutien à la guerre monte et la lassitude s'accumule plus lentement.",
+     "• Gouverner : « Étoile du continent » peut commencer plus tôt ; plus vous commencez tôt, plus c'est long.",
+     "• Gouverner : les événements qui mentionnent un pays annexé n'apparaissent plus.",
+     "• Gouverner : l'écran du commerce explique la situation de chaque bien en une phrase simple.",
+     "• Opération offensive : la caméra en direct se coupe avec le bouton en forme d'œil, ce qui soulage les petits téléphones.",
+     "• La plupart de ces changements ont été proposés par des joueurs sur Discord. Merci !"
+    ],
+    "id": [
+     "• Kolera Hitam: jika kampmu di luar Arden, pasukan dan pengawal kini tiba di kampmu sendiri.",
+     "• Negarawan: pasukanmu tidak lagi menyerang sebelum kamu memutuskan, dan membatalkan serangan kini berfungsi.",
+     "• Negarawan: Perlawanan nasional. Jika negara yang sama diserang untuk kedua kalinya, rakyatnya bersatu: dukungan perang naik dan kelelahan perang bertambah lebih lambat.",
+     "• Negarawan: Bintang Benua bisa dimulai lebih awal; makin awal dimulai, makin lama selesainya.",
+     "• Negarawan: peristiwa yang menyebut negara yang sudah dianeksasi tidak muncul lagi.",
+     "• Negarawan: layar perdagangan menjelaskan keadaan tiap barang dengan satu kalimat sederhana.",
+     "• Operasi Ofensif: kamera langsung bisa dimatikan dengan tombol mata; lebih ringan di ponsel lemah.",
+     "• Sebagian besar perubahan ini diusulkan para pemain di Discord. Terima kasih!"
+    ],
+    "ja": [
+     "• 黒コレラ：キャンプがArden以外にあるときも、部隊と護衛が自分のキャンプに到着するようになりました。",
+     "• 国家経営：あなたが決めるまで軍は攻撃を始めません。攻勢の中止も正しく機能します。",
+     "• 国家経営：国民的抵抗。同じ国が二度目の攻撃を受けると国民が結束し、戦争への支持が上がり、戦争疲れがたまりにくくなります。",
+     "• 国家経営：「大陸の星」を早めに開始できます。早く始めるほど、かかる期間は長くなります。",
+     "• 国家経営：併合された国が登場するイベントは発生しなくなりました。",
+     "• 国家経営：貿易画面が各品目の状況をわかりやすい一文で説明します。",
+     "• 攻勢作戦：目のボタンでライブカメラをオフにできます。性能の低い端末でも軽くなります。",
+     "• これらの変更の多くは、Discordのプレイヤーの提案です。ありがとうございます！"
+    ],
+    "ko": [
+     "• 흑콜레라: 캠프가 Arden 밖에 있으면 부대와 호위대가 이제 내 캠프로 도착합니다.",
+     "• 국가 경영: 결정하기 전에는 군대가 공격하지 않으며, 공세 취소도 제대로 작동합니다.",
+     "• 국가 경영: 국민적 저항. 같은 나라가 두 번째로 공격받으면 국민이 뭉칩니다. 전쟁 지지가 오르고 전쟁 피로가 더 천천히 쌓입니다.",
+     "• 국가 경영: '대륙의 별'을 일찍 시작할 수 있습니다. 일찍 시작할수록 기간이 길어집니다.",
+     "• 국가 경영: 합병된 나라를 언급하는 사건이 더 이상 나오지 않습니다.",
+     "• 국가 경영: 무역 화면이 품목마다 상황을 쉬운 한 문장으로 설명합니다.",
+     "• 공세 작전: 눈 모양 버튼으로 실시간 카메라를 끌 수 있어 저사양 휴대폰에서 더 가볍습니다.",
+     "• 이번 변화의 대부분은 Discord 플레이어들의 제안입니다. 감사합니다!"
+    ],
+    "zh_CN": [
+     "• 黑霍乱：营地不在Arden时，部队和护送队现在会抵达你自己的营地。",
+     "• 治国：在你做出决定之前，军队不会发起进攻；取消进攻也能正常生效。",
+     "• 治国：全民抵抗。同一个国家第二次遭到进攻时，人民会团结起来：战争支持度上升，厌战情绪积累得更慢。",
+     "• 治国：“大陆之星”可以提前开始；开始得越早，耗时越长。",
+     "• 治国：不再出现提到已被吞并国家的事件。",
+     "• 治国：贸易界面用一句简单的话说明每种商品的状况。",
+     "• 进攻作战：可以用眼睛按钮关闭实时摄像机，低配手机更流畅。",
+     "• 这些改进大多来自 Discord 玩家的建议，谢谢大家！"
+    ],
+    "zh_TW": [
+     "• 黑霍亂：營地不在Arden時，部隊和護送隊現在會抵達你自己的營地。",
+     "• 治國：在你做出決定之前，軍隊不會發起進攻；取消進攻也能正常生效。",
+     "• 治國：全民抵抗。同一個國家第二次遭到進攻時，人民會團結起來：戰爭支持度上升，厭戰情緒累積得更慢。",
+     "• 治國：「大陸之星」可以提前開始；開始得越早，耗時越長。",
+     "• 治國：不再出現提到已被併吞國家的事件。",
+     "• 治國：貿易畫面用一句簡單的話說明每種商品的狀況。",
+     "• 進攻作戰：可以用眼睛按鈕關閉即時攝影機，低階手機更順暢。",
+     "• 這些改進大多來自 Discord 玩家的建議，謝謝大家！"
+    ],
+    "ru": [
+     "• «Чёрная холера»: если ваш лагерь не в Arden, войска и эскорт теперь прибывают в ваш собственный лагерь.",
+     "• «Держава»: армия больше не наступает без вашего решения, а отмена наступления теперь работает.",
+     "• «Держава»: народное сопротивление. Если на одну и ту же страну нападают во второй раз, народ сплачивается: поддержка войны растёт, а усталость от войны копится медленнее.",
+     "• «Держава»: «Звезду континента» можно начать раньше; чем раньше начнёте, тем дольше она продлится.",
+     "• «Держава»: события, где упоминается аннексированная страна, больше не появляются.",
+     "• «Держава»: экран торговли объясняет положение с каждым товаром одной простой фразой.",
+     "• Наступательная операция: живую камеру можно выключить кнопкой с глазом, так легче слабым телефонам.",
+     "• Большинство этих изменений предложили игроки в Discord. Спасибо!"
+    ],
+    "ar": [
+     "• الكوليرا السوداء: إذا كان معسكرك خارج Arden تصل القوات والمرافقة الآن إلى معسكرك أنت.",
+     "• فن الحكم: لم يعد جيشك يهاجم قبل أن تقرر، وإلغاء الهجوم يعمل الآن.",
+     "• فن الحكم: مقاومة وطنية. إذا هوجم البلد نفسه مرة ثانية يتحد شعبه: يرتفع تأييد الحرب ويتراكم الإرهاق منها ببطء أكبر.",
+     "• فن الحكم: يمكن بدء «نجمة القارة» مبكرًا، وكلما بدأت أبكر استغرقت وقتًا أطول.",
+     "• فن الحكم: لم تعد تظهر أحداث تذكر بلدًا جرى ضمه.",
+     "• فن الحكم: شاشة التجارة تشرح حال كل سلعة بجملة بسيطة.",
+     "• العملية الهجومية: يمكن إيقاف الكاميرا المباشرة بزر العين، وهذا أخف على الهواتف الضعيفة.",
+     "• معظم هذه التغييرات من اقتراحات اللاعبين على Discord. شكرًا لكم!"
+    ],
+    "pl": [
+     "• Czarna Cholera: jeśli twój obóz jest poza Arden, oddziały i eskorta docierają teraz do twojego własnego obozu.",
+     "• Rządy: armia nie atakuje już bez twojej decyzji, a odwołanie ofensywy teraz działa.",
+     "• Rządy: Opór narodowy. Gdy ten sam kraj zostaje zaatakowany po raz drugi, naród się jednoczy: poparcie dla wojny rośnie, a zmęczenie wojną narasta wolniej.",
+     "• Rządy: Gwiazdę Kontynentu można zacząć wcześniej; im wcześniej zaczniesz, tym dłużej potrwa.",
+     "• Rządy: wydarzenia wspominające zaanektowany kraj już się nie pojawiają.",
+     "• Rządy: ekran handlu objaśnia sytuację każdego towaru jednym prostym zdaniem.",
+     "• Kampania ofensywna: kamerę na żywo można wyłączyć przyciskiem z okiem, co odciąża słabsze telefony.",
+     "• Większość tych zmian zaproponowali gracze na Discordzie. Dziękujemy!"
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-26-guncelleme-2-4-3-3c7b7b.jpg",
+   "eklendi": "2026-12-26T12:37:52.155806Z"
+  },
+  {
    "id": "2026-12-26-guncelleme-2-4-2",
    "tarih": "2026-12-26",
    "etiket": {
@@ -1490,151 +1714,6 @@
    "tepki": "kalp",
    "gorsel": "assets/img/haber/2026-12-24-guncelleme-2-4-0-pc-d82691.jpg",
    "eklendi": "2026-12-20T00:00:00.000000Z"
-  },
-  {
-   "id": "2026-12-22-guncelleme-2-3-9",
-   "tarih": "2026-12-22",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление",
-    "ar": "تحديث",
-    "pl": "Aktualizacja"
-   },
-   "surum": "2.3.9",
-   "baslik": {
-    "tr": "Sürüm 2.3.9: daha akıcı harita, lider adı",
-    "en": "Version 2.3.9: smoother map, leader name",
-    "es": "Versión 2.3.9: mapa más fluido, nombre de líder",
-    "pt_BR": "Versão 2.3.9: mapa mais fluido, nome de líder",
-    "de": "Version 2.3.9: flüssigere Karte, Anführername",
-    "fr": "Version 2.3.9 : carte plus fluide, nom de dirigeant",
-    "id": "Versi 2.3.9: peta lebih lancar, nama pemimpin",
-    "ja": "バージョン2.3.9：より滑らかなマップ、リーダー名",
-    "ko": "버전 2.3.9: 더 부드러운 지도, 지도자 이름",
-    "zh_CN": "版本 2.3.9：地图更流畅，领袖名称",
-    "zh_TW": "版本 2.3.9：地圖更流暢，領袖名稱",
-    "ru": "Версия 2.3.9: более плавная карта, имя лидера",
-    "ar": "الإصدار 2.3.9: خريطة أكثر سلاسة واسم القائد",
-    "pl": "Wersja 2.3.9: płynniejsza mapa, imię przywódcy"
-   },
-   "ozet": {
-    "en": "Smoother on entry-level phones: the map is drawn much more efficiently, with the same look. Black Cholera included. The very first launch is shorter.",
-    "tr": "Giriş seviyesi telefonlarda daha akıcı: harita aynı görüntüyle çok daha verimli çiziliyor. Kara Kolera dahil. İlk açılış daha kısa.",
-    "de": "Flüssiger auf Einsteiger-Handys: Die Karte wird bei gleicher Optik deutlich effizienter gezeichnet, auch in Schwarze Cholera. Der allererste Start ist kürzer.",
-    "es": "Más fluido en móviles básicos: el mapa se dibuja de forma mucho más eficiente con el mismo aspecto, también en Cólera Negro. El primer inicio es más corto.",
-    "pt_BR": "Mais fluido em celulares básicos: o mapa é desenhado com muito mais eficiência e o mesmo visual, inclusive em Cólera Negra. A primeira abertura ficou mais curta.",
-    "fr": "Plus fluide sur les téléphones d'entrée de gamme : la carte est dessinée bien plus efficacement, avec le même rendu, y compris dans Choléra noir. Le tout premier lancement est plus court.",
-    "id": "Lebih lancar di ponsel kelas pemula: peta digambar jauh lebih efisien dengan tampilan yang sama, termasuk di Kolera Hitam. Peluncuran pertama lebih singkat.",
-    "ja": "エントリー機でより滑らかに:見た目はそのままに、マップの描画を大幅に効率化しました(黒コレラも対象)。 初回起動の時間を短縮しました。",
-    "ko": "보급형 휴대폰에서 더 부드럽게: 같은 화면을 유지하면서 지도를 훨씬 효율적으로 그립니다. 흑콜레라도 포함됩니다. 첫 실행 시간이 짧아졌습니다.",
-    "ru": "Плавнее на бюджетных телефонах: карта рисуется гораздо эффективнее при том же виде, в том числе в «Чёрной холере». Самый первый запуск стал короче.",
-    "zh_CN": "入门级手机更流畅：在画面不变的前提下，地图绘制效率大幅提升，黑霍乱模式同样适用。 首次启动时间更短。",
-    "zh_TW": "入門級手機更流暢：在畫面不變的前提下，地圖繪製效率大幅提升，黑霍亂模式同樣適用。 首次啟動時間更短。",
-    "ar": "أداء أكثر سلاسة على الهواتف الاقتصادية: تُرسم الخريطة بكفاءة أعلى بكثير وبالمظهر نفسه، بما في ذلك الكوليرا السوداء. أصبح التشغيل الأول أقصر.",
-    "pl": "Płynniej na podstawowych telefonach: mapa jest rysowana znacznie wydajniej przy tym samym wyglądzie, także w Czarnej Cholerze. Pierwsze uruchomienie trwa krócej."
-   },
-   "metin": {
-    "en": [
-     "• Smoother on entry-level phones: the map is drawn much more efficiently, with the same look. Black Cholera included.",
-     "• The very first launch is shorter.",
-     "• Statecraft fix: you can now give orders to your units in the country view.",
-     "• New: set your leader name in Settings and the game will address you by it."
-    ],
-    "tr": [
-     "• Giriş seviyesi telefonlarda daha akıcı: harita aynı görüntüyle çok daha verimli çiziliyor. Kara Kolera dahil.",
-     "• İlk açılış daha kısa.",
-     "• Sefer düzeltmesi: ülke görünümünde birliklerinize artık emir verebilirsiniz.",
-     "• Yeni: Ayarlar'dan lider adınızı yazın, oyun size bu adla seslensin."
-    ],
-    "de": [
-     "• Flüssiger auf Einsteiger-Handys: Die Karte wird bei gleicher Optik deutlich effizienter gezeichnet, auch in Schwarze Cholera.",
-     "• Der allererste Start ist kürzer.",
-     "• Staatskunst: In der Landesansicht können Sie Ihren Einheiten jetzt Befehle geben.",
-     "• Neu: Legen Sie in den Einstellungen Ihren Anführernamen fest; das Spiel spricht Sie damit an."
-    ],
-    "es": [
-     "• Más fluido en móviles básicos: el mapa se dibuja de forma mucho más eficiente con el mismo aspecto, también en Cólera Negro.",
-     "• El primer inicio es más corto.",
-     "• Estadista: ya puedes dar órdenes a tus unidades en la vista de país.",
-     "• Nuevo: elige tu nombre de líder en Ajustes y el juego se dirigirá a ti con él."
-    ],
-    "pt_BR": [
-     "• Mais fluido em celulares básicos: o mapa é desenhado com muito mais eficiência e o mesmo visual, inclusive em Cólera Negra.",
-     "• A primeira abertura ficou mais curta.",
-     "• Estadista: agora você pode dar ordens às suas unidades na visão do país.",
-     "• Novo: defina seu nome de líder em Configurações e o jogo chamará você por ele."
-    ],
-    "fr": [
-     "• Plus fluide sur les téléphones d'entrée de gamme : la carte est dessinée bien plus efficacement, avec le même rendu, y compris dans Choléra noir.",
-     "• Le tout premier lancement est plus court.",
-     "• Gouverner : vous pouvez désormais donner des ordres à vos unités dans la vue du pays.",
-     "• Nouveau : choisissez votre nom de dirigeant dans les Paramètres."
-    ],
-    "id": [
-     "• Lebih lancar di ponsel kelas pemula: peta digambar jauh lebih efisien dengan tampilan yang sama, termasuk di Kolera Hitam.",
-     "• Peluncuran pertama lebih singkat.",
-     "• Negarawan: kini Anda bisa memberi perintah kepada unit di tampilan negara.",
-     "• Baru: atur nama pemimpin Anda di Pengaturan dan permainan akan menyapa Anda dengan nama itu."
-    ],
-    "ja": [
-     "• エントリー機でより滑らかに:見た目はそのままに、マップの描画を大幅に効率化しました(黒コレラも対象)。",
-     "• 初回起動の時間を短縮しました。",
-     "• 国家経営:国の画面で部隊に命令を出せるようになりました。",
-     "• 新機能:設定でリーダー名を入力すると、ゲーム内でその名前で呼ばれます。"
-    ],
-    "ko": [
-     "• 보급형 휴대폰에서 더 부드럽게: 같은 화면을 유지하면서 지도를 훨씬 효율적으로 그립니다. 흑콜레라도 포함됩니다.",
-     "• 첫 실행 시간이 짧아졌습니다.",
-     "• 국가 경영: 이제 국가 화면에서 부대에 명령을 내릴 수 있습니다.",
-     "• 신규: 설정에서 지도자 이름을 입력하면 게임이 그 이름으로 부릅니다."
-    ],
-    "ru": [
-     "• Плавнее на бюджетных телефонах: карта рисуется гораздо эффективнее при том же виде, в том числе в «Чёрной холере».",
-     "• Самый первый запуск стал короче.",
-     "• «Держава»: теперь отрядам можно отдавать приказы в режиме просмотра страны.",
-     "• Новое: укажите имя лидера в настройках, и игра будет обращаться к вам по нему."
-    ],
-    "zh_CN": [
-     "• 入门级手机更流畅：在画面不变的前提下，地图绘制效率大幅提升，黑霍乱模式同样适用。",
-     "• 首次启动时间更短。",
-     "• 治国：现在可以在国家视图中向部队下达命令。",
-     "• 新增：在设置中填写领袖姓名，游戏将以此称呼您。"
-    ],
-    "zh_TW": [
-     "• 入門級手機更流暢：在畫面不變的前提下，地圖繪製效率大幅提升，黑霍亂模式同樣適用。",
-     "• 首次啟動時間更短。",
-     "• 治國：現在可以在國家檢視中向部隊下達命令。",
-     "• 新增：在設定中填寫領袖姓名，遊戲將以此稱呼您。"
-    ],
-    "ar": [
-     "• أداء أكثر سلاسة على الهواتف الاقتصادية: تُرسم الخريطة بكفاءة أعلى بكثير وبالمظهر نفسه، بما في ذلك الكوليرا السوداء.",
-     "• أصبح التشغيل الأول أقصر.",
-     "• فن الحكم: يمكنك الآن إصدار الأوامر لوحداتك في عرض الدولة.",
-     "• جديد: اكتب اسم القائد في الإعدادات لتخاطبك اللعبة به."
-    ],
-    "pl": [
-     "• Płynniej na podstawowych telefonach: mapa jest rysowana znacznie wydajniej przy tym samym wyglądzie, także w Czarnej Cholerze.",
-     "• Pierwsze uruchomienie trwa krócej.",
-     "• Rządy: w widoku kraju możesz teraz wydawać rozkazy jednostkom.",
-     "• Nowość: ustaw imię przywódcy w Ustawieniach, a gra będzie się tak do ciebie zwracać."
-    ]
-   },
-   "platform": [
-    "android",
-    "ios"
-   ],
-   "gorsel": "assets/img/haber/2026-12-22-guncelleme-2-3-9-634897.jpg",
-   "eklendi": "2026-12-22T19:38:32.440314Z"
   }
  ]
 }
