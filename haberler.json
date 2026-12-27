@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-26T12:37:52Z",
+ "guncelleme": "2026-12-27T12:51:08Z",
  "haberler": [
   {
    "id": "2026-12-25-yilbasi-hediyesi",
@@ -786,6 +786,216 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-27-guncelleme-2-4-4",
+   "tarih": "2026-12-27",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.4.4",
+   "baslik": {
+    "tr": "Sürüm 2.4.4: Gecede net görüş",
+    "en": "Version 2.4.4: clear sight at night",
+    "es": "Versión 2.4.4: ver claro de noche",
+    "pt_BR": "Versão 2.4.4: visão clara à noite",
+    "de": "Version 2.4.4: klare Sicht bei Nacht",
+    "fr": "Version 2.4.4 : y voir clair la nuit",
+    "id": "Versi 2.4.4: jelas di malam hari",
+    "ja": "バージョン2.4.4：夜でもはっきり",
+    "ko": "버전 2.4.4: 밤에도 또렷하게",
+    "zh_CN": "版本 2.4.4：夜晚也看得清",
+    "zh_TW": "版本 2.4.4：夜晚也看得清",
+    "ru": "Версия 2.4.4: ночью всё видно",
+    "ar": "الإصدار 2.4.4: رؤية واضحة ليلًا",
+    "pl": "Wersja 2.4.4: wyraźnie nawet nocą"
+   },
+   "ozet": {
+    "tr": "Kara Kolera'da zombiler gece ve tipide artık kolayca seçiliyor. Sefer'de yürüyen ordular başka ülkelerin içinden geçiyor gibi görünmüyor.",
+    "en": "In Black Cholera, zombies are now easy to spot at night and in blizzards. In Statecraft, marching armies no longer appear to cut through other countries.",
+    "es": "En Cólera Negro, los zombis ya se distinguen bien de noche y en la ventisca. El juego gasta menos datos.",
+    "pt_BR": "Na Cólera Negra, agora é fácil ver os zumbis à noite e na nevasca. O jogo gasta menos dados móveis.",
+    "de": "Schwarze Cholera: Zombies sind nachts und im Schneesturm jetzt gut zu erkennen. Weniger mobile Daten.",
+    "fr": "Choléra noir : les zombies se repèrent bien la nuit et dans le blizzard. Moins de données mobiles.",
+    "id": "Di Kolera Hitam, zombi kini mudah terlihat saat malam dan badai salju. Game lebih hemat data seluler.",
+    "ja": "黒コレラでは、夜や吹雪の中でもゾンビが見分けやすくなりました。モバイル通信量も減りました。",
+    "ko": "흑콜레라에서 밤이나 눈보라 속에서도 좀비가 잘 보입니다. 모바일 데이터 사용량도 줄었습니다.",
+    "zh_CN": "在“黑霍乱”中，夜晚和暴风雪里的丧尸更容易看清。在“治国”中，行军的军队不再看起来像穿过别的国家。",
+    "zh_TW": "在「黑霍亂」中，夜晚和暴風雪裡的喪屍更容易看清。在「治國」中，行軍的軍隊不再看起來像穿過別的國家。",
+    "ru": "«Чёрная холера»: зомби теперь хорошо видны ночью и в метель. Игра тратит меньше трафика.",
+    "ar": "في «الكوليرا السوداء» أصبح تمييز الزومبي سهلًا ليلًا وفي العاصفة الثلجية. واللعبة تستهلك بيانات أقل.",
+    "pl": "Czarna Cholera: zombie są teraz dobrze widoczne nocą i w zamieci. Gra zużywa mniej danych."
+   },
+   "metin": {
+    "tr": [
+     "• Kara Kolera: Zombiler gece ve tipide artık kolayca seçiliyor.",
+     "• Kara Kolera: Uzaklaşınca birlik simgeleri kampın içinde kalıyor.",
+     "• Kara Kolera: Oyun sonundaki karar çizelgesi kayıyor.",
+     "• Sefer: Yürüyen ordular artık başka ülkelerin içinden geçiyor gibi görünmüyor.",
+     "• Üst çubuklar dar ekranda üst üste binmiyor.",
+     "• Oyun daha az mobil veri harcıyor.",
+     "• Bunları Discord'daki oyuncular bildirdi. Teşekkür ederiz!"
+    ],
+    "en": [
+     "• Black Cholera: zombies are now easy to spot at night and in blizzards.",
+     "• Black Cholera: unit icons stay inside your camp when you zoom out.",
+     "• Black Cholera: the decision timeline at the end now scrolls.",
+     "• Statecraft: marching armies no longer appear to cut through other countries.",
+     "• The top bars no longer overlap on narrow screens.",
+     "• The game uses less mobile data.",
+     "• Reported by players on our Discord. Thank you!"
+    ],
+    "es": [
+     "• Cólera Negro: los zombis ya se distinguen bien de noche y en la ventisca.",
+     "• Cólera Negro: al alejar la vista, los iconos de unidad quedan dentro del campamento.",
+     "• Cólera Negro: la cronología de decisiones del final ya se desplaza.",
+     "• Estadista: los ejércitos en marcha ya no parecen atravesar otros países.",
+     "• Las barras superiores ya no se solapan en pantallas estrechas.",
+     "• El juego gasta menos datos móviles.",
+     "• Lo avisaron jugadores de nuestro Discord. ¡Gracias!"
+    ],
+    "pt_BR": [
+     "• Cólera Negra: agora é fácil ver os zumbis à noite e na nevasca.",
+     "• Cólera Negra: ao afastar a câmera, os ícones das unidades ficam dentro do acampamento.",
+     "• Cólera Negra: a linha do tempo das decisões no final agora rola.",
+     "• Estadista: exércitos em marcha não parecem mais atravessar outros países.",
+     "• As barras superiores não se sobrepõem mais em telas estreitas.",
+     "• O jogo gasta menos dados móveis.",
+     "• Avisos de jogadores do nosso Discord. Obrigado!"
+    ],
+    "de": [
+     "• Schwarze Cholera: Zombies sind nachts und im Schneesturm jetzt gut zu erkennen.",
+     "• Schwarze Cholera: Einheitensymbole bleiben beim Herauszoomen im Lager.",
+     "• Schwarze Cholera: Die Entscheidungsleiste am Ende lässt sich jetzt scrollen.",
+     "• Staatskunst: Marschierende Armeen scheinen nicht mehr durch andere Länder zu ziehen.",
+     "• Die oberen Leisten überlappen auf schmalen Bildschirmen nicht mehr.",
+     "• Das Spiel verbraucht weniger mobile Daten.",
+     "• Gemeldet von Spielern auf unserem Discord. Danke!"
+    ],
+    "fr": [
+     "• Choléra noir : les zombies se repèrent désormais bien la nuit et dans le blizzard.",
+     "• Choléra noir : en dézoomant, les icônes d'unités restent dans le camp.",
+     "• Choléra noir : la frise des décisions défile à la fin de la partie.",
+     "• Gouverner : les armées en marche ne semblent plus traverser d'autres pays.",
+     "• Les barres du haut ne se chevauchent plus sur écran étroit.",
+     "• Le jeu consomme moins de données mobiles.",
+     "• Signalé par des joueurs sur notre Discord. Merci !"
+    ],
+    "id": [
+     "• Kolera Hitam: zombi kini mudah terlihat saat malam dan badai salju.",
+     "• Kolera Hitam: saat kamera menjauh, ikon pasukan tetap di dalam kamp.",
+     "• Kolera Hitam: linimasa keputusan di akhir permainan kini bisa digeser.",
+     "• Negarawan: pasukan yang bergerak tidak lagi tampak menembus negara lain.",
+     "• Bilah atas tidak lagi bertumpuk di layar sempit.",
+     "• Game lebih hemat data seluler.",
+     "• Dilaporkan para pemain di Discord kami. Terima kasih!"
+    ],
+    "ja": [
+     "• 黒コレラ：夜や吹雪の中でもゾンビが見分けやすくなりました。",
+     "• 黒コレラ：縮小しても部隊アイコンがキャンプの中に表示されます。",
+     "• 黒コレラ：終了時の決断の年表をスクロールできるようになりました。",
+     "• 国家経営：行軍中の軍が他国を通り抜けているように見えなくなりました。",
+     "• 狭い画面で上部のバーが重ならなくなりました。",
+     "• モバイル通信量が減りました。",
+     "• Discordのプレイヤーからの報告です。ありがとうございます！"
+    ],
+    "ko": [
+     "• 흑콜레라: 밤이나 눈보라 속에서도 좀비가 잘 보입니다.",
+     "• 흑콜레라: 축소해도 부대 아이콘이 캠프 안에 표시됩니다.",
+     "• 흑콜레라: 종료 화면의 결정 연표를 이제 밀어서 볼 수 있습니다.",
+     "• 국가 경영: 행군 중인 군대가 다른 나라를 가로지르는 것처럼 보이지 않습니다.",
+     "• 좁은 화면에서 상단 바가 겹치지 않습니다.",
+     "• 모바일 데이터 사용량이 줄었습니다.",
+     "• Discord 플레이어들이 알려 주셨습니다. 감사합니다!"
+    ],
+    "zh_CN": [
+     "• 黑霍乱：夜晚和暴风雪中，丧尸现在更容易看清。",
+     "• 黑霍乱：缩小视角时，部队图标会留在营地内。",
+     "• 黑霍乱：结局的决策时间线现在可以滑动。",
+     "• 治国：行军中的军队不再看起来像穿过别的国家。",
+     "• 窄屏幕上顶部栏不再重叠。",
+     "• 游戏消耗的移动数据更少。",
+     "• 这些问题由 Discord 玩家报告，谢谢大家！"
+    ],
+    "zh_TW": [
+     "• 黑霍亂：夜晚和暴風雪中，喪屍現在更容易看清。",
+     "• 黑霍亂：縮小視角時，部隊圖示會留在營地內。",
+     "• 黑霍亂：結局的決策時間軸現在可以滑動。",
+     "• 治國：行軍中的軍隊不再看起來像穿過別的國家。",
+     "• 窄螢幕上頂部列不再重疊。",
+     "• 遊戲消耗的行動數據更少。",
+     "• 這些問題由 Discord 玩家回報，謝謝大家！"
+    ],
+    "ru": [
+     "• «Чёрная холера»: зомби теперь хорошо видны ночью и в метель.",
+     "• «Чёрная холера»: при отдалении значки отрядов остаются внутри лагеря.",
+     "• «Чёрная холера»: лента решений в конце игры теперь прокручивается.",
+     "• «Держава»: армии на марше больше не выглядят идущими через чужие страны.",
+     "• Верхние панели больше не накладываются на узких экранах.",
+     "• Игра тратит меньше мобильного трафика.",
+     "• Об этом сообщили игроки в нашем Discord. Спасибо!"
+    ],
+    "ar": [
+     "• الكوليرا السوداء: أصبح تمييز الزومبي سهلًا ليلًا وفي العاصفة الثلجية.",
+     "• الكوليرا السوداء: عند إبعاد الكاميرا تبقى رموز الوحدات داخل المعسكر.",
+     "• الكوليرا السوداء: يمكن الآن تمرير سجل القرارات في نهاية اللعبة.",
+     "• فن الحكم: لم تعد الجيوش السائرة تبدو وكأنها تعبر بلدانًا أخرى.",
+     "• لم تعد الأشرطة العلوية تتداخل على الشاشات الضيقة.",
+     "• اللعبة تستهلك بيانات أقل.",
+     "• أبلغنا بها اللاعبون على Discord. شكرًا لكم!"
+    ],
+    "pl": [
+     "• Czarna Cholera: zombie są teraz dobrze widoczne nocą i w zamieci.",
+     "• Czarna Cholera: po oddaleniu ikony oddziałów zostają w obozie.",
+     "• Czarna Cholera: oś decyzji na końcu gry teraz się przewija.",
+     "• Rządy: maszerujące armie nie wyglądają już, jakby szły przez inne kraje.",
+     "• Górne paski nie nakładają się już na wąskich ekranach.",
+     "• Gra zużywa mniej danych mobilnych.",
+     "• Zgłosili to gracze na naszym Discordzie. Dziękujemy!"
+    ]
+   },
+   "platform": [
+    "android"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-27-guncelleme-2-4-4-b94e3d.jpg",
+   "eklendi": "2026-12-27T12:51:08.940592Z"
+  },
+  {
    "id": "2026-12-26-guncelleme-2-4-3",
    "tarih": "2026-12-26",
    "etiket": {
@@ -1204,188 +1414,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-26-guncelleme-2-4-2-ba63f5.jpg",
    "eklendi": "2026-12-25T23:36:50.548380Z"
-  },
-  {
-   "id": "2026-12-24-guncelleme-2-4-1",
-   "tarih": "2026-12-24",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление",
-    "ar": "تحديث",
-    "pl": "Aktualizacja"
-   },
-   "surum": "2.4.1",
-   "baslik": {
-    "tr": "Sürüm 2.4.1: Kısa eğitim, Discord daveti",
-    "en": "Version 2.4.1: shorter tutorial, Discord invite",
-    "es": "Versión 2.4.1: tutorial más corto e invitación a Discord",
-    "pt_BR": "Versão 2.4.1: tutorial mais curto e convite para o Discord",
-    "de": "Version 2.4.1: kürzeres Tutorial, Einladung zu Discord",
-    "fr": "Version 2.4.1 : tutoriel plus court, invitation Discord",
-    "id": "Versi 2.4.1: tutorial lebih singkat, undangan Discord",
-    "ja": "バージョン2.4.1：短くなったチュートリアル、Discordへの招待",
-    "ko": "버전 2.4.1: 짧아진 튜토리얼, Discord 초대",
-    "zh_CN": "版本 2.4.1：更短的教程，Discord 邀请",
-    "zh_TW": "版本 2.4.1：更短的教學，Discord 邀請",
-    "ru": "Версия 2.4.1: короткое обучение, приглашение в Discord",
-    "ar": "الإصدار 2.4.1: تدريب أقصر ودعوة إلى Discord",
-    "pl": "Wersja 2.4.1: krótszy samouczek, zaproszenie na Discorda"
-   },
-   "ozet": {
-    "tr": "İlk harekâtına eğitimle ya da doğrudan başla. Eğitim artık 26 yerine 16 adım. Discord sunucumuza ana menüden katıl, yeni sürümleri önce dene.",
-    "en": "Start your first campaign with the tutorial or jump straight in. The tutorial is now 16 steps instead of 26. Join our Discord from the main menu and try new versions early.",
-    "es": "Empieza tu primera campaña con tutorial o directamente. El tutorial ahora tiene 16 pasos en vez de 26. Únete a nuestro Discord desde el menú principal y prueba antes las nuevas versiones.",
-    "pt_BR": "Comece sua primeira campanha com tutorial ou direto ao jogo. O tutorial agora tem 16 passos em vez de 26. Entre no nosso Discord pelo menu principal e teste novas versões antes.",
-    "de": "Starte deinen ersten Einsatz mit Tutorial oder direkt. Das Tutorial hat jetzt 16 statt 26 Schritte. Tritt unserem Discord im Hauptmenü bei und teste neue Versionen früh.",
-    "fr": "Commencez votre première campagne avec le tutoriel ou directement. Le tutoriel compte désormais 16 étapes au lieu de 26. Rejoignez notre Discord depuis le menu principal et essayez les nouvelles versions en avance.",
-    "id": "Mulai operasi pertamamu dengan tutorial atau langsung main. Tutorial kini 16 langkah, bukan 26. Gabung Discord kami dari menu utama dan coba versi baru lebih awal.",
-    "ja": "最初の作戦はチュートリアルからでも、すぐにでも開始できます。チュートリアルは26ステップから16ステップに。メインメニューからDiscordに参加して、新バージョンをいち早く試そう。",
-    "ko": "첫 작전을 튜토리얼로 또는 바로 시작하세요. 튜토리얼이 26단계에서 16단계로 짧아졌습니다. 메인 메뉴에서 Discord에 참여해 새 버전을 먼저 체험하세요.",
-    "zh_CN": "首场行动可从教程开始，也可直接开始。教程从26步减到16步。在主菜单加入我们的 Discord，抢先体验新版本。",
-    "zh_TW": "首場行動可從教學開始，也可直接開始。教學從26步減到16步。在主選單加入我們的 Discord，搶先體驗新版本。",
-    "ru": "Начните первую кампанию с обучением или сразу в бой. В обучении теперь 16 шагов вместо 26. Вступайте в наш Discord из главного меню и пробуйте новые версии раньше других.",
-    "ar": "ابدأ حملتك الأولى مع التدريب أو مباشرة. أصبح التدريب 16 خطوة بدلًا من 26. انضم إلى خادمنا على Discord من القائمة الرئيسية وجرّب الإصدارات الجديدة مبكرًا.",
-    "pl": "Zacznij pierwszą kampanię z samouczkiem albo od razu. Samouczek ma teraz 16 kroków zamiast 26. Dołącz do naszego Discorda z menu głównego i testuj nowe wersje wcześniej."
-   },
-   "metin": {
-    "tr": [
-     "• İlk harekâtına istediğin gibi başla: eğitimle ya da doğrudan.",
-     "• Eğitim çok daha kısa (26 yerine 16 adım); oyuncuların takılabildiği bir nokta düzeltildi.",
-     "• Discord sunucumuza ana menüden katıl: yeni sürümleri önce dene, fikirlerini yaz.",
-     "• Basın toplantısındaki yanıp sönen ışıklar artık küçük ve yumuşak.",
-     "• 2.4.0 ile gelenler: baştan yapılan haritalar ve yenilenen arayüz."
-    ],
-    "en": [
-     "• Your first campaign, your way: start with the tutorial or jump straight in.",
-     "• The tutorial is much shorter (16 steps instead of 26), and a spot where players could get stuck is fixed.",
-     "• Join our Discord right from the main menu: try new versions early and share your ideas.",
-     "• The flashing lights in press conferences are now soft and small.",
-     "• Also new since 2.4.0: rebuilt maps and a redesigned interface."
-    ],
-    "es": [
-     "• Tu primera campaña, a tu manera: con tutorial o directamente.",
-     "• El tutorial es mucho más corto (16 pasos en vez de 26) y se ha corregido un punto donde era posible quedarse atascado.",
-     "• Únete a nuestro Discord desde el menú principal: prueba antes las nuevas versiones y comparte tus ideas.",
-     "• Los destellos de las ruedas de prensa ahora son pequeños y suaves.",
-     "• Desde la 2.4.0: mapas rehechos e interfaz renovada."
-    ],
-    "pt_BR": [
-     "• Sua primeira campanha do seu jeito: com tutorial ou direto ao jogo.",
-     "• O tutorial ficou bem mais curto (16 passos em vez de 26), e corrigimos um ponto em que dava para ficar travado.",
-     "• Entre no nosso Discord pelo menu principal: teste novas versões antes e compartilhe suas ideias.",
-     "• Os flashes das coletivas de imprensa agora são pequenos e suaves.",
-     "• Desde a 2.4.0: mapas refeitos e interface renovada."
-    ],
-    "de": [
-     "• Dein erster Einsatz, wie du willst: mit Tutorial oder direkt loslegen.",
-     "• Das Tutorial ist viel kürzer (16 statt 26 Schritte), und eine Stelle zum Hängenbleiben ist behoben.",
-     "• Tritt unserem Discord direkt im Hauptmenü bei: neue Versionen früh testen, Ideen teilen.",
-     "• Die Blitzlichter in Pressekonferenzen sind jetzt klein und sanft.",
-     "• Neu seit 2.4.0: neu gebaute Karten und überarbeitete Oberfläche."
-    ],
-    "fr": [
-     "• Votre première campagne, à votre façon : avec le tutoriel ou directement.",
-     "• Le tutoriel est bien plus court (16 étapes au lieu de 26) et un point de blocage a été corrigé.",
-     "• Rejoignez notre Discord depuis le menu principal : essayez les nouvelles versions en avance et partagez vos idées.",
-     "• Les flashs des conférences de presse sont désormais petits et doux.",
-     "• Depuis la 2.4.0 : cartes refaites et interface repensée."
-    ],
-    "id": [
-     "• Operasi pertamamu, sesukamu: mulai dengan tutorial atau langsung main.",
-     "• Tutorial jauh lebih singkat (16 langkah, bukan 26), dan titik yang bisa membuat pemain macet sudah diperbaiki.",
-     "• Gabung Discord kami langsung dari menu utama: coba versi baru lebih awal dan bagikan idemu.",
-     "• Kilatan lampu di konferensi pers kini kecil dan lembut.",
-     "• Sejak 2.4.0: peta yang dibangun ulang dan antarmuka baru."
-    ],
-    "ja": [
-     "• 最初の作戦は自由に開始：チュートリアルから、またはすぐにプレイ。",
-     "• チュートリアルを大幅に短縮（26→16ステップ）。途中で進めなくなる問題も修正しました。",
-     "• メインメニューからDiscordに参加できます。新バージョンをいち早く試して、ご意見をお寄せください。",
-     "• 記者会見の点滅する光を、小さくやわらかい光に変更しました。",
-     "• 2.4.0から：作り直したマップと新しいインターフェース。"
-    ],
-    "ko": [
-     "• 첫 작전을 원하는 방식으로 시작하세요: 튜토리얼로 또는 바로 시작.",
-     "• 튜토리얼이 훨씬 짧아졌고(26단계 → 16단계), 진행이 막힐 수 있던 부분을 수정했습니다.",
-     "• 메인 메뉴에서 바로 Discord에 참여하세요. 새 버전을 먼저 체험하고 의견을 들려주세요.",
-     "• 기자회견의 번쩍이는 조명을 작고 부드럽게 바꿨습니다.",
-     "• 2.4.0부터: 새로 만든 지도와 새로워진 인터페이스."
-    ],
-    "zh_CN": [
-     "• 首场行动由你决定：从教程开始，或直接开始。",
-     "• 教程大幅缩短（从26步减到16步），并修复了一处可能卡住的问题。",
-     "• 可在主菜单直接加入我们的 Discord：抢先体验新版本，分享你的想法。",
-     "• 新闻发布会的闪光现在更小、更柔和。",
-     "• 自 2.4.0 起：重制的地图和全新界面。"
-    ],
-    "zh_TW": [
-     "• 首場行動由你決定：從教學開始，或直接開始。",
-     "• 教學大幅縮短（從26步減到16步），並修正了一處可能卡住的問題。",
-     "• 可在主選單直接加入我們的 Discord：搶先體驗新版本，分享你的想法。",
-     "• 記者會的閃光現在更小、更柔和。",
-     "• 自 2.4.0 起：重製的地圖與全新介面。"
-    ],
-    "ru": [
-     "• Первая кампания — как вам удобно: с обучением или сразу в бой.",
-     "• Обучение стало намного короче (16 шагов вместо 26), исправлено место, где можно было застрять.",
-     "• Вступайте в наш Discord прямо из главного меню: пробуйте новые версии раньше других и делитесь идеями.",
-     "• Вспышки на пресс-конференциях теперь маленькие и мягкие.",
-     "• С версии 2.4.0: переделанные карты и новый интерфейс."
-    ],
-    "ar": [
-     "• ابدأ حملتك الأولى كما تريد: مع التدريب أو مباشرة.",
-     "• التدريب أقصر بكثير (16 خطوة بدلًا من 26)، وأصلحنا موضعًا كان اللاعب قد يعلق فيه.",
-     "• انضم إلى خادمنا على Discord من القائمة الرئيسية: جرّب الإصدارات الجديدة مبكرًا وشاركنا أفكارك.",
-     "• أضواء المؤتمرات الصحفية الوامضة أصبحت صغيرة وناعمة.",
-     "• منذ 2.4.0: خرائط أعيد بناؤها وواجهة جديدة."
-    ],
-    "pl": [
-     "• Pierwsza kampania po twojemu: z samouczkiem albo od razu do gry.",
-     "• Samouczek jest znacznie krótszy (16 kroków zamiast 26), a miejsce, w którym można było utknąć, zostało naprawione.",
-     "• Dołącz do naszego Discorda z menu głównego: testuj nowe wersje wcześniej i dziel się pomysłami.",
-     "• Błyski na konferencjach prasowych są teraz małe i łagodne.",
-     "• Od wersji 2.4.0: przebudowane mapy i nowy interfejs."
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play",
-      "ar": "حدّث من Google Play",
-      "pl": "Aktualizuj w Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-24-guncelleme-2-4-1-81a4fc.jpg",
-   "eklendi": "2026-12-24T10:51:18.657132Z"
   },
   {
    "id": "2026-12-24-guncelleme-2-4-0",
