@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-27T12:51:08Z",
+ "guncelleme": "2026-12-28T06:37:13Z",
  "haberler": [
   {
    "id": "2026-12-25-yilbasi-hediyesi",
@@ -966,7 +966,8 @@
     ]
    },
    "platform": [
-    "android"
+    "android",
+    "ios>=2.4.4"
    ],
    "tepki": "kalp",
    "dugmeler": [
