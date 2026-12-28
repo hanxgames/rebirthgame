@@ -183,7 +183,7 @@
    },
    "platform": [
     "android",
-    "ios>=2.4.4"
+    "ios"
    ],
    "tepki": "kalp",
    "dugmeler": [
