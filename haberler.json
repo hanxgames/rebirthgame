@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-28T22:46:48Z",
+ "guncelleme": "2026-12-30T09:21:42Z",
  "haberler": [
   {
    "id": "2026-12-25-yilbasi-hediyesi",
@@ -786,6 +786,217 @@
  ],
  "guncellemeler": [
   {
+   "id": "2026-12-30-guncelleme-2-5-0",
+   "tarih": "2026-12-30",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.5.0",
+   "baslik": {
+    "tr": "Sürüm 2.5.0: Barış Dönemi",
+    "en": "Version 2.5.0: Peacetime",
+    "es": "Versión 2.5.0: Tiempo de paz",
+    "pt_BR": "Versão 2.5.0: Tempo de paz",
+    "de": "Version 2.5.0: Friedenszeit",
+    "fr": "Version 2.5.0 : Temps de paix",
+    "id": "Versi 2.5.0: Masa Damai",
+    "ja": "バージョン2.5.0：平時",
+    "ko": "버전 2.5.0: 평시",
+    "zh_CN": "版本 2.5.0：和平时期",
+    "zh_TW": "版本 2.5.0：和平時期",
+    "ru": "Версия 2.5.0: Мирное время",
+    "ar": "الإصدار 2.5.0: زمن السلم",
+    "pl": "Wersja 2.5.0: Czas pokoju"
+   },
+   "ozet": {
+    "tr": "Harekâtı kazanınca artık gerçek bir ikinci bölüm başlıyor: hizmetleri yönetin, bütçeyi dengeleyin, büyük projeler kurun, seçim kazanın.",
+    "en": "Winning a campaign now opens a real second chapter: run public services, balance the budget, build major projects and win elections.",
+    "es": "Tras la victoria empieza un auténtico segundo capítulo: gestiona los servicios, cuadra el presupuesto, levanta grandes proyectos y gana elecciones.",
+    "pt_BR": "Vencer uma campanha agora abre um verdadeiro segundo capítulo: comande os serviços, equilibre o orçamento, erga grandes projetos e vença eleições.",
+    "de": "Nach dem Sieg beginnt jetzt ein echtes zweites Kapitel: Dienste führen, Haushalt ausgleichen, Großprojekte bauen und Wahlen gewinnen.",
+    "fr": "Après la victoire s'ouvre un vrai deuxième chapitre : gérez les services, équilibrez le budget, bâtissez de grands projets, gagnez les élections.",
+    "id": "Usai menang operasi, kini ada babak kedua sungguhan: kelola layanan, seimbangkan anggaran, bangun proyek besar, dan menangkan pemilu.",
+    "ja": "作戦に勝利すると、本格的な第2章が始まります。公共サービスを運営し、予算をやりくりし、大型事業を建て、選挙に勝ちましょう。",
+    "ko": "작전에서 승리하면 이제 진짜 2장이 시작됩니다. 공공 서비스를 운영하고 예산을 맞추고 대형 사업을 세우며 선거에서 이기세요.",
+    "zh_CN": "赢得战役后，现在会开启真正的第二章：管理公共服务，平衡预算，建设大型工程，赢得选举。",
+    "zh_TW": "贏得戰役後，現在會開啟真正的第二章：管理公共服務，平衡預算，建設大型工程，贏得選舉。",
+    "ru": "Победа в кампании теперь открывает настоящую вторую главу: управляйте службами, сводите бюджет, стройте крупные проекты, выигрывайте выборы.",
+    "ar": "الفوز بالحملة يفتح الآن فصلًا ثانيًا حقيقيًا: أدِر الخدمات، ووازن الميزانية، وابنِ المشاريع الكبيرة، واكسب الانتخابات.",
+    "pl": "Wygrana kampania otwiera teraz prawdziwy drugi rozdział: zarządzaj usługami, równoważ budżet, buduj duże projekty i wygrywaj wybory."
+   },
+   "metin": {
+    "tr": [
+     "• Barış Dönemi: harekâtı kazanınca artık gerçek bir ikinci bölüm başlıyor. Polis, sağlık, itfaiye ve eğitimi yönetin, bütçeyi dengeleyin, seçim kazanın.",
+     "• Büyük projeler haritada yükseliyor: stadyum, üniversite, hastane ve dahası. Yakınlaşınca trafik görünür.",
+     "• Kazandığınız eski kayıtlarla da devam edebilirsiniz.",
+     "• Sefer: kullanılmayan ticaret sözleşmesi iptal edilebilir.",
+     "• Hava Üssü çekişmeli bölgede de çalışır.",
+     "• Lehçedeki bir çökme giderildi.",
+     "• Discord oyuncularımıza teşekkürler!"
+    ],
+    "en": [
+     "• Peacetime: winning a campaign now opens a real second chapter. Run police, health, fire and education services, balance the budget and answer to voters.",
+     "• Major projects rise on the map: stadium, university, hospital and more. Zoom in to see traffic.",
+     "• Won saves can continue here.",
+     "• Statecraft: unused trade contracts can be cancelled.",
+     "• Air bases work in contested districts.",
+     "• Fixed a crash in Polish.",
+     "• Thanks to our Discord players!"
+    ],
+    "es": [
+     "• Tiempo de paz: tras la victoria empieza un auténtico segundo capítulo. Gestiona policía, salud, bomberos y educación, cuadra el presupuesto y gana elecciones.",
+     "• Grandes proyectos en el mapa: estadio, universidad, hospital y más. Acerca la vista para ver el tráfico.",
+     "• Las partidas ganadas pueden continuar.",
+     "• Estadista: los contratos comerciales sin uso se pueden cancelar.",
+     "• Las bases aéreas funcionan en distritos disputados.",
+     "• Corregido un cierre en polaco.",
+     "• ¡Gracias, jugadores de Discord!"
+    ],
+    "pt_BR": [
+     "• Tempo de paz: vencer uma campanha agora abre um verdadeiro segundo capítulo. Comande polícia, saúde, bombeiros e educação, equilibre o orçamento e vença eleições.",
+     "• Grandes projetos no mapa: estádio, universidade, hospital e mais. Aproxime a câmera para ver o trânsito.",
+     "• Jogos salvos vencidos podem continuar.",
+     "• Estadista: contratos comerciais sem uso podem ser cancelados.",
+     "• Bases aéreas funcionam em distritos disputados.",
+     "• Corrigido um travamento em polonês.",
+     "• Obrigado, jogadores do Discord!"
+    ],
+    "de": [
+     "• Friedenszeit: Nach dem Sieg beginnt jetzt ein echtes zweites Kapitel. Polizei, Gesundheit, Feuerwehr und Bildung führen, Haushalt ausgleichen, Wahlen gewinnen.",
+     "• Großprojekte wachsen auf der Karte: Stadion, Universität, Krankenhaus und mehr. Heranzoomen zeigt den Verkehr.",
+     "• Gewonnene Spielstände sind fortsetzbar.",
+     "• Staatskunst: Ungenutzte Handelsverträge sind kündbar.",
+     "• Luftwaffenbasen wirken auch in umkämpften Bezirken.",
+     "• Absturz auf Polnisch behoben.",
+     "• Danke an unsere Discord-Spieler!"
+    ],
+    "fr": [
+     "• Temps de paix : après la victoire s'ouvre un vrai deuxième chapitre. Gérez police, santé, pompiers et éducation, équilibrez le budget, gagnez les élections.",
+     "• Grands projets sur la carte : stade, université, hôpital et plus. Zoomez pour voir la circulation.",
+     "• Les parties gagnées peuvent continuer.",
+     "• Gouverner : les contrats commerciaux inutilisés sont résiliables.",
+     "• Les bases aériennes fonctionnent en district contesté.",
+     "• Plantage en polonais corrigé.",
+     "• Merci à nos joueurs Discord !"
+    ],
+    "id": [
+     "• Masa Damai: usai menang operasi, kini ada babak kedua sungguhan. Kelola polisi, kesehatan, pemadam kebakaran, dan pendidikan, seimbangkan anggaran, menangkan pemilu.",
+     "• Proyek besar berdiri di peta: stadion, universitas, rumah sakit, dan lainnya. Perbesar untuk melihat lalu lintas.",
+     "• Simpanan menang bisa dilanjutkan.",
+     "• Negarawan: kontrak dagang tak terpakai bisa dibatalkan.",
+     "• Pangkalan Udara berfungsi di distrik diperebutkan.",
+     "• Crash bahasa Polandia diperbaiki.",
+     "• Terima kasih, pemain Discord!"
+    ],
+    "ja": [
+     "• 平時：作戦に勝利すると、本格的な第2章が始まるようになりました。警察・医療・消防・教育を運営し、予算をやりくりして選挙に勝ちましょう。",
+     "• 大型事業がマップに建ちます：競技場、大学、病院など。ズームすると交通が見えます。",
+     "• 勝利済みのセーブデータからも続けられます。",
+     "• 国家経営：使っていない貿易契約を解約できるようになりました。",
+     "• 空軍基地が係争中の地区でも機能します。",
+     "• ポーランド語でのクラッシュを修正しました。",
+     "• Discordのプレイヤーの皆さん、ありがとうございます！"
+    ],
+    "ko": [
+     "• 평시: 작전에서 승리하면 이제 진짜 2장이 시작됩니다. 경찰, 보건, 소방, 교육을 운영하고 예산을 맞추며 선거에서 이기세요.",
+     "• 대형 사업이 지도 위에 세워집니다: 경기장, 대학교, 병원 등. 확대하면 교통이 보입니다.",
+     "• 승리한 기존 저장 파일로도 이어서 할 수 있습니다.",
+     "• 국가 경영: 쓰지 않는 무역 계약을 해지할 수 있습니다.",
+     "• 공군 기지가 경합 지구에서도 작동합니다.",
+     "• Polski 언어에서 발생하던 충돌을 수정했습니다.",
+     "• Discord 플레이어 여러분, 감사합니다!"
+    ],
+    "zh_CN": [
+     "• 和平时期：赢得战役后，现在会开启真正的第二章。管理警察、医疗、消防和教育，平衡预算，赢得选举。",
+     "• 大型工程在地图上拔地而起：体育场、大学、医院等。放大即可看到交通。",
+     "• 已获胜的存档也可以继续。",
+     "• 治国：未使用的贸易合同可以取消。",
+     "• 空军基地在争夺中的地区也能运作。",
+     "• 修复了 Polski 语言下的一个崩溃问题。",
+     "• 感谢 Discord 玩家们！"
+    ],
+    "zh_TW": [
+     "• 和平時期：贏得戰役後，現在會開啟真正的第二章。管理警察、醫療、消防和教育，平衡預算，贏得選舉。",
+     "• 大型工程在地圖上拔地而起：體育場、大學、醫院等。放大即可看到交通。",
+     "• 已獲勝的存檔也可以繼續。",
+     "• 治國：未使用的貿易合約可以取消。",
+     "• 空軍基地在爭奪中的地區也能運作。",
+     "• 修正了 Polski 語言下的一個當機問題。",
+     "• 感謝 Discord 玩家們！"
+    ],
+    "ru": [
+     "• Мирное время: победа в кампании теперь открывает настоящую вторую главу. Управляйте полицией, здравоохранением, пожарными и образованием, сводите бюджет, выигрывайте выборы.",
+     "• На карте растут крупные проекты: стадион, университет, больница и другие. Приблизьте камеру — увидите движение.",
+     "• Выигранные сохранения можно продолжить.",
+     "• «Держава»: неиспользуемые торговые контракты можно расторгнуть.",
+     "• Авиабазы работают в спорных районах.",
+     "• Исправлен вылет на польском.",
+     "• Спасибо игрокам из Discord!"
+    ],
+    "ar": [
+     "• زمن السلم: الفوز بالحملة يفتح الآن فصلًا ثانيًا حقيقيًا. أدِر الشرطة والصحة والإطفاء والتعليم، ووازن الميزانية، واكسب الانتخابات.",
+     "• المشاريع الكبيرة ترتفع على الخريطة: ملعب وجامعة ومستشفى والمزيد. قرّب الكاميرا لترى حركة المرور.",
+     "• يمكن متابعة الحفظ الفائز.",
+     "• فن الحكم: يمكن إلغاء عقود التجارة غير المستخدمة.",
+     "• القواعد الجوية تعمل في المناطق المتنازع عليها.",
+     "• إصلاح تعطّل في اللغة البولندية.",
+     "• شكرًا للاعبينا على Discord!"
+    ],
+    "pl": [
+     "• Czas pokoju: wygrana kampania otwiera teraz prawdziwy drugi rozdział. Zarządzaj policją, zdrowiem, strażą pożarną i edukacją, równoważ budżet i wygrywaj wybory.",
+     "• Duże projekty rosną na mapie: stadion, uniwersytet, szpital i nie tylko. Przybliż kamerę, by zobaczyć ruch uliczny.",
+     "• Wygrane zapisy można kontynuować.",
+     "• Rządy: nieużywane umowy handlowe można wypowiedzieć.",
+     "• Bazy lotnicze działają w spornych dystryktach.",
+     "• Naprawiono awarię w języku polskim.",
+     "• Dziękujemy graczom z naszego Discorda!"
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.5.0"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-30-guncelleme-2-5-0-18c9c7.jpg",
+   "eklendi": "2026-12-30T09:21:42.239153Z"
+  },
+  {
    "id": "2026-12-27-guncelleme-2-4-4",
    "tarih": "2026-12-27",
    "etiket": {
@@ -1219,202 +1430,6 @@
    ],
    "gorsel": "assets/img/haber/2026-12-26-guncelleme-2-4-3-3c7b7b.jpg",
    "eklendi": "2026-12-26T12:37:52.155806Z"
-  },
-  {
-   "id": "2026-12-26-guncelleme-2-4-2",
-   "tarih": "2026-12-26",
-   "etiket": {
-    "tr": "Güncelleme",
-    "en": "Update",
-    "es": "Actualización",
-    "pt_BR": "Atualização",
-    "de": "Update",
-    "fr": "Mise à jour",
-    "id": "Pembaruan",
-    "ja": "アップデート",
-    "ko": "업데이트",
-    "zh_CN": "更新",
-    "zh_TW": "更新",
-    "ru": "Обновление",
-    "ar": "تحديث",
-    "pl": "Aktualizacja"
-   },
-   "surum": "2.4.2",
-   "baslik": {
-    "tr": "Sürüm 2.4.2: Oyuncuların istedikleri",
-    "en": "Version 2.4.2: what players asked for",
-    "es": "Versión 2.4.2: lo que pidieron los jugadores",
-    "pt_BR": "Versão 2.4.2: o que os jogadores pediram",
-    "de": "Version 2.4.2: was Spieler sich gewünscht haben",
-    "fr": "Version 2.4.2 : ce que les joueurs ont demandé",
-    "id": "Versi 2.4.2: yang diminta para pemain",
-    "ja": "バージョン2.4.2：プレイヤーの声に応えて",
-    "ko": "버전 2.4.2: 플레이어가 원한 변화",
-    "zh_CN": "版本 2.4.2：玩家想要的改进",
-    "zh_TW": "版本 2.4.2：玩家想要的改進",
-    "ru": "Версия 2.4.2: то, о чём просили игроки",
-    "ar": "الإصدار 2.4.2: ما طلبه اللاعبون",
-    "pl": "Wersja 2.4.2: to, o co prosili gracze"
-   },
-   "ozet": {
-    "tr": "Sağdaki panel artık ekrandan taşmıyor. Sefer'de hedeflerin bitince sonraki çağa erken geçebilir, Taarruz haritasını yakınlaştırabilirsin. Onarılan yollar asfalta dönüyor.",
-    "en": "The panel on the right no longer runs off the screen. In Statecraft you can enter the next age early and zoom in on the offensive map. Repaired roads turn to asphalt.",
-    "es": "El panel derecho ya no se sale de la pantalla. En Estadista puedes pasar antes a la siguiente era y ampliar el mapa de la ofensiva.",
-    "pt_BR": "O painel da direita não sai mais da tela. No Estadista, dá para avançar antes à próxima era e ampliar o mapa da ofensiva.",
-    "de": "Das Feld rechts ragt nicht mehr aus dem Bild. In Staatskunst: früher in die nächste Ära wechseln, Offensivkarte vergrößern.",
-    "fr": "Le panneau de droite ne dépasse plus. Gouverner : ère suivante plus tôt, zoom sur la carte de l'offensive.",
-    "id": "Panel di kanan tidak lagi keluar layar. Di Negarawan, kamu bisa masuk era berikutnya lebih awal dan memperbesar peta ofensif.",
-    "ja": "右側のパネルが画面からはみ出さなくなりました。国家経営では次の時代へ早く進め、攻勢作戦の地図も拡大できます。",
-    "ko": "오른쪽 패널이 더 이상 화면 밖으로 나가지 않습니다. 국가 경영에서는 목표를 모두 달성하면 다음 시대로 일찍 넘어가고, 공세 작전 지도를 확대할 수 있습니다. 보수한 도로는 아스팔트로 바뀝니다.",
-    "zh_CN": "右侧面板不再超出屏幕。在“治国”中，完成全部目标即可提前进入下一时代，进攻作战地图也能放大。修复后的道路会变成柏油路。",
-    "zh_TW": "右側面板不再超出螢幕。在「治國」中，完成全部目標即可提前進入下一時代，進攻作戰地圖也能放大。修復後的道路會變成鋪面道路。",
-    "ru": "Панель справа больше не выходит за экран. «Держава»: ранний переход в следующую эпоху и приближение карты наступления. Ремонт дорог даёт асфальт.",
-    "ar": "لم تعد اللوحة اليمنى تخرج عن الشاشة. في «فن الحكم» يمكنك دخول العصر التالي مبكرًا بعد إتمام أهدافك، وتكبير خريطة العملية الهجومية. والطرق التي تُصلَح تصبح معبّدة بالأسفلت.",
-    "pl": "Panel po prawej nie wychodzi już poza ekran. W trybie Rządy możesz wcześniej przejść do następnej epoki i przybliżyć mapę ofensywy."
-   },
-   "metin": {
-    "tr": [
-     "• Düzeltildi: Bazı dillerde sağdaki bölge ve kamp paneli ekrandan taşıyor, düğmelerine basılamıyordu.",
-     "• Sefer: Çağın bütün hedefleri tamamlanınca istersen sonraki çağa erken geçersin; kalan yıllar yeni çağa eklenir.",
-     "• Sefer: Taarruz Harekâtı haritası iki parmakla yakınlaşıyor.",
-     "• Sefer: Fetihle komşu olan ülkeler arasında savaş ve sınır krizi çıkabiliyor. Fetihten sonra sınırlar ve Konsey haritası doğru görünüyor.",
-     "• Yol Onarımı bitince ilin toprak yolları asfalta dönüyor.",
-     "• Bu yeniliklerin çoğu Discord'daki oyuncuların önerisi. Teşekkür ederiz!"
-    ],
-    "en": [
-     "• Fixed: in some languages the region and camp panel on the right ran off the screen and its buttons could not be tapped.",
-     "• Statecraft: once every goal of an age is complete, you can choose to enter the next age early; the remaining years are added to the new age.",
-     "• Statecraft: pinch with two fingers to zoom in on the Offensive Operation map.",
-     "• Statecraft: countries that become neighbors through conquest can now go to war or face a border crisis. After a conquest, borders and the Council map are shown correctly.",
-     "• When Road Repair is finished, the province's dirt roads turn to asphalt.",
-     "• Most of these changes were suggested by players on Discord. Thank you!"
-    ],
-    "es": [
-     "• Corregido: en algunos idiomas, el panel derecho de regiones y campamentos se salía de la pantalla y no se podían pulsar sus botones.",
-     "• Estadista: al completar todos los objetivos de una era, puedes pasar antes a la siguiente si quieres; los años restantes se suman a la nueva era.",
-     "• Estadista: el mapa de la Operación ofensiva se amplía con dos dedos.",
-     "• Estadista: entre países que se vuelven vecinos por una conquista ahora puede haber guerras y crisis fronterizas. Tras una conquista, las fronteras y el mapa del Consejo se muestran bien.",
-     "• Al terminar la Reparación de carreteras, los caminos de tierra de la provincia quedan asfaltados.",
-     "• La mayoría de estos cambios los propusieron jugadores en Discord. ¡Gracias!"
-    ],
-    "pt_BR": [
-     "• Corrigido: em alguns idiomas, o painel de regiões e acampamentos à direita saía da tela e não dava para tocar nos botões.",
-     "• Estadista: ao concluir todos os objetivos de uma era, você pode avançar antes para a próxima, se quiser; os anos restantes são somados à nova era.",
-     "• Estadista: o mapa da Operação ofensiva agora pode ser ampliado com dois dedos.",
-     "• Estadista: países que viram vizinhos por conquista agora podem entrar em guerra ou em crise de fronteira. Depois de uma conquista, as fronteiras e o mapa do Conselho aparecem corretamente.",
-     "• Quando a Recuperação de estradas termina, as estradas de terra da província ficam asfaltadas.",
-     "• A maioria dessas mudanças foi sugerida por jogadores no Discord. Obrigado!"
-    ],
-    "de": [
-     "• Behoben: In einigen Sprachen ragte das Regions- und Lagerfeld rechts aus dem Bild, sodass sich die Knöpfe nicht antippen ließen.",
-     "• Staatskunst: Sind alle Ziele einer Ära erfüllt, kannst du auf Wunsch früher in die nächste wechseln; die restlichen Jahre kommen zur neuen Ära hinzu.",
-     "• Staatskunst: Die Karte der Offensivoperation lässt sich mit zwei Fingern vergrößern.",
-     "• Staatskunst: Zwischen Ländern, die durch eine Eroberung zu Nachbarn werden, sind jetzt Kriege und Grenzkrisen möglich. Nach einer Eroberung stimmen die Grenzen und die Karte des Rates.",
-     "• Nach Abschluss der Straßenreparatur werden die Schotterwege der Provinz asphaltiert.",
-     "• Die meisten dieser Neuerungen haben Spieler auf Discord vorgeschlagen. Vielen Dank!"
-    ],
-    "fr": [
-     "• Corrigé : dans certaines langues, le panneau des régions et des camps à droite dépassait de l'écran et ses boutons étaient inaccessibles.",
-     "• Gouverner : une fois tous les objectifs d'une ère atteints, vous pouvez passer plus tôt à la suivante si vous le souhaitez ; les années restantes s'ajoutent à la nouvelle ère.",
-     "• Gouverner : la carte de l'Opération offensive s'agrandit avec deux doigts.",
-     "• Gouverner : des pays devenus voisins par une conquête peuvent désormais entrer en guerre ou en crise frontalière. Après une conquête, les frontières et la carte du Conseil s'affichent correctement.",
-     "• Une fois la Réfection des routes terminée, les chemins de terre de la province sont goudronnés.",
-     "• La plupart de ces changements ont été proposés par des joueurs sur Discord. Merci !"
-    ],
-    "id": [
-     "• Diperbaiki: di beberapa bahasa, panel wilayah dan kamp di kanan keluar dari layar sehingga tombolnya tidak bisa ditekan.",
-     "• Negarawan: setelah semua target suatu era selesai, kamu bisa memilih masuk era berikutnya lebih awal; sisa tahun ditambahkan ke era baru.",
-     "• Negarawan: peta Operasi Ofensif bisa diperbesar dengan dua jari.",
-     "• Negarawan: negara yang menjadi bertetangga karena penaklukan kini bisa berperang atau mengalami krisis perbatasan. Setelah penaklukan, perbatasan dan peta Dewan tampil dengan benar.",
-     "• Setelah Perbaikan Jalan selesai, jalan tanah di provinsi itu berubah menjadi aspal.",
-     "• Sebagian besar perubahan ini adalah usulan pemain di Discord. Terima kasih!"
-    ],
-    "ja": [
-     "• 修正：一部の言語で、右側の地域・キャンプパネルが画面からはみ出し、ボタンを押せない問題を修正しました。",
-     "• 国家経営：時代の目標をすべて達成すると、希望すれば次の時代へ早く進めます。残りの年数は新しい時代に加算されます。",
-     "• 国家経営：攻勢作戦の地図を2本指で拡大できます。",
-     "• 国家経営：征服によって隣国になった国同士でも、戦争や国境危機が起こるようになりました。征服後の国境と評議会の地図も正しく表示されます。",
-     "• 道路補修が終わると、その州の土の道がアスファルトになります。",
-     "• これらの変更の多くは、Discordのプレイヤーの提案から生まれました。ありがとうございます！"
-    ],
-    "ko": [
-     "• 수정: 일부 언어에서 오른쪽 지역 및 캠프 패널이 화면 밖으로 나가 버튼을 누를 수 없던 문제를 고쳤습니다.",
-     "• 국가 경영: 시대의 모든 목표를 달성하면 원할 때 다음 시대로 일찍 넘어갈 수 있으며, 남은 햇수는 새 시대에 더해집니다.",
-     "• 국가 경영: 공세 작전 지도를 두 손가락으로 확대할 수 있습니다.",
-     "• 국가 경영: 정복으로 이웃이 된 나라 사이에도 전쟁과 국경 위기가 일어날 수 있습니다. 정복 후 국경과 평의회 지도도 올바르게 표시됩니다.",
-     "• 도로 보수가 끝나면 그 주의 흙길이 아스팔트로 바뀝니다.",
-     "• 이번 변경의 대부분은 Discord 플레이어들의 제안입니다. 감사합니다!"
-    ],
-    "zh_CN": [
-     "• 修复：在部分语言中，右侧的地区与营地面板会超出屏幕，导致按钮无法点击。",
-     "• 治国：完成一个时代的全部目标后，可选择提前进入下一时代，剩余年数会加到新时代。",
-     "• 治国：进攻作战地图可用双指放大。",
-     "• 治国：因征服而成为邻国的国家之间，现在也会爆发战争和边境危机。征服之后，边界和评议会地图都能正确显示。",
-     "• 道路修复完成后，该省的土路会变成柏油路。",
-     "• 这些改动大多来自 Discord 玩家的建议。谢谢大家！"
-    ],
-    "zh_TW": [
-     "• 修正：在部分語言中，右側的地區與營地面板會超出螢幕，導致按鈕無法點擊。",
-     "• 治國：完成一個時代的全部目標後，可選擇提前進入下一時代，剩餘年數會加到新時代。",
-     "• 治國：進攻作戰地圖可用雙指放大。",
-     "• 治國：因征服而成為鄰國的國家之間，現在也會爆發戰爭和邊境危機。征服之後，邊界和評議會地圖都能正確顯示。",
-     "• 道路修復完成後，該省的土路會變成鋪面道路。",
-     "• 這些改動大多來自 Discord 玩家的建議。謝謝大家！"
-    ],
-    "ru": [
-     "• Исправлено: на некоторых языках панель региона и лагеря справа выходила за край экрана, и её кнопки нельзя было нажать.",
-     "• «Держава»: когда выполнены все цели эпохи, можно по желанию раньше перейти в следующую; оставшиеся годы добавятся к новой эпохе.",
-     "• «Держава»: карту наступательной операции можно приближать двумя пальцами.",
-     "• «Держава»: между странами, ставшими соседями после завоевания, теперь возможны войны и пограничные кризисы. После завоевания границы и карта Совета отображаются верно.",
-     "• Когда ремонт дорог завершён, грунтовые дороги провинции покрываются асфальтом.",
-     "• Большинство этих изменений предложили игроки в Discord. Спасибо!"
-    ],
-    "ar": [
-     "• إصلاح: في بعض اللغات كانت لوحة المنطقة والمعسكر على اليمين تخرج عن الشاشة فيتعذر الضغط على أزرارها.",
-     "• فن الحكم: عند إتمام جميع أهداف العصر يمكنك إن أردت دخول العصر التالي مبكرًا، وتُضاف السنوات المتبقية إلى العصر الجديد.",
-     "• فن الحكم: يمكن تكبير خريطة العملية الهجومية بإصبعين.",
-     "• فن الحكم: قد تنشب الآن حروب وأزمات حدودية بين الدول التي أصبحت متجاورة بسبب الغزو. وبعد الغزو تظهر الحدود وخريطة المجلس بشكل صحيح.",
-     "• عند انتهاء إصلاح الطريق تتحول الطرق الترابية في الإقليم إلى طرق أسفلتية.",
-     "• معظم هذه التغييرات من اقتراحات اللاعبين على Discord. شكرًا لكم!"
-    ],
-    "pl": [
-     "• Naprawiono: w niektórych językach panel regionu i obozu po prawej wychodził poza ekran i nie dało się nacisnąć jego przycisków.",
-     "• Rządy: po spełnieniu wszystkich celów epoki możesz, jeśli chcesz, wcześniej przejść do następnej; pozostałe lata przechodzą do nowej epoki.",
-     "• Rządy: mapę Kampanii ofensywnej można przybliżać dwoma palcami.",
-     "• Rządy: między krajami, które stały się sąsiadami w wyniku podboju, mogą teraz wybuchać wojny i kryzysy graniczne. Po podboju granice i mapa Rady wyświetlają się poprawnie.",
-     "• Po zakończeniu Naprawy drogi drogi gruntowe w prowincji zmieniają się w asfaltowe.",
-     "• Większość tych zmian zaproponowali gracze na Discordzie. Dziękujemy!"
-    ]
-   },
-   "platform": [
-    "android"
-   ],
-   "tepki": "kalp",
-   "dugmeler": [
-    {
-     "metin": {
-      "tr": "Google Play'de güncelle",
-      "en": "Update on Google Play",
-      "es": "Actualizar en Google Play",
-      "pt_BR": "Atualizar no Google Play",
-      "de": "Bei Google Play aktualisieren",
-      "fr": "Mettre à jour sur Google Play",
-      "id": "Perbarui di Google Play",
-      "ja": "Google Playでアップデート",
-      "ko": "Google Play에서 업데이트",
-      "zh_CN": "在 Google Play 更新",
-      "zh_TW": "在 Google Play 更新",
-      "ru": "Обновить в Google Play",
-      "ar": "حدّث من Google Play",
-      "pl": "Aktualizuj w Google Play"
-     },
-     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
-     "simge": "play",
-     "stil": "ana"
-    }
-   ],
-   "gorsel": "assets/img/haber/2026-12-26-guncelleme-2-4-2-ba63f5.jpg",
-   "eklendi": "2026-12-25T23:36:50.548380Z"
   },
   {
    "id": "2026-12-24-guncelleme-2-4-0",

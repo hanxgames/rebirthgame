@@ -1,6 +1,218 @@
 {
  "_not": "Akışta bir kez yer almış bütün haberler (tools/statik.py yazar; haber_ekle.py sil buradan da siler).",
  "kayitlar": {
+  "2026-12-30-guncelleme-2-5-0": {
+   "id": "2026-12-30-guncelleme-2-5-0",
+   "tarih": "2026-12-30",
+   "etiket": {
+    "tr": "Güncelleme",
+    "en": "Update",
+    "es": "Actualización",
+    "pt_BR": "Atualização",
+    "de": "Update",
+    "fr": "Mise à jour",
+    "id": "Pembaruan",
+    "ja": "アップデート",
+    "ko": "업데이트",
+    "zh_CN": "更新",
+    "zh_TW": "更新",
+    "ru": "Обновление",
+    "ar": "تحديث",
+    "pl": "Aktualizacja"
+   },
+   "surum": "2.5.0",
+   "baslik": {
+    "tr": "Sürüm 2.5.0: Barış Dönemi",
+    "en": "Version 2.5.0: Peacetime",
+    "es": "Versión 2.5.0: Tiempo de paz",
+    "pt_BR": "Versão 2.5.0: Tempo de paz",
+    "de": "Version 2.5.0: Friedenszeit",
+    "fr": "Version 2.5.0 : Temps de paix",
+    "id": "Versi 2.5.0: Masa Damai",
+    "ja": "バージョン2.5.0：平時",
+    "ko": "버전 2.5.0: 평시",
+    "zh_CN": "版本 2.5.0：和平时期",
+    "zh_TW": "版本 2.5.0：和平時期",
+    "ru": "Версия 2.5.0: Мирное время",
+    "ar": "الإصدار 2.5.0: زمن السلم",
+    "pl": "Wersja 2.5.0: Czas pokoju"
+   },
+   "ozet": {
+    "tr": "Harekâtı kazanınca artık gerçek bir ikinci bölüm başlıyor: hizmetleri yönetin, bütçeyi dengeleyin, büyük projeler kurun, seçim kazanın.",
+    "en": "Winning a campaign now opens a real second chapter: run public services, balance the budget, build major projects and win elections.",
+    "es": "Tras la victoria empieza un auténtico segundo capítulo: gestiona los servicios, cuadra el presupuesto, levanta grandes proyectos y gana elecciones.",
+    "pt_BR": "Vencer uma campanha agora abre um verdadeiro segundo capítulo: comande os serviços, equilibre o orçamento, erga grandes projetos e vença eleições.",
+    "de": "Nach dem Sieg beginnt jetzt ein echtes zweites Kapitel: Dienste führen, Haushalt ausgleichen, Großprojekte bauen und Wahlen gewinnen.",
+    "fr": "Après la victoire s'ouvre un vrai deuxième chapitre : gérez les services, équilibrez le budget, bâtissez de grands projets, gagnez les élections.",
+    "id": "Usai menang operasi, kini ada babak kedua sungguhan: kelola layanan, seimbangkan anggaran, bangun proyek besar, dan menangkan pemilu.",
+    "ja": "作戦に勝利すると、本格的な第2章が始まります。公共サービスを運営し、予算をやりくりし、大型事業を建て、選挙に勝ちましょう。",
+    "ko": "작전에서 승리하면 이제 진짜 2장이 시작됩니다. 공공 서비스를 운영하고 예산을 맞추고 대형 사업을 세우며 선거에서 이기세요.",
+    "zh_CN": "赢得战役后，现在会开启真正的第二章：管理公共服务，平衡预算，建设大型工程，赢得选举。",
+    "zh_TW": "贏得戰役後，現在會開啟真正的第二章：管理公共服務，平衡預算，建設大型工程，贏得選舉。",
+    "ru": "Победа в кампании теперь открывает настоящую вторую главу: управляйте службами, сводите бюджет, стройте крупные проекты, выигрывайте выборы.",
+    "ar": "الفوز بالحملة يفتح الآن فصلًا ثانيًا حقيقيًا: أدِر الخدمات، ووازن الميزانية، وابنِ المشاريع الكبيرة، واكسب الانتخابات.",
+    "pl": "Wygrana kampania otwiera teraz prawdziwy drugi rozdział: zarządzaj usługami, równoważ budżet, buduj duże projekty i wygrywaj wybory."
+   },
+   "metin": {
+    "tr": [
+     "• Barış Dönemi: harekâtı kazanınca artık gerçek bir ikinci bölüm başlıyor. Polis, sağlık, itfaiye ve eğitimi yönetin, bütçeyi dengeleyin, seçim kazanın.",
+     "• Büyük projeler haritada yükseliyor: stadyum, üniversite, hastane ve dahası. Yakınlaşınca trafik görünür.",
+     "• Kazandığınız eski kayıtlarla da devam edebilirsiniz.",
+     "• Sefer: kullanılmayan ticaret sözleşmesi iptal edilebilir.",
+     "• Hava Üssü çekişmeli bölgede de çalışır.",
+     "• Lehçedeki bir çökme giderildi.",
+     "• Discord oyuncularımıza teşekkürler!"
+    ],
+    "en": [
+     "• Peacetime: winning a campaign now opens a real second chapter. Run police, health, fire and education services, balance the budget and answer to voters.",
+     "• Major projects rise on the map: stadium, university, hospital and more. Zoom in to see traffic.",
+     "• Won saves can continue here.",
+     "• Statecraft: unused trade contracts can be cancelled.",
+     "• Air bases work in contested districts.",
+     "• Fixed a crash in Polish.",
+     "• Thanks to our Discord players!"
+    ],
+    "es": [
+     "• Tiempo de paz: tras la victoria empieza un auténtico segundo capítulo. Gestiona policía, salud, bomberos y educación, cuadra el presupuesto y gana elecciones.",
+     "• Grandes proyectos en el mapa: estadio, universidad, hospital y más. Acerca la vista para ver el tráfico.",
+     "• Las partidas ganadas pueden continuar.",
+     "• Estadista: los contratos comerciales sin uso se pueden cancelar.",
+     "• Las bases aéreas funcionan en distritos disputados.",
+     "• Corregido un cierre en polaco.",
+     "• ¡Gracias, jugadores de Discord!"
+    ],
+    "pt_BR": [
+     "• Tempo de paz: vencer uma campanha agora abre um verdadeiro segundo capítulo. Comande polícia, saúde, bombeiros e educação, equilibre o orçamento e vença eleições.",
+     "• Grandes projetos no mapa: estádio, universidade, hospital e mais. Aproxime a câmera para ver o trânsito.",
+     "• Jogos salvos vencidos podem continuar.",
+     "• Estadista: contratos comerciais sem uso podem ser cancelados.",
+     "• Bases aéreas funcionam em distritos disputados.",
+     "• Corrigido um travamento em polonês.",
+     "• Obrigado, jogadores do Discord!"
+    ],
+    "de": [
+     "• Friedenszeit: Nach dem Sieg beginnt jetzt ein echtes zweites Kapitel. Polizei, Gesundheit, Feuerwehr und Bildung führen, Haushalt ausgleichen, Wahlen gewinnen.",
+     "• Großprojekte wachsen auf der Karte: Stadion, Universität, Krankenhaus und mehr. Heranzoomen zeigt den Verkehr.",
+     "• Gewonnene Spielstände sind fortsetzbar.",
+     "• Staatskunst: Ungenutzte Handelsverträge sind kündbar.",
+     "• Luftwaffenbasen wirken auch in umkämpften Bezirken.",
+     "• Absturz auf Polnisch behoben.",
+     "• Danke an unsere Discord-Spieler!"
+    ],
+    "fr": [
+     "• Temps de paix : après la victoire s'ouvre un vrai deuxième chapitre. Gérez police, santé, pompiers et éducation, équilibrez le budget, gagnez les élections.",
+     "• Grands projets sur la carte : stade, université, hôpital et plus. Zoomez pour voir la circulation.",
+     "• Les parties gagnées peuvent continuer.",
+     "• Gouverner : les contrats commerciaux inutilisés sont résiliables.",
+     "• Les bases aériennes fonctionnent en district contesté.",
+     "• Plantage en polonais corrigé.",
+     "• Merci à nos joueurs Discord !"
+    ],
+    "id": [
+     "• Masa Damai: usai menang operasi, kini ada babak kedua sungguhan. Kelola polisi, kesehatan, pemadam kebakaran, dan pendidikan, seimbangkan anggaran, menangkan pemilu.",
+     "• Proyek besar berdiri di peta: stadion, universitas, rumah sakit, dan lainnya. Perbesar untuk melihat lalu lintas.",
+     "• Simpanan menang bisa dilanjutkan.",
+     "• Negarawan: kontrak dagang tak terpakai bisa dibatalkan.",
+     "• Pangkalan Udara berfungsi di distrik diperebutkan.",
+     "• Crash bahasa Polandia diperbaiki.",
+     "• Terima kasih, pemain Discord!"
+    ],
+    "ja": [
+     "• 平時：作戦に勝利すると、本格的な第2章が始まるようになりました。警察・医療・消防・教育を運営し、予算をやりくりして選挙に勝ちましょう。",
+     "• 大型事業がマップに建ちます：競技場、大学、病院など。ズームすると交通が見えます。",
+     "• 勝利済みのセーブデータからも続けられます。",
+     "• 国家経営：使っていない貿易契約を解約できるようになりました。",
+     "• 空軍基地が係争中の地区でも機能します。",
+     "• ポーランド語でのクラッシュを修正しました。",
+     "• Discordのプレイヤーの皆さん、ありがとうございます！"
+    ],
+    "ko": [
+     "• 평시: 작전에서 승리하면 이제 진짜 2장이 시작됩니다. 경찰, 보건, 소방, 교육을 운영하고 예산을 맞추며 선거에서 이기세요.",
+     "• 대형 사업이 지도 위에 세워집니다: 경기장, 대학교, 병원 등. 확대하면 교통이 보입니다.",
+     "• 승리한 기존 저장 파일로도 이어서 할 수 있습니다.",
+     "• 국가 경영: 쓰지 않는 무역 계약을 해지할 수 있습니다.",
+     "• 공군 기지가 경합 지구에서도 작동합니다.",
+     "• Polski 언어에서 발생하던 충돌을 수정했습니다.",
+     "• Discord 플레이어 여러분, 감사합니다!"
+    ],
+    "zh_CN": [
+     "• 和平时期：赢得战役后，现在会开启真正的第二章。管理警察、医疗、消防和教育，平衡预算，赢得选举。",
+     "• 大型工程在地图上拔地而起：体育场、大学、医院等。放大即可看到交通。",
+     "• 已获胜的存档也可以继续。",
+     "• 治国：未使用的贸易合同可以取消。",
+     "• 空军基地在争夺中的地区也能运作。",
+     "• 修复了 Polski 语言下的一个崩溃问题。",
+     "• 感谢 Discord 玩家们！"
+    ],
+    "zh_TW": [
+     "• 和平時期：贏得戰役後，現在會開啟真正的第二章。管理警察、醫療、消防和教育，平衡預算，贏得選舉。",
+     "• 大型工程在地圖上拔地而起：體育場、大學、醫院等。放大即可看到交通。",
+     "• 已獲勝的存檔也可以繼續。",
+     "• 治國：未使用的貿易合約可以取消。",
+     "• 空軍基地在爭奪中的地區也能運作。",
+     "• 修正了 Polski 語言下的一個當機問題。",
+     "• 感謝 Discord 玩家們！"
+    ],
+    "ru": [
+     "• Мирное время: победа в кампании теперь открывает настоящую вторую главу. Управляйте полицией, здравоохранением, пожарными и образованием, сводите бюджет, выигрывайте выборы.",
+     "• На карте растут крупные проекты: стадион, университет, больница и другие. Приблизьте камеру — увидите движение.",
+     "• Выигранные сохранения можно продолжить.",
+     "• «Держава»: неиспользуемые торговые контракты можно расторгнуть.",
+     "• Авиабазы работают в спорных районах.",
+     "• Исправлен вылет на польском.",
+     "• Спасибо игрокам из Discord!"
+    ],
+    "ar": [
+     "• زمن السلم: الفوز بالحملة يفتح الآن فصلًا ثانيًا حقيقيًا. أدِر الشرطة والصحة والإطفاء والتعليم، ووازن الميزانية، واكسب الانتخابات.",
+     "• المشاريع الكبيرة ترتفع على الخريطة: ملعب وجامعة ومستشفى والمزيد. قرّب الكاميرا لترى حركة المرور.",
+     "• يمكن متابعة الحفظ الفائز.",
+     "• فن الحكم: يمكن إلغاء عقود التجارة غير المستخدمة.",
+     "• القواعد الجوية تعمل في المناطق المتنازع عليها.",
+     "• إصلاح تعطّل في اللغة البولندية.",
+     "• شكرًا للاعبينا على Discord!"
+    ],
+    "pl": [
+     "• Czas pokoju: wygrana kampania otwiera teraz prawdziwy drugi rozdział. Zarządzaj policją, zdrowiem, strażą pożarną i edukacją, równoważ budżet i wygrywaj wybory.",
+     "• Duże projekty rosną na mapie: stadion, uniwersytet, szpital i nie tylko. Przybliż kamerę, by zobaczyć ruch uliczny.",
+     "• Wygrane zapisy można kontynuować.",
+     "• Rządy: nieużywane umowy handlowe można wypowiedzieć.",
+     "• Bazy lotnicze działają w spornych dystryktach.",
+     "• Naprawiono awarię w języku polskim.",
+     "• Dziękujemy graczom z naszego Discorda!"
+    ]
+   },
+   "platform": [
+    "android",
+    "ios>=2.5.0"
+   ],
+   "tepki": "kalp",
+   "dugmeler": [
+    {
+     "metin": {
+      "tr": "Google Play'de güncelle",
+      "en": "Update on Google Play",
+      "es": "Actualizar en Google Play",
+      "pt_BR": "Atualizar no Google Play",
+      "de": "Bei Google Play aktualisieren",
+      "fr": "Mettre à jour sur Google Play",
+      "id": "Perbarui di Google Play",
+      "ja": "Google Playでアップデート",
+      "ko": "Google Play에서 업데이트",
+      "zh_CN": "在 Google Play 更新",
+      "zh_TW": "在 Google Play 更新",
+      "ru": "Обновить в Google Play",
+      "ar": "حدّث من Google Play",
+      "pl": "Aktualizuj w Google Play"
+     },
+     "baglanti": "https://play.google.com/store/apps/details?id=com.hantro.business",
+     "simge": "play",
+     "stil": "ana"
+    }
+   ],
+   "gorsel": "assets/img/haber/2026-12-30-guncelleme-2-5-0-18c9c7.jpg",
+   "eklendi": "2026-12-30T09:21:42.239153Z",
+   "tur": "guncellemeler"
+  },
   "2026-12-27-guncelleme-2-4-4": {
    "id": "2026-12-27-guncelleme-2-4-4",
    "tarih": "2026-12-27",
