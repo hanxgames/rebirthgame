@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "en_cok": 5,
- "guncelleme": "2026-12-31T13:07:01Z",
+ "guncelleme": "2027-01-01T12:59:20Z",
  "haberler": [
   {
    "id": "2026-12-31-yilbasi-hediyesi-kazananlari",
@@ -1106,7 +1106,7 @@
    },
    "platform": [
     "android",
-    "ios>=2.5.0"
+    "ios"
    ],
    "tepki": "kalp",
    "dugmeler": [
